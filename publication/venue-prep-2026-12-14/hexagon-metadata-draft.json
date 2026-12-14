@@ -1,0 +1,31 @@
+{
+  "status": "prepared-for-supervisor-review",
+  "platform_schema_validated": false,
+  "title": "A sharp spectral bound for conditional information fluctuations",
+  "subtitle": "Quantitative stability of entropy constraints and quantum network cut models",
+  "human_author": {
+    "name": "Willy Nilsson",
+    "affiliation": "Independent researcher",
+    "orcid": "0009-0001-8081-528X",
+    "role": "Research direction and orchestration",
+    "orcid_url": "https://orcid.org/0009-0001-8081-528X"
+  },
+  "ai_disclosure_location": "Manuscript Section 9, Verification and reproducibility",
+  "ai_disclosure": "ChatGPT performed mathematical development, formalization, implementation, internal review and writing; imported Mathlib and QICLean proofs and contributors remain credited.",
+  "suggested_subjects": [
+    "Quantum information theory",
+    "Mathematical physics",
+    "Formal verification"
+  ],
+  "source_zip": "hexagon/conditional-information-fluctuations-hexagon-source.zip",
+  "compiled_pdf": "hexagon/paper.pdf",
+  "main_tex": "paper.tex",
+  "unresolved_metadata": [
+    "Supply the responsible human author's verified contact email if required by the venue."
+  ],
+  "scientific_review_limits": [
+    "Bounded prior-art comparison is not a novelty guarantee.",
+    "No independent human expert review is claimed."
+  ],
+  "root_supervisor_retains_final_submission_decision": true
+}

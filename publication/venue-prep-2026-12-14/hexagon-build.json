@@ -1,0 +1,53 @@
+{
+  "scientific_source_commit": "7014513c7c18b0f4ed82a95111835bd0be97ad90",
+  "original_generated_tex_sha256": "c6b62d4d9c231ad793c13da38d92129971a9a5fdc9bf3c9d2d357bf2d8d13131",
+  "bibliography_sha256": "c5ba08d5cfd4eaa1fa982570998f93e0e1d4e2a25cb970ce728c163d05849bbb",
+  "changes": [
+    "Human-only author and PDF-author metadata; original scientific body and AI-methodology credit retained verbatim."
+  ],
+  "scientific_document_body_identical": true,
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "local_format_recovery_used": true,
+  "commands": [
+    {
+      "command": [
+        "pdflatex",
+        "-halt-on-error",
+        "-interaction=nonstopmode",
+        "-no-shell-escape",
+        "paper.tex"
+      ],
+      "pass": 1,
+      "exit_code": 0,
+      "log": "evidence/pdflatex-pass-1.txt",
+      "log_sha256": "55de5b686e8e6f8d470173305051926b70af7a7ea77c83ba4070afb51f3fe2b0"
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-halt-on-error",
+        "-interaction=nonstopmode",
+        "-no-shell-escape",
+        "paper.tex"
+      ],
+      "pass": 2,
+      "exit_code": 0,
+      "log": "evidence/pdflatex-pass-2.txt",
+      "log_sha256": "55de5b686e8e6f8d470173305051926b70af7a7ea77c83ba4070afb51f3fe2b0"
+    }
+  ],
+  "pages": 11,
+  "final_warning_lines": [],
+  "submission_archive_members": [
+    "paper.tex",
+    "REFERENCES.bib"
+  ],
+  "lean_attachments_in_submission_archive": false,
+  "outputs_sha256": {
+    "paper.tex": "f46a0dfa15736524ad0b4274c19d7ea7c7bc058c75411c8b7c4d281e59a94488",
+    "REFERENCES.bib": "c5ba08d5cfd4eaa1fa982570998f93e0e1d4e2a25cb970ce728c163d05849bbb",
+    "paper.pdf": "9e6ae3964747453577d7764332361e8ff0c9141287cd5098bc2300b8ed8d4e12",
+    "conditional-information-fluctuations-hexagon-source.zip": "408eb80b114a5e62eea0232b344a6362d840075973c5bef2f6b70698b2ba3fa8"
+  },
+  "external_submission_performed": false
+}
