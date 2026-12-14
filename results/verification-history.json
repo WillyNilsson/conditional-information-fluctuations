@@ -1,0 +1,24 @@
+{
+  "runs": [
+    {
+      "workflow_run_id": 49182912839,
+      "commit": "b9d00019ebfb022dd8800e3465290d563bb90c8a",
+      "status": "failed",
+      "ordinary_lake_build": "passed",
+      "project_and_vendored_rebuilds": 110,
+      "failure_stage": "audit report formatting",
+      "error": "Lean 4.33.1 does not provide Lean.Expr.toString",
+      "repair": "Use Meta.ppExpr through liftTermElabM to render declaration types. Audit scope and proof statements unchanged.",
+      "artifact_sha256": "3da15701c03bc3c77f25538e7f843b9ffa062f4197bbf8cf17127c37af68ce37"
+    },
+    {
+      "workflow_run_id": 49184969795,
+      "commit": "92d861ef2b17c14af122e570b3e23000b6196cfe",
+      "status": "passed",
+      "verified_at_utc": "2026-12-14T00:53:15.871741+00:00",
+      "formal_receipt": "formal/verification.json",
+      "ci_provenance": "formal/ci-provenance.json",
+      "numerical_provenance": "numerical-ci-provenance.json"
+    }
+  ]
+}

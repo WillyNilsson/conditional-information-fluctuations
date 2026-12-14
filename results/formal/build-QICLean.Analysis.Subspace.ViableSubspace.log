@@ -1,0 +1,42 @@
+import took 1.54s
+.olean serialization took 140ms
+/home/runner/work/OpenAIAnthropicMathExtensions/OpenAIAnthropicMathExtensions/research/entropy-fluctuation-rigidity/formal/vendor/QICLean/QICLean/Analysis/Subspace/ViableSubspace.lean:96:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 147ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 152ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 295ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 200ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 366ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 353ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 111ms
+cumulative profiling times:
+	.olean serialization 140ms
+	attribute application 0.159ms
+	congr simp thm 6.15ms
+	dsimp 0.642ms
+	elaboration 201ms
+	fix level params 10.4ms
+	import 1.54s
+	initialization 30.8ms
+	instantiate metavars 16.6ms
+	interpretation 2.68s
+	let-to-have transformation 5.45ms
+	linting 89.6ms
+	module linting 0.00104ms
+	norm_num 55.4ms
+	overlappingInstancesLinter 13.8ms
+	parsing 23.2ms
+	process pre-definitions 47.1ms
+	ring 145ms
+	share common exprs 55.5ms
+	simp 94.9ms
+	tactic execution 1.29s
+	tacticAnalysis 81.7ms
+	type checking 286ms
+	typeclass inference 4.38s

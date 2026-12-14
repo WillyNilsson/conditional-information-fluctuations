@@ -1,0 +1,30 @@
+import took 1.52s
+interpretation of Mathlib.Meta.FunProp.funPropTac._boxed took 105ms
+cumulative profiling times:
+	.olean serialization 82.9ms
+	attribute application 0.361ms
+	compilation (IR) 0.101ms
+	compilation (LCNF base) 2.93ms
+	compilation (LCNF impure) 0.521ms
+	compilation (LCNF mono) 0.975ms
+	congr simp thm 2.06ms
+	elaboration 114ms
+	fix level params 1.66ms
+	import 1.52s
+	initialization 30.7ms
+	instantiate metavars 1.18ms
+	interpretation 610ms
+	let-to-have transformation 0.376ms
+	linting 29.3ms
+	module linting 0.00101ms
+	norm_num 6.31ms
+	overlappingInstancesLinter 4.82ms
+	parsing 12.4ms
+	process pre-definitions 15.1ms
+	ring 44.6ms
+	share common exprs 17.7ms
+	simp 110ms
+	tactic execution 138ms
+	tacticAnalysis 34.5ms
+	type checking 108ms
+	typeclass inference 395ms

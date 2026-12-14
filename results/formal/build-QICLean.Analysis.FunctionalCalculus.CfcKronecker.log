@@ -1,0 +1,27 @@
+import took 1.6s
+typeclass inference of CoeT took 116ms
+typeclass inference of CoeT took 113ms
+cumulative profiling times:
+	.olean serialization 88ms
+	attribute application 0.0467ms
+	congr simp thm 5.1ms
+	elaboration 74.9ms
+	fix level params 2.92ms
+	import 1.6s
+	initialization 31.6ms
+	instantiate metavars 2.56ms
+	interpretation 326ms
+	let-to-have transformation 0.157ms
+	linting 24.3ms
+	module linting 0.00111ms
+	norm_num 0.264ms
+	overlappingInstancesLinter 4.07ms
+	parsing 9.78ms
+	process pre-definitions 13.6ms
+	ring 2.14ms
+	share common exprs 8.15ms
+	simp 107ms
+	tactic execution 854ms
+	tacticAnalysis 60.2ms
+	type checking 185ms
+	typeclass inference 1.22s

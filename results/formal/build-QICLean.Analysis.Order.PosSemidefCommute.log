@@ -1,0 +1,42 @@
+import took 1.64s
+/home/runner/work/OpenAIAnthropicMathExtensions/OpenAIAnthropicMathExtensions/research/entropy-fluctuation-rigidity/formal/vendor/QICLean/QICLean/Analysis/Order/PosSemidefCommute.lean:136:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/home/runner/work/OpenAIAnthropicMathExtensions/OpenAIAnthropicMathExtensions/research/entropy-fluctuation-rigidity/formal/vendor/QICLean/QICLean/Analysis/Order/PosSemidefCommute.lean:138:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+simp took 167ms
+cumulative profiling times:
+	.olean serialization 96.7ms
+	attribute application 0.108ms
+	congr simp thm 4.36ms
+	elaboration 85ms
+	fix level params 2.13ms
+	import 1.64s
+	initialization 38.1ms
+	instantiate metavars 1.23ms
+	interpretation 381ms
+	let-to-have transformation 0.299ms
+	linting 19.8ms
+	module linting 0.00101ms
+	norm_num 1.48ms
+	overlappingInstancesLinter 8.13ms
+	parsing 10.5ms
+	process pre-definitions 9.48ms
+	ring 4.55ms
+	share common exprs 6.31ms
+	simp 323ms
+	tactic execution 284ms
+	tacticAnalysis 31.5ms
+	type checking 134ms
+	typeclass inference 1.19s

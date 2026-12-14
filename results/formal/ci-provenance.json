@@ -1,0 +1,19 @@
+{
+  "source": "GitHub Actions isolated Ubuntu runner",
+  "repository": "WillyNilsson/OpenAIAnthropicMathExtensions",
+  "commit": "92d861ef2b17c14af122e570b3e23000b6196cfe",
+  "workflow_run_id": 49184969795,
+  "workflow_url": "https://github.com/WillyNilsson/OpenAIAnthropicMathExtensions/actions/runs/49184969795",
+  "formal_job_id": 151306374022,
+  "artifact_id": 16707071095,
+  "artifact_sha256": "4691e92b809fe05c83f37994cceaf3cb97b90ceed855d03b5e7dbe644c83df1c",
+  "proof_and_configuration_hashes_match_local_release": true,
+  "claim_groups": 19,
+  "principal_declarations": 61,
+  "rebuilt_project_and_vendored_modules": 110,
+  "audited_declarations": 1197,
+  "imported_noncore_source_modules": 3324,
+  "pinned_git_dependencies": 9,
+  "verified_at_utc": "2026-12-14T00:53:15.871741+00:00",
+  "status": "passed"
+}

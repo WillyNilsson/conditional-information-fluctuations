@@ -1,0 +1,38 @@
+import took 1.66s
+.olean serialization took 127ms
+simp took 142ms
+typeclass inference of Nonempty took 103ms
+simp took 318ms
+simp took 116ms
+typeclass inference of Nonempty took 106ms
+typeclass inference of Nonempty took 105ms
+cumulative profiling times:
+	.olean serialization 127ms
+	attribute application 1.96ms
+	blocked (unaccounted) 3.98s
+	compilation (IR) 1.52ms
+	compilation (LCNF base) 87.5ms
+	compilation (LCNF impure) 9.25ms
+	compilation (LCNF mono) 23ms
+	congr simp thm 19.9ms
+	dsimp 3.15ms
+	elaboration 320ms
+	fix level params 3.99ms
+	import 1.66s
+	initialization 31.6ms
+	instantiate metavars 5.82ms
+	interpretation 769ms
+	let-to-have transformation 0.707ms
+	linting 66.1ms
+	module linting 0.001ms
+	norm_num 3.97ms
+	overlappingInstancesLinter 10.7ms
+	parsing 33.1ms
+	process pre-definitions 34.3ms
+	ring 36.1ms
+	share common exprs 24ms
+	simp 1.83s
+	tactic execution 733ms
+	tacticAnalysis 135ms
+	type checking 239ms
+	typeclass inference 3.73s

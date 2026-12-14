@@ -1,0 +1,26 @@
+import took 1.47s
+'EntropyFluctuation.ConditionalTraceMass.conditionalReference_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EntropyFluctuation.ConditionalTraceMass.log_conditionalReference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EntropyFluctuation.ConditionalTraceMass.conditionalReference_trace_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SSAPosDef.quantumRelativeEntropy_traceC_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'re_trace_sub_re_trace_le_quantumRelativeEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.log_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.IsHermitian.posDef_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.quantumRelativeEntropy_smul_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveLinearMap.norm_map_star_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 0.365ms
+	import 1.47s
+	initialization 25.5ms
+	interpretation 147ms
+	linting 0.465ms
+	module linting 0.00162ms
+	overlappingInstancesLinter 0.185ms
+	parsing 0.24ms
+	tacticAnalysis 1.06ms

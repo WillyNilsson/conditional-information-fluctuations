@@ -1,0 +1,32 @@
+import took 1.65s
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 176ms
+cumulative profiling times:
+	.olean serialization 98.5ms
+	aesop 15.5ms
+	attribute application 0.156ms
+	blocked (unaccounted) 1.53s
+	compilation (IR) 0.0737ms
+	compilation (LCNF base) 0.856ms
+	compilation (LCNF impure) 0.403ms
+	compilation (LCNF mono) 1.15ms
+	congr simp thm 3.69ms
+	elaboration 110ms
+	fix level params 2.04ms
+	import 1.65s
+	initialization 41.9ms
+	instantiate metavars 1.31ms
+	interpretation 409ms
+	let-to-have transformation 0.924ms
+	linting 16.1ms
+	module linting 0.00133ms
+	norm_num 3.47ms
+	overlappingInstancesLinter 9.07ms
+	parsing 12.1ms
+	process pre-definitions 8.59ms
+	ring 4.98ms
+	share common exprs 6.45ms
+	simp 53ms
+	tactic execution 456ms
+	tacticAnalysis 31.8ms
+	type checking 127ms
+	typeclass inference 1.5s

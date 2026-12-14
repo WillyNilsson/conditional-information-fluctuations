@@ -1,0 +1,27 @@
+import took 1.53s
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 149ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 166ms
+cumulative profiling times:
+	.olean serialization 67.9ms
+	attribute application 0.0446ms
+	congr simp thm 2.35ms
+	elaboration 33.4ms
+	fix level params 1.01ms
+	import 1.53s
+	initialization 31.2ms
+	instantiate metavars 2.28ms
+	interpretation 707ms
+	let-to-have transformation 0.102ms
+	linting 19.6ms
+	module linting 0.00162ms
+	norm_num 4.47ms
+	overlappingInstancesLinter 2.59ms
+	parsing 8.78ms
+	process pre-definitions 8.3ms
+	ring 28.8ms
+	share common exprs 8.78ms
+	simp 92ms
+	tactic execution 177ms
+	tacticAnalysis 32.2ms
+	type checking 33.9ms
+	typeclass inference 387ms

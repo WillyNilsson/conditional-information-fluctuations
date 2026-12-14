@@ -1,0 +1,28 @@
+⚠ [3163/3206] Replayed QICLean.Analysis.Subspace.ViableSubspace
+warning: QICLean/Analysis/Subspace/ViableSubspace.lean:96:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3198/3206] Replayed QICLean.Analysis.Order.PosSemidefCommute
+warning: QICLean/Analysis/Order/PosSemidefCommute.lean:136:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: QICLean/Analysis/Order/PosSemidefCommute.lean:138:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3206/3206] Built EntropyFluctuation.TripleStability (2.1s)
+Build completed successfully (3206 jobs).

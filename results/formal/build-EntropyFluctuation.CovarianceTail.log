@@ -1,0 +1,28 @@
+import took 1.51s
+.olean serialization took 147ms
+interpretation of Lean.Elab.Tactic._aux_Mathlib_Tactic_Widget_Calc___elabRules_Lean_calcTactic_1._boxed took 118ms
+cumulative profiling times:
+	.olean serialization 147ms
+	attribute application 0.213ms
+	congr simp thm 15.4ms
+	dsimp 1.86ms
+	elaboration 397ms
+	fix level params 5.63ms
+	import 1.51s
+	initialization 37.6ms
+	instantiate metavars 3.92ms
+	interpretation 669ms
+	let-to-have transformation 0.869ms
+	linting 30.2ms
+	module linting 0.001ms
+	norm_num 2.78ms
+	overlappingInstancesLinter 12.8ms
+	parsing 17.9ms
+	process pre-definitions 25.2ms
+	ring 26.9ms
+	share common exprs 18.1ms
+	simp 226ms
+	tactic execution 889ms
+	tacticAnalysis 56.8ms
+	type checking 410ms
+	typeclass inference 3.47s

@@ -1,0 +1,30 @@
+import took 1.66s
+.olean serialization took 116ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Convert___elabRules_Mathlib_Tactic_convert_1._boxed took 128ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Convert___elabRules_Mathlib_Tactic_convert_1._boxed took 201ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Convert___elabRules_Mathlib_Tactic_convert_1._boxed took 156ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Convert___elabRules_Mathlib_Tactic_convert_1._boxed took 214ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Convert___elabRules_Mathlib_Tactic_convert_1._boxed took 197ms
+type checking took 112ms
+cumulative profiling times:
+	.olean serialization 116ms
+	attribute application 0.101ms
+	congr simp thm 4.39ms
+	elaboration 94.4ms
+	fix level params 8.5ms
+	import 1.66s
+	initialization 31.5ms
+	instantiate metavars 8.55ms
+	interpretation 1.48s
+	let-to-have transformation 0.66ms
+	linting 28.1ms
+	module linting 0.00102ms
+	overlappingInstancesLinter 3.87ms
+	parsing 11ms
+	process pre-definitions 31.8ms
+	share common exprs 27.6ms
+	simp 22.2ms
+	tactic execution 463ms
+	tacticAnalysis 28.6ms
+	type checking 308ms
+	typeclass inference 1.51s

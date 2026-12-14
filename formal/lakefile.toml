@@ -1,0 +1,20 @@
+name = "EntropyFluctuation"
+version = "0.1.0"
+defaultTargets = ["EntropyFluctuation"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[require]]
+name = "QICLean"
+path = "vendor/QICLean"
+
+[[lean_lib]]
+name = "EntropyFluctuation"

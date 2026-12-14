@@ -1,0 +1,25 @@
+import took 1.61s
+cumulative profiling times:
+	.olean serialization 82.1ms
+	attribute application 0.052ms
+	congr simp thm 2.89ms
+	elaboration 43.7ms
+	fix level params 1.28ms
+	import 1.61s
+	initialization 31.9ms
+	instantiate metavars 3.84ms
+	interpretation 862ms
+	let-to-have transformation 0.131ms
+	linting 22.5ms
+	module linting 0.000961ms
+	norm_num 58.6ms
+	overlappingInstancesLinter 2.11ms
+	parsing 11.9ms
+	process pre-definitions 14.2ms
+	ring 53.4ms
+	share common exprs 19ms
+	simp 31.2ms
+	tactic execution 383ms
+	tacticAnalysis 38.8ms
+	type checking 88.1ms
+	typeclass inference 614ms

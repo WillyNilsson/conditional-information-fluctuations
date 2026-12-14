@@ -1,0 +1,12 @@
+import took 1.72s
+cumulative profiling times:
+	.olean serialization 1.31ms
+	elaboration 0.103ms
+	import 1.72s
+	initialization 31.4ms
+	interpretation 203ms
+	linting 0.18ms
+	module linting 0.001ms
+	overlappingInstancesLinter 0.123ms
+	parsing 0.0265ms
+	tacticAnalysis 0.552ms

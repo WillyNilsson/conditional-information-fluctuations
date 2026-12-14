@@ -1,0 +1,10 @@
+⚠ [2710/2710] Built QICLean.Analysis.Subspace.ViableSubspace (6.5s)
+warning: QICLean/Analysis/Subspace/ViableSubspace.lean:96:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Build completed successfully (2710 jobs).

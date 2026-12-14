@@ -1,0 +1,29 @@
+import took 1.51s
+.olean serialization took 133ms
+tactic execution of Lean.Parser.Tactic.omega took 111ms
+cumulative profiling times:
+	.olean serialization 133ms
+	attribute application 3.79ms
+	compilation (IR) 0.0381ms
+	compilation (LCNF base) 0.355ms
+	compilation (LCNF impure) 0.153ms
+	compilation (LCNF mono) 0.161ms
+	congr simp thm 7.82ms
+	elaboration 97.7ms
+	fix level params 2.19ms
+	import 1.51s
+	initialization 30.3ms
+	instantiate metavars 2.69ms
+	interpretation 405ms
+	let-to-have transformation 0.308ms
+	linting 29.9ms
+	module linting 0.00102ms
+	overlappingInstancesLinter 9.9ms
+	parsing 20.9ms
+	process pre-definitions 10.4ms
+	share common exprs 7.03ms
+	simp 512ms
+	tactic execution 844ms
+	tacticAnalysis 58.9ms
+	type checking 416ms
+	typeclass inference 1.39s

@@ -1,0 +1,34 @@
+import took 1.54s
+.olean serialization took 106ms
+typeclass inference of CoeT took 235ms
+typeclass inference of StarHomClass took 134ms
+cumulative profiling times:
+	.olean serialization 106ms
+	aesop 21ms
+	attribute application 1.92ms
+	compilation (IR) 0.0761ms
+	compilation (LCNF base) 0.606ms
+	compilation (LCNF impure) 0.563ms
+	compilation (LCNF mono) 0.667ms
+	congr simp thm 8.26ms
+	dsimp 0.773ms
+	elaboration 182ms
+	fix level params 4.32ms
+	import 1.54s
+	initialization 31.4ms
+	instantiate metavars 4.11ms
+	interpretation 374ms
+	let-to-have transformation 2.69ms
+	linting 37.3ms
+	module linting 0.00128ms
+	norm_num 0.268ms
+	overlappingInstancesLinter 7.1ms
+	parsing 19.9ms
+	process pre-definitions 27.1ms
+	ring 5.6ms
+	share common exprs 14.1ms
+	simp 253ms
+	tactic execution 1.07s
+	tacticAnalysis 63.6ms
+	type checking 413ms
+	typeclass inference 2.2s

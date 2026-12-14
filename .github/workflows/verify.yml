@@ -1,0 +1,81 @@
+name: Verify entropy fluctuation proofs
+on:
+  push:
+    paths:
+      - '**'
+      - '.github/workflows/verify.yml'
+  pull_request:
+    paths:
+      - '**'
+      - '.github/workflows/verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: entropy-fluctuation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  formal:
+    name: Rebuild sources, audit dependencies and replay the kernel
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned Lean manager
+        shell: bash
+        run: |
+          set -euo pipefail
+          installer_dir=$(mktemp -d)
+          curl -fsSL --retry 3 https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o "$installer_dir/elan.tar.gz"
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  '"$installer_dir/elan.tar.gz" | sha256sum --check
+          tar -xzf "$installer_dir/elan.tar.gz" -C "$installer_dir"
+          "$installer_dir/elan-init" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch locked dependencies and available upstream cache
+        working-directory: formal
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean --version
+          mapfile -t cache_roots < <(python3 cache_roots.py)
+          lake exe cache get "${cache_roots[@]}" || echo 'Cache download incomplete; the verifier will compile missing imports from source.'
+      - name: Check the ordinary Lake build with serialized targets
+        working-directory: formal
+        run: python3 build_serial.py
+      - name: Rebuild every project and vendored module, then audit and replay
+        working-directory: formal
+        run: bash verify.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: entropy-fluctuation-formal-evidence
+          path: results/formal/
+          retention-days: 30
+          if-no-files-found: error
+  diagnostics:
+    name: Reproduce matrix, scalar and lattice diagnostics
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12.14'
+      - run: python3 -m pip install -r requirements.txt
+      - run: python3 diagnostics/verify.py
+      - run: python3 diagnostics/scalar_examples.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: entropy-fluctuation-numerical-evidence
+          path: |
+            results/diagnostics.json
+            results/scalar_examples.json
+          retention-days: 30
+          if-no-files-found: error

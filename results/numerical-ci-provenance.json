@@ -1,0 +1,20 @@
+{
+  "repository": "WillyNilsson/OpenAIAnthropicMathExtensions",
+  "commit": "92d861ef2b17c14af122e570b3e23000b6196cfe",
+  "workflow_run_id": 49184969795,
+  "workflow_url": "https://github.com/WillyNilsson/OpenAIAnthropicMathExtensions/actions/runs/49184969795",
+  "job_id": 151306374258,
+  "artifact_id": 16706285232,
+  "artifact_sha256": "dbfe893ebf605943283aeba61d93f51fe5996944341bdf2ed972fda8120db620",
+  "status": "passed",
+  "numerical_values_match_local_run": true,
+  "source_sha256": {
+    "diagnostics/verify.py": "06488674afd5f60b24c86cdfbe9c4af4755f8ab82c25506fb2d3818e880ae456",
+    "diagnostics/scalar_examples.py": "26c945792e48490ca9db5a2eccd850c2ff96ecbb70d1957cecf7936c5eddbdda",
+    "requirements.txt": "e5698b55553133cbcdbcb05c5b953f60c8246df0b65930d95e8ea77112e09e52"
+  },
+  "result_sha256": {
+    "diagnostics.json": "6e6a3b9c65c89d1569d80631c1a2f41d8260503ce839369c0b4b2454f49fa857",
+    "scalar_examples.json": "5b90a816bb78c4ff913e3ed45d010ad6b7fbcced36eb3dd876cbc01c4466924f"
+  }
+}

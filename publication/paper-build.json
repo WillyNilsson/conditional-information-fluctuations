@@ -1,0 +1,12 @@
+{
+  "sources_and_outputs": {
+    "MANUSCRIPT.md": "712ef0132c6b36427db78796145ae462ec7cf7f833cc543d1ad5003692dce19a",
+    "REFERENCES.bib": "c5ba08d5cfd4eaa1fa982570998f93e0e1d4e2a25cb970ce728c163d05849bbb",
+    "publication/ieee.csl": "c8f17757889a834a38165e791994e9f0b79e228fc909c797876b6ca6f6138737",
+    "publication/manuscript_source.md": "6e32bda02720200d044b5594ee295efcc9466207e6f68fb52bf85d8ba9d25185",
+    "publication/manuscript_source.tex": "c6b62d4d9c231ad793c13da38d92129971a9a5fdc9bf3c9d2d357bf2d8d13131",
+    "publication/conditional_information_fluctuations.pdf": "51ce2739a1b8a77105691369826700853e0963c100262e391211367066693057"
+  },
+  "pandoc": "pandoc 3.1.11.1",
+  "tectonic": "Tectonic 0.17.0"
+}

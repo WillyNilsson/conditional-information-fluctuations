@@ -1,0 +1,46 @@
+import took 1.66s
+.olean serialization took 118ms
+interpretation of Mathlib.Meta.FunProp.funPropTac._boxed took 673ms
+interpretation of Mathlib.Meta.FunProp.funPropTac._boxed took 661ms
+interpretation of Mathlib.Meta.FunProp.funPropTac._boxed took 118ms
+cumulative profiling times:
+	.olean serialization 118ms
+	aesop 27ms
+	attribute application 0.383ms
+	blocked (unaccounted) 6.39s
+	compilation (IR) 0.381ms
+	compilation (LCNF base) 21.4ms
+	compilation (LCNF impure) 2.73ms
+	compilation (LCNF mono) 5.32ms
+	congr simp thm 12ms
+	dsimp 20.7ms
+	elaboration 235ms
+	fix level params 3.52ms
+	grind 104ms
+	grind ac 0.0232ms
+	grind cutsat 0.116ms
+	grind ematch 20ms
+	grind linarith 0.188ms
+	grind mark subsingleton 11ms
+	grind ring 0.0504ms
+	grind simp 15.4ms
+	import 1.66s
+	initialization 31.6ms
+	instantiate metavars 9.93ms
+	interpretation 2.24s
+	let-to-have transformation 0.683ms
+	linting 84.7ms
+	module linting 0.00106ms
+	norm_num 14ms
+	overlappingInstancesLinter 6.93ms
+	parsing 32.1ms
+	process pre-definitions 37.8ms
+	ring 27.9ms
+	share common exprs 29.9ms
+	simp 451ms
+	sym canon 32.5ms
+	sym typeclass inference 619ms
+	tactic execution 2s
+	tacticAnalysis 131ms
+	type checking 580ms
+	typeclass inference 3.62s

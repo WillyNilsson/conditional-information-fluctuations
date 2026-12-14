@@ -1,0 +1,304 @@
+{
+  "repository": "https://github.com/LionSR/QICLean",
+  "commit": "f806e295e00dfeae30ab0c6610dbf9083333d3bc",
+  "upstream_lean": "leanprover/lean4:v4.37.0-rc2",
+  "upstream_mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "ported_lean": "leanprover/lean4:v4.33.1",
+  "ported_mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "files": [
+    {
+      "path": "QICLean/Algebra/Combinatorics/FinSum.lean",
+      "original_sha256": "d7cf4d243f8baaeedbebc8e5f1adb39a1889445c6dfefcf44bc16865ac9a835e",
+      "ported_sha256": "ae68d654cb3acf4f7fb5691416721bf56b2fbfcb55e594ca4b77793da105f812",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Algebra/Hermitian/OrthogonalProjection.lean",
+      "original_sha256": "c4e5e28c016a0e363c97d9b1759df5e56e832aff8710ab7755e6db3145efaade",
+      "ported_sha256": "e9da62e73794d5abf24339af1b549041a3413ad654b05fad3d831ef45d8c285b",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Algebra/Matrix/KroneckerEmbed.lean",
+      "original_sha256": "c4ba856ef133ef2272c4e4abe9c58128c729789ae6e20ec22f55c3192a018a6e",
+      "ported_sha256": "4f44ece417348ceeb433f2afda4d9163a60c85eaf15472aa0cd650df5df84d2f",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Algebra/Matrix/MatrixAux.lean",
+      "original_sha256": "01f9a51ac21723a921709d6ee4435a16bdb09711351e539e6a83dcfb379cec61",
+      "ported_sha256": "01f9a51ac21723a921709d6ee4435a16bdb09711351e539e6a83dcfb379cec61",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Algebra/Matrix/MatrixReindex.lean",
+      "original_sha256": "586e808a0098c594acf57c24cc3b56040db4abf83f236516a9cf0c4c0dbfadad",
+      "ported_sha256": "db35a5dd1d3e7d5509da2ec2883ec39d86a0e0588dbef6b10ef6c34722cd9ddc",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Algebra/Matrix/MatrixTracePairing.lean",
+      "original_sha256": "9ad5ca479f7fc05dfad7b2e18014c4f5695b2e8cf690a81b4b258a5199e2841b",
+      "ported_sha256": "aefa8ae2956f2626c54d947735fbcea2be3b43eaa6df6df800f4d2f79ce70bf9",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Algebra/PartialTrace.lean",
+      "original_sha256": "8c2c0f702efd22186e04fa9fd5b5654b3d73063fc720e07382e7995eba7b61e9",
+      "ported_sha256": "e618ddb44df5463f4c32be9e3081ea5dd94c508f631a6bbf5d657c50426b5773",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Algebra/Unitary/MatrixIsometryEntries.lean",
+      "original_sha256": "d1ba41aed28203689c0dad0f49526a708b9dc8f463f3dbdcd7aadbc92e7a02b0",
+      "ported_sha256": "cd9981b0954e3d51e19eab1dbbd685f02f5880e92e00fa9222e3cf8e7283f80c",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Algebra/Unitary/MatrixUnitaryBetween.lean",
+      "original_sha256": "bc578f8a084429f7aef190a434099f542a51c3b0ad91949948bf6b0f5c21e464",
+      "ported_sha256": "d5a399432b9e061c8cc5a056768ff16bb2229abad111cacce78e1e9109461a8d",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/Calculus/LiebScalarIntegral.lean",
+      "original_sha256": "80f581078ba5542b18e62cefe3be25d22e6db3c048ecdf3a91d36c2f3b1aeab9",
+      "ported_sha256": "80f581078ba5542b18e62cefe3be25d22e6db3c048ecdf3a91d36c2f3b1aeab9",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Analysis/Convexity/LiebIntegrandConcave.lean",
+      "original_sha256": "68b09b5f750b512d651ad53c1232f39dc7ac2636c527fe466ece2eb533702c0e",
+      "ported_sha256": "68b09b5f750b512d651ad53c1232f39dc7ac2636c527fe466ece2eb533702c0e",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Analysis/Convexity/LiebOperatorConcave.lean",
+      "original_sha256": "074b9d73feed556a8bfab870495007deb393fb7507501bc6b892afd0507f9e3d",
+      "ported_sha256": "e82833122011462886cb387eb15ae1e9f27f610b6ac9622608b9666ca477aa0e",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/Convexity/LiebOperatorIntegral.lean",
+      "original_sha256": "c0e0fd067a244cc44361e05f39512a28cfb5342fb2d6cf888e12e70e82693424",
+      "ported_sha256": "c0e0fd067a244cc44361e05f39512a28cfb5342fb2d6cf888e12e70e82693424",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Analysis/Convexity/OperatorConvexity.lean",
+      "original_sha256": "682d6e9cccaefb069b19e3e4ca445810aba14ad51c5c57ae6aeb8ec1127d7ac4",
+      "ported_sha256": "682d6e9cccaefb069b19e3e4ca445810aba14ad51c5c57ae6aeb8ec1127d7ac4",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Analysis/FunctionalCalculus/CfcConjugation.lean",
+      "original_sha256": "61b2c3f989d2df55f07c51c63979a3e6c36fea73f67066be8b9f0af5aec81286",
+      "ported_sha256": "aed55695278e8ed13d6fd8d76bdccc2e0a182c1ba3a2b18652b03233b482eb55",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/FunctionalCalculus/CfcKronecker.lean",
+      "original_sha256": "4828cc300f35ff09cb86b8fd23a45a9345b5f10d7033f94a5735e90be06272e5",
+      "ported_sha256": "3cbd114882f20f7f60dc4ff2bdc83ef43e1646f316c4e189c84126135c8281fb",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/FunctionalCalculus/MatrixPowers.lean",
+      "original_sha256": "788419835486864e972c805f5c55c8235a410f82ff28b40313fee91428593c80",
+      "ported_sha256": "0b9df4b02c1b2aba81568f6233f2e4943f3fcdf7dfe533ec5eb5defec449a88d",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/FunctionalCalculus/MatrixSqrt.lean",
+      "original_sha256": "8c5ab679bc8453405557fd6769fb431c6207bad48c499a62fde3ffb8d8b718f7",
+      "ported_sha256": "e54d6fa0c984fc3d2b505bea5ac4e00cacfdae517eaff1a04933209d8d85b662",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/FunctionalCalculus/SpectralQuadraticForm.lean",
+      "original_sha256": "5cc928869ab7b0b6fc15fa3d9bdf91665142723b51ee0924675f504b4e414c8a",
+      "ported_sha256": "5cc928869ab7b0b6fc15fa3d9bdf91665142723b51ee0924675f504b4e414c8a",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Analysis/FunctionalCalculus/TraceCFC.lean",
+      "original_sha256": "72bdee856f4acfb3266205d47c07514dad8f4e4daddc13e7b85b6c0e0cfc1446",
+      "ported_sha256": "72bdee856f4acfb3266205d47c07514dad8f4e4daddc13e7b85b6c0e0cfc1446",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Analysis/Order/DensityMatrix.lean",
+      "original_sha256": "9ac3be4877597098fde802046738024040ef479237c010955130940a94925874",
+      "ported_sha256": "2f1ac977e2252f043fe0681d48af0d3042ad0874191e31d2ecce68e3aae3c2f5",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/Order/LowEnergyPerturbation.lean",
+      "original_sha256": "9d68b9b6914e3dbe321eeba598c5bf82d2ea7f8caee754c76867fcf230430052",
+      "ported_sha256": "575de9b6bb5ec4a000542b313cadc394e2797f04b592866f0c17651f96831f10",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/Order/PosSemidefCommute.lean",
+      "original_sha256": "065be08b545cb354028042c2e5950209b07f597e6d3eb3296bf43b565c94413f",
+      "ported_sha256": "ab45ab224b2d3087295aad58d860571b5b31f03d6376fa65d7259271d46f625c",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/Order/SuperoperatorResolvent.lean",
+      "original_sha256": "6bef1966d74d900dd3352ddaf5e029dbab551912aa5fbe98ad9ddec7f2a3eceb",
+      "ported_sha256": "6bef1966d74d900dd3352ddaf5e029dbab551912aa5fbe98ad9ddec7f2a3eceb",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Analysis/Projection/PosSemidefSupport.lean",
+      "original_sha256": "a7ba801a302712935b597eb356c92273f9e847d4dc0630c4be509cf148ac3ff5",
+      "ported_sha256": "a7ba801a302712935b597eb356c92273f9e847d4dc0630c4be509cf148ac3ff5",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Analysis/Real/ComplexSqrt.lean",
+      "original_sha256": "ae25fbcf048ae48cfda61734182cb3fa97fdf1438f5e555ffedca61aec497761",
+      "ported_sha256": "5d1a5d4d6c05a1fa3b5078264aa07bef7a634e357ec685201d4175ca7bc5ac36",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/Resolvent/FunctionalCalculus.lean",
+      "original_sha256": "08ec2cfce5a951bb5740d5d349c5195363ed69d2df9e7927af0672e9661ff7d6",
+      "ported_sha256": "08ec2cfce5a951bb5740d5d349c5195363ed69d2df9e7927af0672e9661ff7d6",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Analysis/Subspace/ViableSubspace.lean",
+      "original_sha256": "b51e973e2e1b967d6b840c5c7c31c9d454ca0c27eab26afe3debb3caf410d9ee",
+      "ported_sha256": "1013edf3c6ff45191d3674399885b6b1d4cbb7e34f00aab2157bc1acea33b26c",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Analysis/Support/MarginalSupport.lean",
+      "original_sha256": "7d0bcef9f5ae00f10bc6ad4ce42d2b5beaaa7a3215c007bf1f378a68fcfdfb90",
+      "ported_sha256": "7d0bcef9f5ae00f10bc6ad4ce42d2b5beaaa7a3215c007bf1f378a68fcfdfb90",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Channel/Basic.lean",
+      "original_sha256": "1d388c27c199ae02b9bcc50d11e0dc8a100ac970d775385d4e319a1ee0d56428",
+      "ported_sha256": "1d388c27c199ae02b9bcc50d11e0dc8a100ac970d775385d4e319a1ee0d56428",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Channel/Convexity/IntegralJensen.lean",
+      "original_sha256": "3d5426a4371cdccc7978f99fe8547e62d4221706d2cd8e10926f445cacc94417",
+      "ported_sha256": "2ec1105c0ea71b8266b6428d28110f256647165ca9c4db8243fef258c89ac607",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Channel/Convexity/LiebConcavity.lean",
+      "original_sha256": "ea6555beec016ca98841f8e876173972a0adf11e6403a7795ebaf0ca97f65135",
+      "ported_sha256": "38499047820ffb93b66af9af4013dd9267f5c10c77ce020a478fbdbf9f99c507",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Channel/Convexity/OperatorJensenAux.lean",
+      "original_sha256": "c6e557d57cb57664782df149b88ec41f53e8343736992341f26c2523071f27ba",
+      "ported_sha256": "7ca07cb97110edbaccba8510b368ffb8772c76d2e4d560f48deec659afef87d0",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Channel/KrausMap/KrausCPTP.lean",
+      "original_sha256": "ba3b943e1a1dd4e854180df49800efaf55d29a6842789de0ee3921f026968829",
+      "ported_sha256": "e82c155737f7ad1a86365d24bf443434525c78a02343439cf95a3cc3f53730cc",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Channel/KrausMap/KrausRepresentation.lean",
+      "original_sha256": "df9a2ee95d9dc1c745b49e4f01b4b845f0bf55a060f03860099ea07fcd2e3ce5",
+      "ported_sha256": "df9a2ee95d9dc1c745b49e4f01b4b845f0bf55a060f03860099ea07fcd2e3ce5",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Channel/Schwarz/AndoLieb.lean",
+      "original_sha256": "98d3b87e0c1398cc50bffcee5de33c08deca1797785c4d8735bdd21821949e27",
+      "ported_sha256": "98d3b87e0c1398cc50bffcee5de33c08deca1797785c4d8735bdd21821949e27",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Channel/Twirl/ComplementaryWeylTwirl.lean",
+      "original_sha256": "313b47c517f4f4f8cc957595c5789505a3957d879b6dbd526f6bdf77bc37fc64",
+      "ported_sha256": "3b724d2a9ba73f68f3088f6b38c54b0c327095c992cb71ab3a0eaba65d977bea",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Channel/Twirl/WeylTwirl.lean",
+      "original_sha256": "b82ad0bb30cef1097b400f59a5fa0b4aaa7bdf7a373a69c8ecd8cab3d8cfe9f3",
+      "ported_sha256": "2e395aa3d30f7149bfd06e593d19c4abf73a87e9b4e4ccfab9c0b38c69a20504",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Entropy/Classical/ProbabilityEntropy.lean",
+      "original_sha256": "f2e913a02e48f5e68e89785a9979ffaf37000c81aa88571fbe23f6c6a7fe9fad",
+      "ported_sha256": "f2e913a02e48f5e68e89785a9979ffaf37000c81aa88571fbe23f6c6a7fe9fad",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Entropy/Relative/KleinInequality.lean",
+      "original_sha256": "1d2103592560fda7cd9cb834e3a8a17bf6d96bcd9b2704d9ea31e347b7515b1d",
+      "ported_sha256": "1d2103592560fda7cd9cb834e3a8a17bf6d96bcd9b2704d9ea31e347b7515b1d",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Entropy/Relative/LiebTraceExponential.lean",
+      "original_sha256": "b7fdb6111a8d8af44f97c7b0a66ae6ad6079b2393ead0b35b66190c603ac7017",
+      "ported_sha256": "b7fdb6111a8d8af44f97c7b0a66ae6ad6079b2393ead0b35b66190c603ac7017",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Entropy/Relative/RelativeEntropyConvexity.lean",
+      "original_sha256": "376d569162bacab3aa790b97bc4257926314fc483088c2521e8350224a0ea5b2",
+      "ported_sha256": "2543a75b94265bb18b299198a7dc6ada419941f9a3096786cc0d99f9c8be952d",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Entropy/Relative/RelativeEntropyDataProcessing.lean",
+      "original_sha256": "5f4ea7b5ea0a925dedc87cdd8c3dc52149cd2c11f41803d10dc8371e92c51d46",
+      "ported_sha256": "3fd662414d00691c0a9fe9e4cdc9d8f22d0a55f971ca25d9f183d4f1dac29130",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Entropy/Relative/RelativeEntropyUnitaryInvariance.lean",
+      "original_sha256": "716f1e9bfba36ba88b00f94bd138790fdcc6670997467779d6c684aaa7aa4e28",
+      "ported_sha256": "716f1e9bfba36ba88b00f94bd138790fdcc6670997467779d6c684aaa7aa4e28",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Entropy/Relative/ResolventIntegral.lean",
+      "original_sha256": "84f9647b9086173c6a0a5c8540330bed3ae0233b08b9fe63e31f1f4a7701677f",
+      "ported_sha256": "84f9647b9086173c6a0a5c8540330bed3ae0233b08b9fe63e31f1f4a7701677f",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Entropy/StrongSubadditivity/StrongSubadditivityPosDef.lean",
+      "original_sha256": "c7e3eaaf948f936bb0f34a61718a4b90326e8c8a1c8c80e4fb3b4c091a324ed0",
+      "ported_sha256": "428e876a70b30c373f04bdc2213c595230b0657b2ec5523ac08c15e0ee3075ed",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Entropy/VonNeumann/Entropy.lean",
+      "original_sha256": "4ea31d6fe3015fd0af17f39cb86c538ebd53b5ce231a63b9a8f631fe551e5e4b",
+      "ported_sha256": "4ea31d6fe3015fd0af17f39cb86c538ebd53b5ce231a63b9a8f631fe551e5e4b",
+      "changed": false
+    },
+    {
+      "path": "QICLean/Init/Irreducible.lean",
+      "original_sha256": "3a0d2ef0b5c90ed226e920d51571edcad2f69d911c611c7c06d1678b0d96d174",
+      "ported_sha256": "3baa018e5a77c7b5d2d15a462263d249f3440ac0141def2fa3384111955055e8",
+      "changed": true
+    },
+    {
+      "path": "QICLean/Spectral/Eigenvalue/HermitianExtremalEigenvalues.lean",
+      "original_sha256": "41116e87bf922ac96d9e883dd3b00f63d3b0308408f2ab4c4c5c51c2e68b244f",
+      "ported_sha256": "2511ecb37728cf62e40218816a0c9535e1a750836175fbc6800602e05ffe9af6",
+      "changed": true
+    }
+  ]
+}

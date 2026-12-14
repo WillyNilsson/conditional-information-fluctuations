@@ -1,0 +1,29 @@
+import took 1.52s
+.olean serialization took 124ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 520ms
+tactic execution of Lean.Parser.Tactic.congr took 108ms
+tactic execution of Lean.Parser.Tactic.refine took 135ms
+cumulative profiling times:
+	.olean serialization 124ms
+	attribute application 0.252ms
+	congr simp thm 20.2ms
+	elaboration 178ms
+	fix level params 5.94ms
+	import 1.52s
+	initialization 31.8ms
+	instantiate metavars 5.39ms
+	interpretation 1.06s
+	let-to-have transformation 0.593ms
+	linting 45.4ms
+	module linting 0.00121ms
+	norm_num 6.77ms
+	overlappingInstancesLinter 9.69ms
+	parsing 26.2ms
+	process pre-definitions 30.1ms
+	ring 25.3ms
+	share common exprs 21.9ms
+	simp 632ms
+	tactic execution 1.06s
+	tacticAnalysis 81.4ms
+	type checking 343ms
+	typeclass inference 1.93s
