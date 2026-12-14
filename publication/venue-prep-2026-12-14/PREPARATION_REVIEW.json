@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-14",
+  "reviewer": "ChatGPT, preparation agent",
+  "scientific_source_commit": "7014513c7c18b0f4ed82a95111835bd0be97ad90",
+  "branch": "supervisor/2026-12-14-conditional-venue-prep",
+  "tracked_source_changes": [],
+  "existing_publication_and_verification_records_unchanged": true,
+  "scientific_document_body_byte_identical": true,
+  "bibliography_byte_identical": true,
+  "pdf_latex_two_pass_build": "passed",
+  "pdf_pages": 11,
+  "final_latex_warning_lines": [],
+  "visual_review": {
+    "all_pages_overview": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "detailed_pages": [
+      1,
+      4,
+      10,
+      11
+    ],
+    "result": "No clipping, overlapping text, missing glyphs or malformed equation/table layout observed."
+  },
+  "source_archive_members": [
+    "paper.tex",
+    "REFERENCES.bib"
+  ],
+  "lean_attachments_in_source_archive": false,
+  "all_json_parse": true,
+  "builder_python_parse": true,
+  "local_markdown_links_checked": [
+    {
+      "source": "publication/venue-prep-2026-12-14/PALOMAR_PORT_PLAN.md",
+      "target": "principal-claims.json"
+    },
+    {
+      "source": "publication/venue-prep-2026-12-14/README.md",
+      "target": "principal-claims.json"
+    },
+    {
+      "source": "publication/venue-prep-2026-12-14/README.md",
+      "target": "hexagon/conditional-information-fluctuations-hexagon-source.zip"
+    },
+    {
+      "source": "publication/venue-prep-2026-12-14/README.md",
+      "target": "hexagon/paper.pdf"
+    },
+    {
+      "source": "publication/venue-prep-2026-12-14/README.md",
+      "target": "hexagon-build.json"
+    },
+    {
+      "source": "publication/venue-prep-2026-12-14/README.md",
+      "target": "hexagon-metadata-draft.json"
+    },
+    {
+      "source": "publication/venue-prep-2026-12-14/README.md",
+      "target": "source-audit.json"
+    },
+    {
+      "source": "publication/venue-prep-2026-12-14/README.md",
+      "target": "prior-publication.json"
+    },
+    {
+      "source": "publication/venue-prep-2026-12-14/README.md",
+      "target": "../../PRIOR_ART.md"
+    },
+    {
+      "source": "publication/venue-prep-2026-12-14/README.md",
+      "target": "PALOMAR_PORT_PLAN.md"
+    }
+  ],
+  "recorded_release_source_hashes_matched": 126,
+  "recorded_command_log_hashes_matched": 112,
+  "audited_declarations": 1197,
+  "principal_declarations": 61,
+  "fresh_lean_replay_in_this_preparation": false,
+  "palomar_ready": false,
+  "palomar_blockers": [
+    "Current Lean v4.33.1 is below observed policy minimum v4.35.0-rc2.",
+    "All 112 committed Lean files lack module headers.",
+    "Independent allowed-import Challenge, verified Solution adapter, matching metadata and successful pinned full Palomar workflow are not yet prepared."
+  ],
+  "remaining_submission_work": [
+    "Supervisor selects exact venue/edition and reconciles the recorded prepared certXiv form.",
+    "Complete remaining venue account fields, including verified contact email if required."
+  ],
+  "external_submission_performed": false,
+  "independent_human_review_claimed": false
+}

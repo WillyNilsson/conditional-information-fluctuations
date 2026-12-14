@@ -1,0 +1,273 @@
+{
+  "scientific_source_commit": "7014513c7c18b0f4ed82a95111835bd0be97ad90",
+  "original_ci_source": "92d861ef2b17c14af122e570b3e23000b6196cfe",
+  "evidence_boundary": "Existing source-bound audited theorem types; this preparation performs source/log identity checks and no new Lean replay.",
+  "principal_declarations": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "EntropyFluctuation.ConditionalTraceMass.conditional_second_moment_spectral",
+      "type": "∀ {dA dB dC : ℕ} [inst : NeZero dA] [inst_1 : NeZero dB] [inst_2 : NeZero dC]\n  {ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC} (hρ : Matrix.PosDef ρ),\n  Matrix.trace ρ = 1 →\n    EntropyFluctuation.ConditionalTraceMass.conditionalSecondMoment ρ ≤\n      EntropyFluctuation.Scalar.coefficient (2 * EntropyFluctuation.Quantum.logConditionWidth hρ) *\n        EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "EntropyFluctuation.ConditionalTraceMass.conditional_variance_spectral",
+      "type": "∀ {dA dB dC : ℕ} [inst : NeZero dA] [inst_1 : NeZero dB] [inst_2 : NeZero dC]\n  {ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC} (hρ : Matrix.PosDef ρ),\n  Matrix.trace ρ = 1 →\n    EntropyFluctuation.ConditionalTraceMass.conditionalVariance ρ ≤\n      EntropyFluctuation.Scalar.coefficient (2 * EntropyFluctuation.Quantum.logConditionWidth hρ) *\n          EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ -\n        EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ ^ 2"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "EntropyFluctuation.ConditionalTraceMass.conditionalVariance_eq_centered_trace",
+      "type": "∀ {dA dB dC : ℕ} {ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC},\n  Matrix.PosDef ρ →\n    Matrix.trace ρ = 1 →\n      EntropyFluctuation.ConditionalTraceMass.conditionalVariance ρ =\n        (Matrix.trace\n            (ρ *\n              (EntropyFluctuation.ConditionalTraceMass.informationOperator ρ -\n                  EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ • 1) ^\n                2)).re"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "EntropyFluctuation.ConditionalTraceMass.conditional_zero_width",
+      "type": "∀ {dA dB dC : ℕ} [inst : NeZero dA] [inst_1 : NeZero dB] [inst_2 : NeZero dC]\n  {ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC} (hρ : Matrix.PosDef ρ),\n  Matrix.trace ρ = 1 →\n    EntropyFluctuation.Quantum.logConditionWidth hρ = 0 →\n      EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ = 0 ∧\n        EntropyFluctuation.ConditionalTraceMass.conditionalSecondMoment ρ = 0 ∧\n          EntropyFluctuation.ConditionalTraceMass.conditionalVariance ρ = 0"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "EntropyFluctuation.Sharpness.exists_quantum_secondMoment_violation",
+      "type": "∀ (b c : ℝ),\n  0 < b →\n    c < EntropyFluctuation.Scalar.coefficient (2 * b) →\n      ∃ k ρ,\n        ∃ (hρ : Matrix.PosDef ρ),\n          Matrix.trace ρ = 1 ∧\n            EntropyFluctuation.Quantum.logConditionWidth hρ = b ∧\n              c * EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ <\n                EntropyFluctuation.ConditionalTraceMass.conditionalSecondMoment ρ"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "EntropyFluctuation.Sharpness.exists_quantum_variance_violation",
+      "type": "∀ (b c : ℝ),\n  0 < b →\n    c < EntropyFluctuation.Scalar.coefficient (2 * b) →\n      ∃ k ρ,\n        ∃ (hρ : Matrix.PosDef ρ),\n          Matrix.trace ρ = 1 ∧\n            EntropyFluctuation.Quantum.logConditionWidth hρ = b ∧\n              c * EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ <\n                EntropyFluctuation.ConditionalTraceMass.conditionalVariance ρ"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "EntropyFluctuation.ConditionalTraceMass.conditional_second_moment_spectral_strict",
+      "type": "∀ {dA dB dC : ℕ} [inst : NeZero dA] [inst_1 : NeZero dB] [inst_2 : NeZero dC]\n  {ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC} (hρ : Matrix.PosDef ρ),\n  Matrix.trace ρ = 1 →\n    0 < EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ →\n      EntropyFluctuation.ConditionalTraceMass.conditionalSecondMoment ρ <\n        EntropyFluctuation.Scalar.coefficient (2 * EntropyFluctuation.Quantum.logConditionWidth hρ) *\n          EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "name": "EntropyFluctuation.ConditionalTraceMass.conditionalInformation_eq_entropies",
+      "type": "∀ {dA dB dC : ℕ} (ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC),\n  EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ =\n    EntropyFluctuation.ConditionalTraceMass.entropy (EntropyFluctuation.ConditionalTraceMass.marginalAB ρ) +\n          EntropyFluctuation.ConditionalTraceMass.entropy (EntropyFluctuation.ConditionalTraceMass.marginalBC ρ) -\n        EntropyFluctuation.ConditionalTraceMass.entropy (EntropyFluctuation.ConditionalTraceMass.marginalB ρ) -\n      EntropyFluctuation.ConditionalTraceMass.entropy ρ"
+    }
+  ],
+  "complete_claim_registry": [
+    {
+      "claim": "Conditional reference mass",
+      "scope": "Faithfulness and unit trace of the original tripartite matrix; actual partial traces and exponential reference.",
+      "declarations": [
+        "EntropyFluctuation.ConditionalTraceMass.conditionalReference_trace_le_one"
+      ]
+    },
+    {
+      "claim": "Sharp quantum conditional second moment and variance",
+      "scope": "Actual logarithmic condition number, including the zero-width endpoint.",
+      "declarations": [
+        "EntropyFluctuation.ConditionalTraceMass.conditional_second_moment_spectral",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_variance_spectral",
+        "EntropyFluctuation.ConditionalTraceMass.conditionalVariance_eq_centered_trace",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_zero_width",
+        "EntropyFluctuation.ConditionalTraceMass.conditionalInformation_nonneg",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_second_moment_of_width_le",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_variance_of_width_le"
+      ]
+    },
+    {
+      "claim": "Positive Petz likelihood moments",
+      "scope": "Every nonnegative order parameter; the reference is the actual exponential conditional reference.",
+      "declarations": [
+        "EntropyFluctuation.ConditionalTraceMass.conditional_petz_moment_spectral",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_petz_moment_of_width_le"
+      ]
+    },
+    {
+      "claim": "Optimality in genuine finite quantum states",
+      "scope": "Every prescribed b>0 and every smaller coefficient; constructed faithful trace-one matrices with exact width b.",
+      "declarations": [
+        "EntropyFluctuation.Sharpness.exists_quantum_secondMoment_violation",
+        "EntropyFluctuation.Sharpness.exists_quantum_variance_violation",
+        "EntropyFluctuation.Sharpness.exists_quantum_positiveMoment_violation"
+      ]
+    },
+    {
+      "claim": "Actual modular-vector stability",
+      "scope": "Actual marginal logarithms and Hilbert-Schmidt norms; exact equality result here requires faithfulness.",
+      "declarations": [
+        "EntropyFluctuation.ConditionalTraceMass.conditionalInformation_eq_entropies",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_vector_defect_sq",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_vector_stability",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_vector_exact"
+      ]
+    },
+    {
+      "claim": "General finite distributive lattice",
+      "scope": "Explicit Birkhoff reconstruction and common real dimension at most helpers+1, from a uniform modular-vector defect.",
+      "declarations": [
+        "EntropyFluctuation.LatticeStability.finite_distributive_error",
+        "EntropyFluctuation.LatticeStability.finite_distributive_approximation",
+        "EntropyFluctuation.LatticeStability.cut_lattice_approximation",
+        "EntropyFluctuation.LatticeStability.irreducible_card_le"
+      ]
+    },
+    {
+      "claim": "Actual omitted covariance eigenvalues",
+      "scope": "Actual Gram operator eigenvalue tail; the spectral approximation inequality is proved.",
+      "declarations": [
+        "EntropyFluctuation.CovarianceTail.gram_tail_le_error",
+        "EntropyFluctuation.CovarianceTail.gram_matrix_entry",
+        "EntropyFluctuation.CovarianceTail.finite_distributive_covariance_tail",
+        "EntropyFluctuation.CovarianceTail.cut_lattice_covariance_tail_of_squared_defect"
+      ]
+    },
+    {
+      "claim": "Nonuniform entropy certificate",
+      "scope": "Submodular scalar deficits and squared vector defects imply the telescoping nonnegative certificate and its error bound.",
+      "declarations": [
+        "EntropyFluctuation.LatticeStability.finite_distributive_nonuniform"
+      ]
+    },
+    {
+      "claim": "Nonuniform covariance certificate",
+      "scope": "Actual covariance tail controlled by the local telescoping certificates.",
+      "declarations": [
+        "EntropyFluctuation.CovarianceTail.finite_distributive_covariance_nonuniform"
+      ]
+    },
+    {
+      "claim": "Spectral information-vector width",
+      "scope": "Actual matrix self-information vector norm and reality of covariance with a state-commuting information observable.",
+      "declarations": [
+        "EntropyFluctuation.Quantum.selfInformationVector_norm_le_condition",
+        "EntropyFluctuation.Quantum.self_information_covariance_real"
+      ]
+    },
+    {
+      "claim": "Residual imaginary covariance",
+      "scope": "Complex inner product, modular defect and explicit nested-pair reality; expected commutators are not operator-norm commutativity.",
+      "declarations": [
+        "EntropyFluctuation.ImaginaryCovariance.imaginary_covariance_bound",
+        "EntropyFluctuation.ImaginaryCovariance.imaginary_covariance_width_bound",
+        "EntropyFluctuation.ImaginaryCovariance.antisymmetric_covariance_bound"
+      ]
+    },
+    {
+      "claim": "Gaussian minimum comparison",
+      "scope": "Actual standard Gaussian measure and an explicit coupling; this theorem does not establish an operational network CLT.",
+      "declarations": [
+        "EntropyFluctuation.GaussianCoupling.isonormal_covariance",
+        "EntropyFluctuation.GaussianCoupling.coupling_bad_probability",
+        "EntropyFluctuation.GaussianCoupling.lattice_minimum_comparison"
+      ]
+    },
+    {
+      "claim": "Strictness at positive information",
+      "scope": "Faithful finite states, positive spectral width and positive conditional information; strictly positive Petz order for its strict bound.",
+      "declarations": [
+        "EntropyFluctuation.ConditionalTraceMass.conditional_second_moment_spectral_strict",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_variance_spectral_strict",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_petz_moment_spectral_strict"
+      ]
+    },
+    {
+      "claim": "General active entropy constraint at faithful states",
+      "scope": "An arbitrary valid affine combination of actual subsystem entropies, saturated at a faithful normalized state. The entropy derivative is proved, not assumed.",
+      "declarations": [
+        "EntropyFluctuation.EntropyGradient.entropy_hasDerivAt_linear",
+        "EntropyFluctuation.EntropyGradient.active_entropy_constraint_faithful"
+      ]
+    },
+    {
+      "claim": "Actual subsystem and arbitrary-basis geometry",
+      "scope": "Entrywise partial traces and tensor embeddings, their covariance isometry, physical information-vector width, and exact basis transport.",
+      "declarations": [
+        "EntropyFluctuation.EntropyGradient.subsystem_action_inner",
+        "EntropyFluctuation.EntropyGradient.subsystemInformationVector_norm_le_condition",
+        "EntropyFluctuation.EntropyGradient.fin_triple_entropy",
+        "EntropyFluctuation.EntropyGradient.fin_triple_vector_defect",
+        "EntropyFluctuation.EntropyGradient.triple_conditional_stability"
+      ]
+    },
+    {
+      "claim": "End-to-end physical cut lattice",
+      "scope": "One faithful density matrix on an actual finite product basis. All cut marginals, entropy defects, vectors and covariance tails are constructed; subsystem consistency is proved.",
+      "declarations": [
+        "EntropyFluctuation.CanonicalCuts.cut_condition_stability",
+        "EntropyFluctuation.CanonicalCuts.physical_nonuniform_certificate",
+        "EntropyFluctuation.CanonicalCuts.physical_covariance_tail",
+        "EntropyFluctuation.CanonicalCuts.physical_low_rank_approximation",
+        "EntropyFluctuation.CanonicalCuts.physical_imaginary_covariance",
+        "EntropyFluctuation.CanonicalCuts.physical_gaussian_minimum_comparison"
+      ]
+    },
+    {
+      "claim": "Ideal optimization as a directed cut",
+      "scope": "Actual nonnegative edge capacities, a proved sufficient penalty and an attained optimum; no claim that Gaussian probability integration becomes exact polynomial-time computation.",
+      "declarations": [
+        "EntropyFluctuation.IdealMinCut.ideal_minimizes_iff_cut_minimizes",
+        "EntropyFluctuation.IdealMinCut.exists_minimum_cut_ideal"
+      ]
+    },
+    {
+      "claim": "General active entropy constraints including singular states",
+      "scope": "Arbitrary normalized amplitudes, positive semidefinite density matrices and pure states; the entropy derivative, including rank-changing directions, is proved.",
+      "declarations": [
+        "EntropyFluctuation.EntropyDilation.entropy_gram_hasDerivAt_curve",
+        "EntropyFluctuation.AmplitudeConstraints.active_entropy_constraint_amplitude",
+        "EntropyFluctuation.AmplitudeConstraints.active_entropy_constraint_posSemidef",
+        "EntropyFluctuation.AmplitudeConstraints.active_entropy_constraint_pure"
+      ]
+    },
+    {
+      "claim": "Exact strong-subadditivity saturation for arbitrary states",
+      "scope": "Actual positive semidefinite trace-one matrices, including singular marginals. Validity comes from the proved full SSA theorem.",
+      "declarations": [
+        "EntropyFluctuation.ConditionalTraceMass.conditionalInformation_nonneg_posSemidef",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_vector_exact_posSemidef",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_log_defect_zero_action",
+        "EntropyFluctuation.ConditionalTraceMass.conditional_moments_zero_posSemidef"
+      ]
+    }
+  ],
+  "written_only": [
+    "Manuscript Section 7 illustrative counterexample asymptotics and fixed-dimension continuity."
+  ],
+  "not_claimed": [
+    "Operational quantum-network central-limit theorem",
+    "Unrestricted seven-site reliable capacity formula",
+    "Independent human expert review",
+    "Established novelty or external acceptance"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "work": "A sharp spectral bound for conditional information fluctuations",
+  "source_repository": "WillyNilsson/conditional-information-fluctuations",
+  "observed_source_commit": "7014513c7c18b0f4ed82a95111835bd0be97ad90",
+  "public_source_releases": [
+    {
+      "repository": "WillyNilsson/conditional-information-fluctuations",
+      "commit": "e8b4e981481871d65daba94dd723c1124d9bef55",
+      "scope": "Initial standalone source release recorded in publication/SUBMISSION.md"
+    },
+    {
+      "repository": "WillyNilsson/OpenAIAnthropicMathExtensions",
+      "commit": "5c0745ad5bb87f0836fdc06f8fc49cc21ed2c511",
+      "path": "research/entropy-fluctuation-rigidity",
+      "scope": "Initial shared-repository copy recorded in publication/SUBMISSION.md"
+    }
+  ],
+  "certxiv": {
+    "status": "prepared-form-reported; no submitted identifier established",
+    "repository_record": "publication/SUBMISSION.md",
+    "observed_statement": "Final attachment and author-agreement steps remained pending as of 14 December 2026.",
+    "bibliographic_preflight": "Completed text/reference preflight is not a submission or verification-tier verdict.",
+    "exact_title_web_search": "No result returned by an exact-title certxiv.org search during preparation; this does not establish absence of a submission.",
+    "next_action": "Reconcile the existing prepared form/session before making another submission."
+  },
+  "related_but_distinct": [
+    "certxiv:2612.00084 (thermal-information-fluctuations)",
+    "certxiv:2612.00085 and certxiv:2612.00086 (information-fluctuations)"
+  ],
+  "palomar_submission_made_in_this_preparation": false,
+  "hexagon_submission_made_in_this_preparation": false,
+  "new_external_venue_approval": false
+}
