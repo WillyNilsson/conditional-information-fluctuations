@@ -35,7 +35,7 @@ theorem reciprocal_parameters (r : ℝ) (k : ℕ) (hr : 0 < r) (hk : 0 < k) :
   repeat' constructor
   all_goals
     unfold normalizer Analytic.denominator at *
-    field_simp <;> ring
+    field_simp; ring
 
 theorem information_eq_raw (r : ℝ) (k : ℕ) (hr : 0 < r) (hk : 0 < k) :
     information r k = Analytic.rawInformation r (1/(k : ℝ)) := by

@@ -1,0 +1,85 @@
+{
+  "reviewed_at_utc": "2026-12-15T02:47:11.144397+00:00",
+  "source_receipts": [
+    {
+      "run_id": 49448033323,
+      "job_id": 152214178037,
+      "status": "failed",
+      "successful_module_builds": 103,
+      "total_modules": 113,
+      "next_module": "EntropyFluctuation.SharpnessLimits",
+      "input_hashes_equal_original_142_input_freeze": true,
+      "all_103_success_log_hashes_verified": true,
+      "failed_log_sha256_verified": true,
+      "current_verification_json_absent": true,
+      "audit_or_fresh_replay_reached": false
+    },
+    {
+      "run_id": 49448037511,
+      "job_id": 152214191133,
+      "status": "failed",
+      "successful_module_builds": 103,
+      "total_modules": 113,
+      "next_module": "EntropyFluctuation.SharpnessLimits",
+      "input_hashes_equal_original_142_input_freeze": true,
+      "all_103_success_log_hashes_verified": true,
+      "failed_log_sha256_verified": true,
+      "current_verification_json_absent": true,
+      "audit_or_fresh_replay_reached": false
+    }
+  ],
+  "official_receipts": [
+    {
+      "run_id": 49448038087,
+      "job_id": 152214278293,
+      "status": "fail",
+      "stage": "solution-build",
+      "diagnostic_code": "solution.build_failed",
+      "challenge_provenance_trust_level": "high",
+      "challenge_untrusted_sources": [],
+      "challenge_canonical_olean_sha256": "7ed06264bf8db9d87cbfd9ac5a296e4178fab4bd20901de976eb10c8014c6a2d",
+      "definition_names": [],
+      "kernels": [],
+      "comparator_or_kernel_pass_claimed": false
+    },
+    {
+      "run_id": 49448033909,
+      "job_id": 152214234187,
+      "status": "fail",
+      "stage": "solution-build",
+      "diagnostic_code": "solution.build_failed",
+      "challenge_provenance_trust_level": "high",
+      "challenge_untrusted_sources": [],
+      "challenge_canonical_olean_sha256": "7ed06264bf8db9d87cbfd9ac5a296e4178fab4bd20901de976eb10c8014c6a2d",
+      "definition_names": [],
+      "kernels": [],
+      "comparator_or_kernel_pass_claimed": false
+    }
+  ],
+  "repair": {
+    "path": "formal/EntropyFluctuation/SharpnessLimits.lean",
+    "line_in_parent": 38,
+    "before": "field_simp <;> ring",
+    "after": "field_simp; ring",
+    "before_sha256": "023899e4494830cc4535e603402742f616a5f71df077365eb337948cf98b228c",
+    "after_sha256": "2eb48bbc23602480d320d8f237cdd93237e95332f15e286e5598f772eff688e7",
+    "only_proof_source_change_is_exact_one_line_replacement": true,
+    "theorem_statement_and_hypotheses_unchanged": true,
+    "warning_and_linter_settings_unchanged": true,
+    "local_validation": "Pure source/structure/hash checks only. No local Lean compilation or replay.",
+    "independent_ai_review": "Integration release agent read the surrounding proof and judged the proposed one-line change consistent with the reported linter failure; hosted rebuild remains decisive."
+  },
+  "numerical_pr_receipt": {
+    "run_id": 49448037511,
+    "job_id": 152214190783,
+    "artifact_id": 16836403398,
+    "zip_sha256": "f42d603978a2388cf68d1dca68b0155651689c5481fcf5234bb837ce362ccce2",
+    "zip_digest_verified_locally": true,
+    "status": "passed",
+    "matrix_case_count": 300,
+    "near_markov_case_count": 6,
+    "scope": "Numerical diagnostics; no theorem verification implied."
+  },
+  "ready_for_publication_or_intake": false,
+  "limitations": "Neither candidate has a full source audit, fresh replay, Comparator pass or official preflight pass. Original hosted receipts certify only the exact parent candidate and stages actually reached."
+}

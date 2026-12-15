@@ -26,6 +26,12 @@
     "historical_sha256": "c9206bcd4d7117d1dae3849e95c2268c1f263fc9bdca0f8e53db3e9dd752dea7"
   },
   {
+    "path": "formal/EntropyFluctuation/SharpnessLimits.lean",
+    "historical_sha256": "5d2af05461cd14a0e3ac4422795191ded935a162e69c9b233fb31339baf7087a",
+    "reason": "The first hosted Lean 4.35 runs reject the redundant all-goals combinator in reciprocal_parameters. Replace field_simp <;> ring with field_simp; ring inside the existing all_goals block. The theorem type, hypotheses, proof steps and strict warning/linter settings are unchanged. Hosted revalidation remains required.",
+    "normalized_sha256": "ae0d1451fd473e1da4a2766cdbfff0819e7bd73ac29669f0cce70d369958eb26"
+  },
+  {
     "path": "formal/EntropyFluctuation/TensorIndex.lean",
     "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
     "alias_replacements": {
