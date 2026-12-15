@@ -1,0 +1,19 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+QKJGMV+LMRoman17-Regular             Type 1            Custom           yes yes yes      8  0
+KMJBKA+LMRoman12-Regular             Type 1            Custom           yes yes yes      9  0
+YZISYY+LMRoman12-Bold                Type 1            Custom           yes yes yes     11  0
+MIRTVM+LMRoman10-Regular             Type 1            Custom           yes yes yes     12  0
+TTLINP+LMMathItalic10-Regular        Type 1            Custom           yes yes yes     13  0
+MIRTVM+LMRoman10-Regular             Type 1            Custom           yes yes yes     14  0
+UWJNGG+LMRoman7-Regular              Type 1            Custom           yes yes yes     15  0
+PVSEJL+LMMathSymbols10-Regular       Type 1            Custom           yes yes yes     16  0
+BXHHEU+LMMathSymbols7-Regular        Type 1            Custom           yes yes yes     17  0
+SLHBAQ+LMMathItalic7-Regular         Type 1            Custom           yes yes yes     18  0
+PEQBNR+LMRoman10-Bold                Type 1            Custom           yes yes yes     26  0
+PEQBNR+LMRoman10-Bold                Type 1            Custom           yes yes yes     27  0
+WCYAWR+LMMathExtension10-Regular     Type 1            Custom           yes yes yes     31  0
+VVZKPQ+MSBM10                        Type 1            Builtin          yes yes yes     40  0
+LADYZX+LMMathSymbols5-Regular        Type 1            Custom           yes yes yes     64  0
+OCBCEH+LMRoman10-Italic              Type 1            Custom           yes yes yes     92  0
+BCTOAJ+LMMono10-Regular              Type 1            Custom           yes yes yes     94  0

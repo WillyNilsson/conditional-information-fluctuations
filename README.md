@@ -52,6 +52,10 @@ The quantum dependencies are included as source proofs. The port to the pinned L
 
 The authoritative record is [results/formal/verification.json](results/formal/verification.json), with its [CI provenance](results/formal/ci-provenance.json) and complete logs. All 126 proof and configuration hashes match the checked source. [formal/CLAIMS.json](formal/CLAIMS.json) maps the principal claims to their exact declaration names. [VERIFICATION.md](VERIFICATION.md) explains the trust base and scope.
 
+## Publication and editorial edition
+
+The first edition is [certXiv:2612.00093v1](https://certxiv.org/abs/certxiv:2612.00093v1). The current manuscript contains the reviewed 15 December editorial corrections and uses the same Lean 4.33.1 proof sources and historical verification evidence. See [the revision package](publication/venue-prep-2026-12-15/README.md) for the exact changes, prior publication, typeset source and review. A new venue submission is a separate recorded action.
+
 ## Read the complete work
 
 - [Manuscript with written proofs](MANUSCRIPT.md)

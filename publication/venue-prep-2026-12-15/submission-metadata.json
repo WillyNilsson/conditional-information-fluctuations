@@ -1,0 +1,29 @@
+{
+  "status": "reviewed-editorial-candidate; live venue intake still to be reconciled",
+  "title": "A sharp spectral bound for conditional information fluctuations",
+  "subtitle": "Quantitative stability of entropy constraints and quantum network cut models",
+  "author": {
+    "name": "Willy Nilsson",
+    "affiliation": "Independent researcher",
+    "orcid": "0009-0001-8081-528X",
+    "role": "Research direction and orchestration"
+  },
+  "ai_role": "ChatGPT performed mathematical development, Lean formalization, implementation, internal review and writing; imported Mathlib and QICLean proofs retain upstream credit.",
+  "human_understanding": "No human mathematical checking or understanding is represented as established.",
+  "proposed_license": "CC-BY-4.0",
+  "prior_publication": {
+    "venue": "certXiv",
+    "id": "certxiv:2612.00093v1",
+    "url": "https://certxiv.org/abs/certxiv:2612.00093v1",
+    "published_utc": "2026-12-14T18:55:20Z",
+    "license": "CC-BY-4.0",
+    "proof_source_commit": "48c7d9b547d6457355599e21167b38c0153d98e4",
+    "prepared_manuscript_package_commit": "a2a2cc90023c8fedb901b88ae35fc538cce8dfdf"
+  },
+  "source_zip": "hexagon/conditional-information-fluctuations-hexagon-source.zip",
+  "pdf": "hexagon/paper.pdf",
+  "main_tex": "paper.tex",
+  "proof_evidence": "Unchanged historical Lean4.33.1 source-bound evidence; this editorial build is not a new proof replay.",
+  "venue_form_schema_checked": false,
+  "external_submission_performed": false
+}

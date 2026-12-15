@@ -1,0 +1,55 @@
+{
+  "preserved_proof_source_commit": "48c7d9b547d6457355599e21167b38c0153d98e4",
+  "edition": "Editorial revision, 15 December 2026; no new certXiv version deposited",
+  "prior_publication": "https://certxiv.org/abs/certxiv:2612.00093v1",
+  "original_generated_tex_sha256": "537ae649c333bec38a50ea8ecc65cd0d2ca2365a2a980378fcb760b7d62ad0dc",
+  "bibliography_sha256": "60cb4ce892c9b6c2b07b4ea4334ef3fc63ea07fec50c3a62a4d761f159396076",
+  "changes": [
+    "Human-only author and PDF-author metadata for this venue package; current reviewed editorial body and AI contribution credit retained verbatim. Relative to certXiv v1, the manuscript has the separately documented editorial corrections; proof sources and mathematical results are unchanged."
+  ],
+  "document_body_identical_to_current_generated_editorial_source": true,
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "local_format_recovery_used": true,
+  "commands": [
+    {
+      "command": [
+        "pdflatex",
+        "-halt-on-error",
+        "-interaction=nonstopmode",
+        "-no-shell-escape",
+        "paper.tex"
+      ],
+      "pass": 1,
+      "exit_code": 0,
+      "log": "evidence/pdflatex-pass-1.txt",
+      "log_sha256": "81237580d5d77b0ba4b4750c289c028c76b348b8fad42c2d257c3577b4aa86fe"
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-halt-on-error",
+        "-interaction=nonstopmode",
+        "-no-shell-escape",
+        "paper.tex"
+      ],
+      "pass": 2,
+      "exit_code": 0,
+      "log": "evidence/pdflatex-pass-2.txt",
+      "log_sha256": "689d2fc9a32ce1a4e8ee649701df8f9a23d3000c4c8168190cac5697e71fcabf"
+    }
+  ],
+  "pages": 12,
+  "final_warning_lines": [],
+  "submission_archive_members": [
+    "paper.tex",
+    "REFERENCES.bib"
+  ],
+  "lean_attachments_in_submission_archive": false,
+  "outputs_sha256": {
+    "paper.tex": "e613d056686ca8b46757537855b40c648728f77567690369135dd906839c2369",
+    "REFERENCES.bib": "60cb4ce892c9b6c2b07b4ea4334ef3fc63ea07fec50c3a62a4d761f159396076",
+    "paper.pdf": "c9bb3f99faf826b4c780b2d8bf465b749bda5188159ff3961b2518710e350be2",
+    "conditional-information-fluctuations-hexagon-source.zip": "dacfd860a3658c1c92401a4a9f9e5780fdb16284a0e68ae57e4510e5fdf33916"
+  },
+  "external_submission_performed": false
+}

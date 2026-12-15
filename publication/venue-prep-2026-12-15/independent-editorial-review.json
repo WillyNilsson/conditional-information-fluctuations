@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "reviewed_at_utc": "2026-12-15T00:00:40.267366+00:00",
+  "reviewer": "independent supervisor audit /root/number_field_audit",
+  "decision": "Accept the inherited editorial patch as mathematically unchanged and accurately source-bound. Add explicit prior-publication/current-edition disclosure before a prospective Hexagon upload and freeze the resulting built edition. This review does not itself authorize or perform an external submission.",
+  "repository": "WillyNilsson/conditional-information-fluctuations",
+  "base_commit": "48c7d9b547d6457355599e21167b38c0153d98e4",
+  "base_tree": "1e65f62071c264288d1cd2745c77039a4db772da",
+  "working_checkout_read_only": "/home/agent/conditional-editorial-20261215",
+  "patch": {
+    "path": "/tmp/willy-supervisor-continuation-20261215/research/supervision/2026-12-14-current-coverage-release/conditional-review-response/proposed-next-edition.patch",
+    "sha256": "3c98efadea079f7a09cd9c6eac3993dd4b5d714f7ec8599cd1e6dfcdf1046a0e",
+    "files": [
+      "MANUSCRIPT.md",
+      "REFERENCES.bib",
+      "VERIFICATION.md",
+      "build_paper.py"
+    ],
+    "actual_working_four_file_hashes_match_proposal": true
+  },
+  "mathematical_change_review": {
+    "conclusion": "No mathematical statement, hypothesis, equation, proof source or claim-map change in the patch. Only related-work sentence/reference removal and explicit existing-theorem/evidence explanations.",
+    "sections_1_to_7_byte_unchanged": true,
+    "equation_tags_unchanged": true,
+    "formal_sources_changed": [],
+    "scope_limit": "This is an editorial delta and named covariance correspondence audit, not a new whole-manuscript mathematical review or novelty determination."
+  },
+  "citations": {
+    "used_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "map": {
+      "1": "LiebRuskai1973",
+      "2": "Ruskai2002",
+      "3": "BertaSeshadreesanWilde2015",
+      "4": "NussbaumSzkola2009",
+      "5": "VanErvenEtAl2015",
+      "6": "SasonVerdu2016",
+      "7": "HaydenJozsaPetzWinter2004",
+      "8": "OpenAIAreaLaw2026",
+      "9": "PicardQueyranne1980",
+      "10": "CompanionNetwork2026",
+      "11": "ThermalCompanion2026"
+    },
+    "bibkeys": [
+      "LiebRuskai1973",
+      "Ruskai2002",
+      "BertaSeshadreesanWilde2015",
+      "NussbaumSzkola2009",
+      "VanErvenEtAl2015",
+      "SasonVerdu2016",
+      "HaydenJozsaPetzWinter2004",
+      "OpenAIAreaLaw2026",
+      "PicardQueyranne1980",
+      "CompanionNetwork2026",
+      "ThermalCompanion2026"
+    ],
+    "exact_key_cover": true,
+    "exact_numeric_cover": true,
+    "removed_key_absent": true
+  },
+  "covariance_mapping": {
+    "conclusion": "Correct composition, with the following visible hypotheses. The sharper m+1 bound is a composition of existing declarations, not claimed to be a new named physical wrapper.",
+    "actual_field": {
+      "declaration": "EntropyFluctuation.CanonicalCuts.latticeVector",
+      "module": "formal/EntropyFluctuation/CanonicalCutLattice.lean",
+      "meaning": "Actual centered marginal-information vectors on a common Hilbert-Schmidt space, with an actual subsystem map cuts : LatticeHom L (Finset Sites)."
+    },
+    "physical_defect": {
+      "declaration": "EntropyFluctuation.CanonicalCuts.lattice_norm_defect",
+      "module": "formal/EntropyFluctuation/CanonicalCutField.lean",
+      "hypotheses": [
+        "Finite nonempty local basis types",
+        "rho.PosDef on top marginal product space",
+        "rho.trace = 1",
+        "epsilon >= 0",
+        "Every actual lattice entropy deficit <= epsilon"
+      ],
+      "output": "Norm defect <= sqrt(coefficient(2*logConditionWidth rho)*epsilon)."
+    },
+    "generic_tail": {
+      "declaration": "EntropyFluctuation.CovarianceTail.finite_distributive_covariance_tail",
+      "module": "formal/EntropyFluctuation/CovarianceTail.lean",
+      "hypotheses": [
+        "Finite distributive lattice with bottom",
+        "Finite-dimensional real inner-product ambient space",
+        "Pairwise norm defect <= delta"
+      ],
+      "output": "Actual real Gram eigenvalue tail beyond card(Irreducibles L)+1 <= delta^2 * sum_x ((irreducibleCard x - 1)_+)^2. The real restriction of complex Hilbert-Schmidt space introduces no factor of two."
+    },
+    "upper_width": {
+      "declaration": "EntropyFluctuation.Scalar.coefficient_monotone",
+      "module": "formal/EntropyFluctuation/ScalarMonotonicity.lean",
+      "use": "2*actual log-condition width <= 2*b, multiply by nonnegative epsilon and take the nonnegative square root. epsilon >= 0 also follows from the actual nonnegative deficit and a bound at a lattice element."
+    },
+    "helper_count": {
+      "declaration": "EntropyFluctuation.LatticeStability.irreducible_card_le",
+      "module": "formal/EntropyFluctuation/LatticeStability.lean",
+      "hypothesis": "Injective LatticeHom L (Finset Helpers).",
+      "output": "m=card(Irreducibles L) <= card Helpers=h. The helper-coordinate injection is combinatorial; it does not supply independent quantum marginal consistency."
+    },
+    "physical_h_plus_1": {
+      "declaration": "EntropyFluctuation.CanonicalCuts.physical_covariance_tail",
+      "module": "formal/EntropyFluctuation/CanonicalNetwork.lean",
+      "output": "The h+1 tail with actual spectral width. Monotonicity supplies the manuscript upper bound b."
+    },
+    "singular_ambient": {
+      "declarations": [
+        "EntropyFluctuation.TensorSubsystems.ambient_information_covariance",
+        "EntropyFluctuation.TensorSubsystems.ambient_information_real_covariance"
+      ],
+      "module": "formal/EntropyFluctuation/AmbientCovariance.lean",
+      "hypothesis": "Larger ambient rho.PosSemidef; exact product-factor equivalences. The separately used top marginal remains faithful.",
+      "boundary": "Does not claim arbitrary singular top marginal, operator commutativity, operational central-limit theorem or unrestricted network capacity."
+    }
+  },
+  "historical_replay": {
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "receipt": "results/formal/verification.json",
+    "receipt_sha256": "b4508ed0533eaa49f644aca0545c393eee72964ee0a68db83ca7a1bb86c0427e",
+    "release_input_checks": {
+      "count": 126,
+      "mismatches": []
+    },
+    "rebuilt_source_checks": {
+      "count": 110,
+      "mismatches": []
+    },
+    "command_log_checks": {
+      "count": 112,
+      "mismatches": []
+    },
+    "audit": {
+      "rows": 1197,
+      "groups": 19,
+      "names": 61,
+      "missing": [],
+      "unexpected_axioms": [],
+      "all_command_exits_zero": true
+    },
+    "fresh_replay": {
+      "command": [
+        "/home/runner/.elan/toolchains/leanprover--lean4---v4.33.1/bin/leanchecker",
+        "--fresh",
+        "-v",
+        "EntropyFluctuation"
+      ],
+      "exit_code": 0,
+      "seconds": 506.034,
+      "log": "kernel-replay.log",
+      "log_sha256": "5665b392fad3317e0ff2f21325308c8e3f13d3475485ebaa69c35a338a6f1055"
+    },
+    "kernel_log_text": "replaying EntropyFluctuation with --fresh\n",
+    "github_live_check": {
+      "url": "https://github.com/WillyNilsson/OpenAIAnthropicMathExtensions/actions/runs/49184969795",
+      "head_sha": "92d861ef2b17c14af122e570b3e23000b6196cfe",
+      "status": "completed",
+      "conclusion": "success",
+      "updated_at": "2026-12-14T00:53:19Z"
+    },
+    "boundary": "Legacy AuditAll uses Lean collectAxioms on package/private namespace declarations. Do not describe this as the new Lean4.35 raw private-body walker. Fresh replay is a separate Lean-kernel process, not an independently implemented checker. The short log alone does not establish termination; the source-bound complete structured receipt records it."
+  },
+  "venue_replay": {
+    "source_commit": "48c7d9b547d6457355599e21167b38c0153d98e4",
+    "job_id": "job-168113a27555",
+    "url": "https://certxiv.org/api/v1/jobs/job-168113a27555",
+    "status": "verified",
+    "earned_tcb": "TCB-0",
+    "proof_system": "Lean 4 (v4.33.1)",
+    "finished_at": "2026-12-14T19:13:39+00:00",
+    "merkle_root": "158f601d80c1d14a931a316f3d0377b573e179bf1d37ac41198ae0bab14be37d",
+    "compiled_files_reported": 61,
+    "detected_names": 50,
+    "generic_verified_records": 15,
+    "author_mappings": 19,
+    "author_mappings_linked_at_historical_observation": 0,
+    "ordinary_leanchecker_only": true,
+    "python_diagnostics_run": false,
+    "snapshot_hash_checks": [
+      {
+        "path": "/tmp/willy-supervisor-continuation-20261215/research/supervision/2026-12-14-current-coverage-release/conditional-certxiv-verification/job.json",
+        "sha256": "af8aa127fab86a8dd213a2b5f07fc1f373a96224f57bacd54aefe0638f2d73f7",
+        "matches_preserved_triage": true
+      },
+      {
+        "path": "/tmp/willy-supervisor-continuation-20261215/research/supervision/2026-12-14-current-coverage-release/conditional-certxiv-verification/report.json",
+        "sha256": "88bf9589e8a9e0205bb8aaf45a0be5c7d5c30b1eecd527a70b4d4fe0e9c63568",
+        "matches_preserved_triage": true
+      },
+      {
+        "path": "/tmp/willy-supervisor-continuation-20261215/research/supervision/2026-12-14-current-coverage-release/conditional-certxiv-verification/paper-record.json",
+        "sha256": "60335b04ba62d9212c94de18bf9dc234c93c55db7440273d8c76d258874fa736",
+        "matches_preserved_triage": true
+      }
+    ],
+    "live_refresh": "Attempted public web open of job/report; the tool returned inaccessible. This review corroborates historical source-preserved snapshots, not a new live venue-status assertion.",
+    "boundary": "No evidence that noncredited vendored scanner rows imply a failed transitive import closure; preserve distinction between scanner listing, complete source rebuild and historical claim mapping."
+  },
+  "build_observation": {
+    "parent_rebuilt_outputs": true,
+    "hash_receipt": {
+      "hash_mismatches": [],
+      "pandoc": "pandoc 3.1.11.1",
+      "tectonic": "Tectonic 0.17.0"
+    },
+    "pdf_sha256": "00f17d5dce92990795ca76f842a344138808198f332fa0caa6cb84a40ac99c14",
+    "boundary": "I checked build-receipt hashes; I did not perform a new typeset build or visual PDF review. A subsequent added edition note requires regenerated outputs and updated receipt."
+  },
+  "required_edition_note": {
+    "priority": "Before prospective new Hexagon package/submission",
+    "suggested_text": "This manuscript is an editorial revision of certXiv:2612.00093v1, published on 14 December 2026, whose preserved source is commit 48c7d9b547d6457355599e21167b38c0153d98e4. The present revision removes one contextual citation and clarifies the correspondence to existing covariance theorems and the historical verification evidence; the mathematical results and Lean 4.33.1 proof sources are unchanged. The separate Lean 4.35.0 Palomar port is a distinct proof edition and is not the edition described by these historical replay receipts.",
+    "metadata_actions": [
+      "Use the prospective edition date in a revision note; preserve original creation/publication dates as history.",
+      "Do not call it certXiv v2 unless a v2 deposit exists.",
+      "Carry the certXiv identifier and exact predecessor commit into new Hexagon metadata/prior-publication record.",
+      "Keep the historical venue-prep-2026-12-14 prior-publication.json unchanged as history; its pre-submission status is stale and must not be copied as current metadata.",
+      "Regenerate source/PDF/hash receipt after any edition note.",
+      "Freeze exact source and artifact hashes for supervisor venue assessment."
+    ]
+  },
+  "separate_port": {
+    "path": "/workspace/scratch/f1a1d7838d14/conditional-port-review",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "boundary": "Separate active port, six Comparator theorems, fixed matrix definitions, private-body audit/fresh replay and full official Palomar gate. None of its prospective completion claims is inferred from old 4.33.1 evidence."
+  },
+  "actions_performed": [
+    "Read-only source/proof/metadata comparison",
+    "Independent local hash and citation-map checks",
+    "Read-only live GitHub historical workflow check",
+    "Wrote this review JSON and static checks under /tmp"
+  ],
+  "actions_not_performed": [
+    "No edit to source checkout or shared registry",
+    "No new Lean compilation/replay",
+    "No external submission or messaging",
+    "No independent human review",
+    "No fresh full primary-literature theorem audit"
+  ],
+  "final_observations": [
+    {
+      "observed_at_utc": "2026-12-15T00:07:56.470080+00:00",
+      "decision": "Final source delta remains editorial; the explicit prior-publication/version note addresses the earlier recommendation. No mathematical statement or proof-source change identified. Accept this final editorial package for the already-authorized supervisor venue assessment.",
+      "additional_changes_reviewed": [
+        "Revision date changed to Editorial revision, 15 December 2026.",
+        "Added exact certXiv v1 URL, 14 December 2026 publication date and 48c7d9b predecessor commit; explicitly states unchanged mathematical results / Lean 4.33.1 sources and separates the 4.35.0 Palomar port.",
+        "Split the long covariance theorem reference into name plus namespace without changing declaration identity or claimed composition.",
+        "Raised TeX emergencystretch from 3em to 10em; this changes line layout only.",
+        "Hexagon TeX author and PDFauthor list only Willy Nilsson, while Section 9 retains ChatGPT mathematical, formalization, implementation, review and writing credit."
+      ],
+      "sections_abstract_through_7_byte_unchanged": true,
+      "all_equation_tags_unchanged": true,
+      "proof_or_historical_receipt_changes": [],
+      "exact_prior_url_present": true,
+      "body_matches_current_generated_tex": true,
+      "human_only_author_metadata": true,
+      "ai_credit_preserved": true,
+      "source_hashes": {
+        "MANUSCRIPT.md": "1e27b7077bb95dcc485d3a7b413ea445b1f05392502d9d83830b40d0c71c5fd9",
+        "REFERENCES.bib": "60cb4ce892c9b6c2b07b4ea4334ef3fc63ea07fec50c3a62a4d761f159396076",
+        "VERIFICATION.md": "ab38aabdc1f3de2cb79a2304e8338b790d27012248f5910f68d09d022289cd68",
+        "build_paper.py": "469ad2def79630dd67833b723cf7edbcd2936fe86db181f58f72ace05b9aa381",
+        "publication/manuscript_source.tex": "537ae649c333bec38a50ea8ecc65cd0d2ca2365a2a980378fcb760b7d62ad0dc"
+      },
+      "built_package": {
+        "path": "/home/agent/conditional-editorial-20261215/publication/venue-prep-2026-12-15",
+        "receipt_sha256": "2147adba94862897ea331f1cce36e637f5b1118197e8ee6a2bb2f84e8ba790fb",
+        "pages": 12,
+        "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+        "build_commands": [
+          {
+            "pass": 1,
+            "exit_code_in_receipt": 0,
+            "sha256_match": true,
+            "warning_lines": [
+              "Package longtable Warning: Column widths have changed",
+              "Package longtable Warning: Table widths have changed. Rerun LaTeX.",
+              "LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right."
+            ]
+          },
+          {
+            "pass": 2,
+            "exit_code_in_receipt": 0,
+            "sha256_match": true,
+            "warning_lines": []
+          }
+        ],
+        "output_hashes": {
+          "paper.tex": "e613d056686ca8b46757537855b40c648728f77567690369135dd906839c2369",
+          "REFERENCES.bib": "60cb4ce892c9b6c2b07b4ea4334ef3fc63ea07fec50c3a62a4d761f159396076",
+          "paper.pdf": "c9bb3f99faf826b4c780b2d8bf465b749bda5188159ff3961b2518710e350be2",
+          "conditional-information-fluctuations-hexagon-source.zip": "dacfd860a3658c1c92401a4a9f9e5780fdb16284a0e68ae57e4510e5fdf33916"
+        },
+        "all_output_hashes_match": true,
+        "zip_members": [
+          "paper.tex",
+          "REFERENCES.bib"
+        ],
+        "zip_member_bytes_match_sources": true,
+        "zip_bytes": 18204,
+        "expanded_bytes": 46626,
+        "only_tex_and_bib_no_lean_attachments": true
+      },
+      "visual_review": "Parent reports overview of all 12 pages and detailed inspection of pages 4, 10, 11. This child independently checked source/receipt/package identity, not visual rendering.",
+      "new_compilation_or_replay_performed_by_this_review": false,
+      "external_action_performed": false
+    }
+  ]
+}

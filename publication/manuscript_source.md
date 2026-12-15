@@ -2,7 +2,7 @@
 title: "A sharp spectral bound for conditional information fluctuations"
 subtitle: "Quantitative stability of entropy constraints and quantum network cut models"
 author: "Willy Nilsson, research direction; ChatGPT, mathematics and writing"
-date: "13 December 2026"
+date: "Editorial revision, 15 December 2026"
 bibliography: REFERENCES.bib
 csl: publication/ieee.csl
 geometry: margin=25mm
@@ -13,7 +13,7 @@ urlcolor: blue
 header-includes:
   - '\usepackage{amsmath,amssymb,mathtools}'
   - '\usepackage{microtype}'
-  - '\setlength{\emergencystretch}{3em}'
+  - '\setlength{\emergencystretch}{10em}'
 ---
 
 # Abstract
@@ -458,7 +458,7 @@ Strong subadditivity, its exponential formulation, and quantum Markov equality c
 
 Quantitative control of modular operators from small conditional mutual information also predates this note. The marginal-phase comparison in the OpenAI area-law manuscript [@OpenAIAreaLaw2026, Lemma 5.2] gives a bound without a spectral lower bound. Differentiating that phase estimate at zero yields, as an inference, a squared modular-vector defect bound of order $I\log(ed/I)$ at small $I$, with a dimension parameter and a universal constant. The present estimate is linear in $I$ when $b$ is fixed, has an explicit best coefficient, and comes with compatible-marginal sharpness examples. It makes a stronger resource assumption. It should not be described as the first CMI-to-modular-defect estimate.
 
-The exact entropy-cut lattice identity and $h+1$ rank reduction already appear in the repository at commit `612f037c56b35f3f3ff63a318060444acd8fb944` [@CompanionNetwork2026]. Here they serve as the equality boundary for the quantitative reconstruction, covariance-tail and Gaussian-comparison estimates. The larger observation that joint processing can exceed componentwise descriptions is also part of existing tensor-network resource theory [@ChristandlEtAl2024].
+The exact entropy-cut lattice identity and $h+1$ rank reduction already appear in the repository at commit `612f037c56b35f3f3ff63a318060444acd8fb944` [@CompanionNetwork2026]. Here they serve as the equality boundary for the quantitative reconstruction, covariance-tail and Gaussian-comparison estimates.
 
 A targeted primary-source search did not identify Theorems 1 and 2 with the same global spectral parameter and sharpness construction, or the combined quantitative lattice statement. This is a bounded literature audit, not a proof of novelty. The proposed contribution is those precise formulations and their proofs. No independent human review or scientific acceptance has occurred.
 
@@ -468,13 +468,19 @@ The unrestricted asymptotic capacity of the companion seven-site network is not 
 
 # 9. Verification and reproducibility
 
+This is an editorial revision of [certXiv:2612.00093v1](https://certxiv.org/abs/certxiv:2612.00093v1), published on 14 December 2026, based on repository source `48c7d9b547d6457355599e21167b38c0153d98e4`. It removes one contextual citation and clarifies the theorem correspondence and historical verification evidence. The mathematical results and Lean 4.33.1 proof sources are unchanged. The separate Lean 4.35.0 Palomar port is not the proof edition described here.
+
 The accompanying formal project covers Theorems 1 and 2 from an actual faithful complex density matrix: its entrywise partial traces, exponential conditional reference, trace-mass bound, spectral overlap law, exact moments, sharp constants, and centered variance. The reference mass is derived from quantum data processing and unnormalized Klein, whose source proofs are included. The explicit sharpness tables are actual positive diagonal density matrices with unit trace, the prescribed spectral width and proved asymptotic ratios. Strictness at positive information is also checked.
 
 Proposition 3 is formalized for arbitrary positive semidefinite states and pure states. The entropy derivative at singular marginals is proved inside the project. A direct specialization uses the included full strong-subadditivity theorem to obtain (11), and the vanishing of its actual logarithmic defect on the square-root state, without faithfulness.
 
 Theorem 4 and the estimates (12)--(17) are formalized through the actual product-basis marginal construction, general finite distributive lattices, real Gram eigenvalue tails, the nonuniform entropy certificate, nested-covariance reality, and a Gaussian process with the stated covariance. The reduction of minimum ideal weight to a directed cut is also proved. A separate covariance isometry identifies calculations on the faithful top marginal with the corresponding calculations in any ambient positive semidefinite state, including a purification. Full ambient faithfulness is therefore unnecessary for the network application.
 
+The declaration `finite_distributive_covariance_tail` in `CovarianceTail` gives the sharper $m+1$ covariance tail in (14) when applied to the actual field `CanonicalCuts.latticeVector`. Its norm-defect hypothesis is supplied by `CanonicalCuts.lattice_norm_defect`; `Scalar.coefficient_monotone` permits the upper bound $b$ on the actual spectral width. The count $m$ is `Fintype.card (Irreducibles L)`. An injective helper-coordinate lattice map gives $m\le h$ through `LatticeStability.irreducible_card_le`, and `CanonicalCuts.physical_covariance_tail` records the resulting $h+1$ bound. These declarations all lie in the `EntropyFluctuation` namespace.
+
 The root Lean library imports every project proof module. The release verifier rebuilds all project and reachable vendored quantum sources, recursively checks the axioms of all project declarations, requires every declaration in the claim registry to be present, and replays the complete imported environment with Lean's kernel. Only `propext`, `Classical.choice` and `Quot.sound` are allowed. The exact machine receipts, declaration types, logs and source hashes are in `results/formal`. This is replay using Lean's own kernel, rather than an independently implemented proof checker.
+
+For the preserved version-1 source `48c7d9b547d6457355599e21167b38c0153d98e4`, [certXiv verification job `job-168113a27555`](https://certxiv.org/api/v1/jobs/job-168113a27555) completed with TCB-0 on 14 December 2026. Its [public report](https://certxiv.org/objects/verifications/job-168113a27555/TKYTJKNBQD6YS7VAV4KAEZRDTA/report.json) records a successful build and Lean kernel replay. This later venue replay is separate from the source-bound fresh replay documented in `VERIFICATION.md`. At the recorded observation, the venue had not linked its nineteen author claim mappings to standing declaration checks; the venue label does not certify those mappings or scientific novelty.
 
 The formal scope is the principal results and quantitative consequences just listed. The illustrative counterexample asymptotics and fixed-dimension continuity discussion in Section 7 retain written arguments and numerical diagnostics; they are not included in the Lean claim registry. Neither this project nor its Gaussian formalization establishes the unrestricted quantum network capacity or an operational central-limit theorem discussed in Section 8.
 
