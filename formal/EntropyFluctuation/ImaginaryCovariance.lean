@@ -1,5 +1,9 @@
-import EntropyFluctuation.CovarianceTail
-import Mathlib.Analysis.Complex.Norm
+module
+
+public import EntropyFluctuation.CovarianceTail
+public import Mathlib.Analysis.Complex.Norm
+
+@[expose] public section
 
 /-! Control of imaginary covariance from actual modular defects and the
 nested-pair reality property of information vectors. -/
@@ -83,3 +87,5 @@ theorem antisymmetric_covariance_bound (f : L → E) (δ : ℝ)
 
 end
 end EntropyFluctuation.ImaginaryCovariance
+
+end -- Palomar public export section

@@ -1,11 +1,16 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: TNLean contributors
 -/
-import Mathlib.Analysis.Matrix.PosDef
-import Mathlib.Analysis.Matrix.Spectrum
-import QICLean.Algebra.Hermitian.OrthogonalProjection
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.Analysis.Matrix.Spectrum
+public import QICLean.Algebra.Hermitian.OrthogonalProjection
+
+@[expose] public section
 
 /-!
 # Support projections of finite Hermitian matrices
@@ -438,3 +443,5 @@ theorem one_sub_supportProj_mul_mul_supportProj_eq_zero
     _ = 0 := by rw [hY, Matrix.zero_mul]
 
 end Matrix
+
+end -- Palomar public export section

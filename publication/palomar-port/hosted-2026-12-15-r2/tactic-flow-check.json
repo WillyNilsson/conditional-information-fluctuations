@@ -1,0 +1,41 @@
+{
+  "checked_at_utc": "2026-12-15T02:58:28.248378+00:00",
+  "status": "passed",
+  "scope": "Minimal six-conjunct tactic-flow and strict Mathlib unused-tactic linter check only; not a source theorem compile or project verification.",
+  "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "records": [
+    {
+      "case": "TacticFlowControl",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "/tmp/conditional-port-hosted-review-5ccb9d2/TacticFlowControl.lean"
+      ],
+      "source_sha256": "4e7fe209515c06bfb5a41afe8be16b3a3512850809978d153e553e3ee4382678",
+      "exit_code": 1,
+      "seconds": 5.329,
+      "log_sha256": "97e3ea707c8613d1288c56d65e9147db38d30272ba914a416980f847007f79c9",
+      "no_goals_error_count": 3
+    },
+    {
+      "case": "TacticFlowCorrected",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "/tmp/conditional-port-hosted-review-5ccb9d2/TacticFlowCorrected.lean"
+      ],
+      "source_sha256": "6bd9ee4c90f35d83afaa3f94ed12eccb5362d4e6d25621278d5c9d0921b9e344",
+      "exit_code": 0,
+      "seconds": 0.714,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "no_goals_error_count": 0
+    }
+  ],
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "representative_sources_preserved_as": [
+    "TacticFlowControl.lean.txt",
+    "TacticFlowCorrected.lean.txt"
+  ]
+}

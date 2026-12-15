@@ -1,4 +1,8 @@
-import EntropyFluctuation.CanonicalCutGeometry
+module
+
+public import EntropyFluctuation.CanonicalCutGeometry
+
+@[expose] public section
 
 /-! Restricting the canonical physical field to a finite distributive cut
 family. A lattice homomorphism states only the combinatorics of the family;
@@ -57,3 +61,5 @@ theorem lattice_nested_real (cuts : LatticeHom L (Finset Sites))
 
 end
 end EntropyFluctuation.CanonicalCuts
+
+end -- Palomar public export section

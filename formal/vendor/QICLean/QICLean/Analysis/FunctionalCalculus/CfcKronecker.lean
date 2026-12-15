@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,13 +9,15 @@ Authors: Sirui Lu
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import QICLean.Algebra.Matrix.KroneckerEmbed
-import QICLean.Analysis.Projection.PosSemidefSupport
-import QICLean.Analysis.FunctionalCalculus.CfcConjugation
-import QICLean.Analysis.FunctionalCalculus.TraceCFC
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
-import Mathlib.LinearAlgebra.Matrix.Kronecker
+public import QICLean.Algebra.Matrix.KroneckerEmbed
+public import QICLean.Analysis.Projection.PosSemidefSupport
+public import QICLean.Analysis.FunctionalCalculus.CfcConjugation
+public import QICLean.Analysis.FunctionalCalculus.TraceCFC
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+
+@[expose] public section
 
 /-!
 # Continuous functional calculus through the unital tensor embeddings
@@ -262,7 +267,7 @@ theorem log_kronecker_posSemidef {A : Matrix m m ℂ} {B : Matrix n n ℂ}
       · simp [hg, ha0]
       by_cases hb0 : evB p.2 = 0
       · simp [hg, hb0]
-      rw [if_pos ha0, if_pos hb0, mul_one, one_mul, hg, Real.log_mul ha0 hb0]
+      rw [ite_eq_left ha0, ite_eq_left hb0, mul_one, one_mul, hg, Real.log_mul ha0 hb0]
       push_cast
       rfl
     · simp [Matrix.diagonal_apply_ne _ hpq]
@@ -272,3 +277,5 @@ theorem log_kronecker_posSemidef {A : Matrix m m ℂ} {B : Matrix n n ℂ}
 -- The formula includes a singular factor, without a positive-definiteness hypothesis.
 -- The formula also includes a zero-dimensional matrix algebra.
 end Matrix
+
+end -- Palomar public export section

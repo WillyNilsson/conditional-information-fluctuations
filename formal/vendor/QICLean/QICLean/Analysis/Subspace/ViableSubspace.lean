@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 QICLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,12 +9,14 @@ Authors: QICLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Analysis.InnerProductSpace.Positive
-import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import QICLean.Init.Irreducible
+public import Mathlib.Analysis.InnerProductSpace.Positive
+public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # Closeness of subspaces
@@ -89,12 +94,12 @@ theorem isCloseTo_iff {δ : ℝ} {T T' : Submodule 𝕜 E} :
     rw [e3, inner_sub_left, map_sub, e1, e2]
   constructor
   · intro h t ht
-    have hpos := ((ContinuousLinearMap.le_def _ _).mp h).re_inner_nonneg_left t
+    have hpos := ((ContinuousLinearMap.le_def).mp h).re_inner_nonneg_left t
     rw [hquad, T'.starProjection_eq_self_iff.mpr ht] at hpos
     linarith
   · intro h
     letI : CompleteSpace E := FiniteDimensional.complete 𝕜 E
-    refine (ContinuousLinearMap.le_def _ _).mpr ?_
+    refine (ContinuousLinearMap.le_def).mpr ?_
     refine ContinuousLinearMap.isPositive_def'.mpr ⟨?_, fun x => ?_⟩
     · have h1 : IsSelfAdjoint (T'.starProjection * T.starProjection * T'.starProjection) :=
         (isSelfAdjoint_starProjection T).conjugate_self (isSelfAdjoint_starProjection T')
@@ -693,3 +698,5 @@ theorem range_constr_isCloseTo_of_sum_norm_sq_le
 end OrthonormalBasis
 
 end ApproximateBasisImage
+
+end -- Palomar public export section

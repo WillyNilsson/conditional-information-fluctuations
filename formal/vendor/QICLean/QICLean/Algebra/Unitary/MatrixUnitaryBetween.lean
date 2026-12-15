@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,18 +9,20 @@ Authors: TNLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Data.Complex.Basic
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Matrix.Reindex
-import Mathlib.LinearAlgebra.UnitaryGroup
-import Mathlib.LinearAlgebra.Matrix.Kronecker
-import Mathlib.Analysis.Matrix.PosDef
-import Mathlib.LinearAlgebra.Matrix.Permutation
-import Mathlib.LinearAlgebra.Matrix.ConjTranspose
-import Mathlib.Analysis.Matrix.Spectrum
-import Mathlib.GroupTheory.Perm.Fin
+public import QICLean.Init.Irreducible
+public import Mathlib.Data.Complex.Basic
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.Reindex
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.LinearAlgebra.Matrix.Permutation
+public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+public import Mathlib.Analysis.Matrix.Spectrum
+public import Mathlib.GroupTheory.Perm.Fin
+
+@[expose] public section
 
 /-!
 # Isometries and unitaries between finite coordinate spaces
@@ -124,7 +129,7 @@ theorem basisInclusion_mul_apply_of_notMem {κ ι μ : Type*} [Fintype κ] [Deci
     (basisInclusion e * M) y x = 0 := by
   refine Finset.sum_eq_zero fun a _ ↦ ?_
   simp only [basisInclusion, submatrix_apply, id, Matrix.one_apply]
-  rw [if_neg fun h ↦ absurd ⟨a, h.symm⟩ hy, zero_mul]
+  rw [ite_eq_right fun h ↦ absurd ⟨a, h.symm⟩ hy, zero_mul]
 
 /-- The columns of `M * J_eᴴ` at the image of `e` are the columns of `M`. -/
 theorem mul_conjTranspose_basisInclusion_apply_self {κ ι μ : Type*} [Fintype κ]
@@ -155,9 +160,9 @@ theorem basisInclusion_mul_single_mul_conjTranspose {κ ι : Type*} [Fintype κ]
         basisInclusion_mul_apply_self]
       simp [single_apply, e.injective.eq_iff]
     · rw [mul_conjTranspose_basisInclusion_apply_of_notMem _ _ _ hy', single_apply,
-        if_neg fun h ↦ absurd ⟨a', h.2⟩ hy']
+        ite_eq_right fun h ↦ absurd ⟨a', h.2⟩ hy']
   · rw [Matrix.mul_assoc, basisInclusion_mul_apply_of_notMem _ _ hy, single_apply,
-      if_neg fun h ↦ absurd ⟨a, h.1⟩ hy]
+      ite_eq_right fun h ↦ absurd ⟨a, h.1⟩ hy]
 
 /-- Conjugation by `J_σ` for an equivalence `σ` is the relabelling along `σ`. -/
 theorem basisInclusion_equiv_mul_mul_conjTranspose {κ ι : Type*} [Fintype κ]
@@ -801,3 +806,5 @@ theorem sum_sum_vecMul_star_mul_kronecker_mul (a : m → ℂ) (b : n → ℂ)
 end Matrix
 
 end
+
+end -- Palomar public export section

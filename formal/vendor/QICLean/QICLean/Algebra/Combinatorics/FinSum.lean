@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,18 +9,20 @@ Authors: TNLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Algebra.Module.BigOperators
-import Mathlib.Data.Complex.Basic
-import Mathlib.Data.Matrix.Basic
-import Mathlib.LinearAlgebra.LinearIndependent.Defs
-import Mathlib.Order.Fin.Tuple
-import Mathlib.Order.Fin.Basic
-import Mathlib.Data.Finset.BooleanAlgebra
-import Mathlib.Logic.Equiv.Basic
-import Mathlib.Order.Interval.Finset.Nat
+public import QICLean.Init.Irreducible
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.Module.BigOperators
+public import Mathlib.Data.Complex.Basic
+public import Mathlib.Data.Matrix.Basic
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
+public import Mathlib.Order.Fin.Tuple
+public import Mathlib.Order.Fin.Basic
+public import Mathlib.Data.Finset.BooleanAlgebra
+public import Mathlib.Logic.Equiv.Basic
+public import Mathlib.Order.Interval.Finset.Nat
+
+@[expose] public section
 
 /-!
 # Finite initial-segment sums
@@ -104,7 +109,7 @@ theorem sum_piFin_castLE_extend_zero {ι β : Type*} [Fintype ι] [DecidableEq �
       · ext z
         simp [p]
       intro z _
-      rw [dif_pos z.property]
+      rw [dite_eq_left z.property]
       congr
     _ = ∑ y : (i : ι) → Fin (s i),
           if hlt : ∀ i, (y i).val < r i then
@@ -183,7 +188,7 @@ theorem sum_eq_sum_of_val_eq {M : Type*} [AddCommMonoid M] {a b : ℕ} (f : Fin 
   have key (c : ℕ) (u : Fin c → M) :
       ∑ i, u i = ∑ k ∈ Finset.range c, if h : k < c then u ⟨k, h⟩ else 0 := by
     rw [Finset.sum_range]
-    exact Fintype.sum_congr _ _ fun i ↦ by rw [dif_pos i.isLt]
+    exact Fintype.sum_congr _ _ fun i ↦ by rw [dite_eq_left i.isLt]
   have hsub (c e : ℕ) (u : Fin c → M) (hu : ∀ i : Fin c, e ≤ i.val → u i = 0) :
       ∑ k ∈ Finset.range c, (if h : k < c then u ⟨k, h⟩ else 0) =
         ∑ k ∈ Finset.range (min c e), if h : k < c then u ⟨k, h⟩ else 0 := by
@@ -191,12 +196,12 @@ theorem sum_eq_sum_of_val_eq {M : Type*} [AddCommMonoid M] {a b : ℕ} (f : Fin 
     · rw [Finset.mem_range] at hk ⊢
       omega
     · rw [Finset.mem_range] at hk hk'
-      rw [dif_pos hk]
+      rw [dite_eq_left hk]
       exact hu _ (by simp only; omega)
   rw [key, key, hsub a b f hf, hsub b a g hg, min_comm b a]
   refine Finset.sum_congr rfl fun k hk ↦ ?_
   rw [Finset.mem_range] at hk
-  rw [dif_pos (by omega), dif_pos (by omega)]
+  rw [dite_eq_left (by omega), dite_eq_left (by omega)]
   exact hfg k _ _
 
 end Fin
@@ -379,7 +384,7 @@ theorem sum_eq_sum_subtype_ne_zero {ι R S : Type*} [Fintype ι] [AddCommMonoid 
   intro i _
   by_cases hi : p i ≠ 0
   · simp [hi]
-  · rw [if_neg hi, hzero i (not_ne_iff.mp hi)]
+  · rw [ite_eq_right hi, hzero i (not_ne_iff.mp hi)]
 
 end Finset
 
@@ -439,7 +444,7 @@ theorem sum_eq_five_internal_add_crossings
     omega
   rcases hcover with h0 | h1 | h2 | h3 | h4 | hJ
   all_goals
-    simp (disch := omega) only [if_pos, if_neg]
+    simp (disch := omega) only [ite_eq_left, ite_eq_right]
   all_goals simp
 
 end Fin
@@ -508,3 +513,5 @@ theorem card_filter_two_cut_crossing_le (L l r : ℕ) :
   exact hcard.trans (by simpa using Finset.card_insert_le l ({r} : Finset ℕ))
 
 end Fin
+
+end -- Palomar public export section

@@ -1,5 +1,9 @@
-import EntropyFluctuation.CanonicalCutLattice
-import EntropyFluctuation.CanonicalCutStability
+module
+
+public import EntropyFluctuation.CanonicalCutLattice
+public import EntropyFluctuation.CanonicalCutStability
+
+@[expose] public section
 
 /-! The proved quantum entropy and norm-defect inequalities for an actual
 canonical cut-lattice field. -/
@@ -54,3 +58,5 @@ theorem lattice_norm_defect (cuts : LatticeHom L (Finset Sites))
 
 end
 end EntropyFluctuation.CanonicalCuts
+
+end -- Palomar public export section

@@ -1,0 +1,138 @@
+{
+  "encoding": "gzip lossless; original log paths in receipts map here",
+  "logs": [
+    {
+      "original_path": "cache-missing-batteries.log",
+      "original_bytes": 69,
+      "original_sha256": "1e1c0d0c9b1539516633af3d5f4b565cf3120c5d96e30fcc673e42ec28921708",
+      "gzip_path": "cache-missing-batteries.log.gz",
+      "gzip_sha256": "600693d76f1179bdddd3b90c7220f34f777d46bb30a6974d29714ca07a1294b4"
+    },
+    {
+      "original_path": "challenge-first.log",
+      "original_bytes": 228,
+      "original_sha256": "af79f06a6253d07b1523b19d5fcd616516db8c37eca03159ae1225e0b6eb2ea8",
+      "gzip_path": "challenge-first.log.gz",
+      "gzip_sha256": "ae57525103db264feeda35bd3860339e4dd1f42c0a90e9ae95351f6c6255674a"
+    },
+    {
+      "original_path": "challenge-second.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "challenge-second.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    {
+      "original_path": "challenge-third.log",
+      "original_bytes": 468,
+      "original_sha256": "3ff15f78f972164f8805a821c1a0864b1f4b9609a9918ba4b1b9f356ec663bfe",
+      "gzip_path": "challenge-third.log.gz",
+      "gzip_sha256": "9f3bbe987373229c09c6cf05ad6afe4e66fdfbc4105322dc6c73eb94b9b75ba5"
+    },
+    {
+      "original_path": "direct-compile-console.log",
+      "original_bytes": 1044,
+      "original_sha256": "5c46ef171875faafed6ec6d3ba019fdb5a0da5c910453a1ea1c769e42bca3eba",
+      "gzip_path": "direct-compile-console.log.gz",
+      "gzip_sha256": "39a314c9088e65fb8d0da4f8d33c1b404326202b6f1cb744a56d5dbc2c3e7ace"
+    },
+    {
+      "original_path": "direct-first-module.log",
+      "original_bytes": 251,
+      "original_sha256": "c65337aaea6cada034566f9a093de06daab599da43e0d73ef6dcb8a92e38f73b",
+      "gzip_path": "direct-first-module.log.gz",
+      "gzip_sha256": "306840a0c3bef1025b8a0be9b15a7ed31a71c65a1d167eccc67523a5a46a5a79"
+    },
+    {
+      "original_path": "initial-direct-attempt/build-Batteries.CodeAction.Deprecated.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "initial-direct-attempt/build-Batteries.CodeAction.Deprecated.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    {
+      "original_path": "initial-direct-attempt/build-EntropyFluctuation.ConditionalDefinitions.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "initial-direct-attempt/build-EntropyFluctuation.ConditionalDefinitions.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    {
+      "original_path": "initial-direct-attempt/build-EntropyFluctuation.HilbertSchmidt.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "initial-direct-attempt/build-EntropyFluctuation.HilbertSchmidt.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    {
+      "original_path": "initial-direct-attempt/build-EntropyFluctuation.MatrixSpectrum.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "initial-direct-attempt/build-EntropyFluctuation.MatrixSpectrum.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    {
+      "original_path": "initial-direct-attempt/build-EntropyFluctuation.ScalarMoments.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "initial-direct-attempt/build-EntropyFluctuation.ScalarMoments.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    {
+      "original_path": "initial-direct-attempt/build-EntropyFluctuation.SharpScalar.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "initial-direct-attempt/build-EntropyFluctuation.SharpScalar.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    {
+      "original_path": "initial-direct-attempt/build-EntropyFluctuation.SharpnessSubsystems.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "initial-direct-attempt/build-EntropyFluctuation.SharpnessSubsystems.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    {
+      "original_path": "initial-direct-attempt/build-EntropyFluctuation.TensorIndex.log",
+      "original_bytes": 8543,
+      "original_sha256": "7c057558ce8d725c6772409f54c657a6a1fe59a6b28c7fab679c74937b59902a",
+      "gzip_path": "initial-direct-attempt/build-EntropyFluctuation.TensorIndex.log.gz",
+      "gzip_sha256": "2cf1a93ef724fc7cdde43b8f609a1ec86578611bed693b325bafb24d07f552c0"
+    },
+    {
+      "original_path": "initial-lake-attempt/build-EntropyFluctuation.ConditionalDefinitions.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "initial-lake-attempt/build-EntropyFluctuation.ConditionalDefinitions.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    {
+      "original_path": "local-cache-serial.log",
+      "original_bytes": 5903,
+      "original_sha256": "8582e6f6214600cf7f2be3694744794e2b13bdf3015b90343a397c04d1ab040b",
+      "gzip_path": "local-cache-serial.log.gz",
+      "gzip_sha256": "136fff126f8e701d4c9ac6c7d8c0c088f08f07e893ebcff5be7ec770d955672c"
+    },
+    {
+      "original_path": "local-cache.log",
+      "original_bytes": 6068,
+      "original_sha256": "7efdc58bf31a53a62b9cda48648d2cb2fff52802c28834d43766cc95f0b04979",
+      "gzip_path": "local-cache.log.gz",
+      "gzip_sha256": "c4fadb89a587fdaf3225db670182b2d8c2a202bf21b1a04145ebd08054838932"
+    },
+    {
+      "original_path": "local-verification-attempt.log",
+      "original_bytes": 888,
+      "original_sha256": "ac1392ab6603940678afd84839192f80213bd0508c509d5c40cdebe30d8b3779",
+      "gzip_path": "local-verification-attempt.log.gz",
+      "gzip_sha256": "99394b51a7e611064798001be378ec38eb5ff0438dd78bdbef8e0fae56bdb235"
+    },
+    {
+      "original_path": "tensor-index-repair.log",
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip_path": "tensor-index-repair.log.gz",
+      "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    }
+  ]
+}

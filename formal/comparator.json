@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ConditionalFluctuationsChallenge",
+  "solution_module": "ConditionalFluctuationsSolution",
+  "theorem_names": [
+    "ConditionalFluctuations.second_moment_bound",
+    "ConditionalFluctuations.variance_bound",
+    "ConditionalFluctuations.variance_identity",
+    "ConditionalFluctuations.zero_width",
+    "ConditionalFluctuations.second_moment_sharp",
+    "ConditionalFluctuations.variance_sharp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

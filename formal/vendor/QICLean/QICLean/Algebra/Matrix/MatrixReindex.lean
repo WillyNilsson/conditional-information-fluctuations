@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 QICLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,16 +9,18 @@ Authors: QICLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import Mathlib.Data.Complex.Basic
-import Mathlib.LinearAlgebra.Matrix.ConjTranspose
-import Mathlib.LinearAlgebra.Matrix.Reindex
-import Mathlib.Data.Matrix.Basic
-import Mathlib.LinearAlgebra.Matrix.Trace
-import Mathlib.LinearAlgebra.Matrix.PosDef
-import Mathlib.Analysis.Complex.Order
-import Mathlib.Algebra.Module.Equiv.Basic
-import Mathlib.Algebra.Star.StarAlgHom
-import QICLean.Algebra.Combinatorics.FinSum
+public import Mathlib.Data.Complex.Basic
+public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+public import Mathlib.LinearAlgebra.Matrix.Reindex
+public import Mathlib.Data.Matrix.Basic
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.Analysis.Complex.Order
+public import Mathlib.Algebra.Module.Equiv.Basic
+public import Mathlib.Algebra.Star.StarAlgHom
+public import QICLean.Algebra.Combinatorics.FinSum
+
+@[expose] public section
 
 /-!
 # Reindexing complex matrix star algebras
@@ -354,3 +359,5 @@ theorem reindex_sum_word_products
 end Matrix
 
 end WordProducts
+
+end -- Palomar public export section

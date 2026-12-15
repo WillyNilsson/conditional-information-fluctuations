@@ -1,5 +1,9 @@
-import EntropyFluctuation.ConditionalVectorDefinitions
-import EntropyFluctuation.InformationWidth
+module
+
+public import EntropyFluctuation.ConditionalVectorDefinitions
+public import EntropyFluctuation.InformationWidth
+
+@[expose] public section
 
 /-! Concrete marginal embeddings preserve state-weighted covariance and the
 logarithmic width bounds used in network cut models. -/
@@ -120,3 +124,5 @@ theorem nested_B_AB_covariance_real {ρ : MatABC dA dB dC} (hρ : ρ.PosSemidef)
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

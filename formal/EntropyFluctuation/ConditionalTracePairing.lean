@@ -1,4 +1,8 @@
-import EntropyFluctuation.ConditionalDefinitions
+module
+
+public import EntropyFluctuation.ConditionalDefinitions
+
+@[expose] public section
 
 /-!
 # Trace pairings for the tripartite marginal conventions
@@ -122,3 +126,5 @@ theorem marginalAB_liftBC (ρ : MatABC dA dB dC) :
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

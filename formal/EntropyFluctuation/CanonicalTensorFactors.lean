@@ -1,4 +1,8 @@
-import EntropyFluctuation.TensorSubsystems
+module
+
+public import EntropyFluctuation.TensorSubsystems
+
+@[expose] public section
 
 /-! Canonical pairwise subsystem witnesses for a single tensor-product
 state. These are constructed from subsystem predicates, and every needed
@@ -52,3 +56,5 @@ theorem union_I_coherence (p q : Sites → Prop) :
 
 end
 end EntropyFluctuation.CanonicalCuts
+
+end -- Palomar public export section

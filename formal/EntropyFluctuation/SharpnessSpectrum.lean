@@ -1,5 +1,9 @@
-import EntropyFluctuation.SharpnessMatrix
-import EntropyFluctuation.EigenvalueBounds
+module
+
+public import EntropyFluctuation.SharpnessMatrix
+public import EntropyFluctuation.EigenvalueBounds
+
+@[expose] public section
 
 namespace EntropyFluctuation.Sharpness
 open Matrix Finset ConditionalTraceMass
@@ -67,3 +71,5 @@ theorem state_logConditionWidth (r : ℝ) (k : ℕ) (hr : 1 ≤ r) (hk : 0 < k) 
 
 end
 end EntropyFluctuation.Sharpness
+
+end -- Palomar public export section

@@ -1,7 +1,11 @@
-import Mathlib.MeasureTheory.Measure.Real
-import Mathlib.Tactic.Linarith
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import Mathlib.MeasureTheory.Measure.Real
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 /-! The deterministic event inclusions behind shifted Gaussian-minimum
 comparisons, proved for an arbitrary finite measure and arbitrary coupled
@@ -72,3 +76,5 @@ theorem threshold_tail_identity (N : ℕ) (hN : 0 < N)
   field_simp
 
 end EntropyFluctuation.Coupling
+
+end -- Palomar public export section

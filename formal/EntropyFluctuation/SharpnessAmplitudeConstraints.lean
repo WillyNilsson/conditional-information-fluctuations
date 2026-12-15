@@ -1,6 +1,10 @@
-import EntropyFluctuation.SharpnessEntropyDilation
-import EntropyFluctuation.SharpnessActiveConstraints
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import EntropyFluctuation.SharpnessEntropyDilation
+public import EntropyFluctuation.SharpnessActiveConstraints
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 /-!
 # Active entropy constraints for arbitrary amplitudes
@@ -308,3 +312,5 @@ theorem active_entropy_constraint_pure
 end Pure
 end
 end EntropyFluctuation.AmplitudeConstraints
+
+end -- Palomar public export section

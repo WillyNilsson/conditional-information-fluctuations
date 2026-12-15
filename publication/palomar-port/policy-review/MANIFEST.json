@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "kind": "public-only bounded policy review artifacts",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5396,
+      "sha256": "42631d77bb2ada5010b509ba163bc4d2a74fb0e11471f21054f55e170c1cf389"
+    },
+    {
+      "path": "policy-readiness.json",
+      "bytes": 7360,
+      "sha256": "10cc28c98928b92eb1dd77a1cbdaab09dc0d1ce1dd54bb0dc928aa58756d28f5"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 4904,
+      "sha256": "92816fbd30bbfb2f1012f94f0bf1af829d142f52c47c58b624dcd45a5f58a059"
+    }
+  ]
+}

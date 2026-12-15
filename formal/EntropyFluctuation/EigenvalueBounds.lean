@@ -1,5 +1,9 @@
-import EntropyFluctuation.MatrixSpectrum
-import Mathlib.Data.Finset.Lattice.Fold
+module
+
+public import EntropyFluctuation.MatrixSpectrum
+public import Mathlib.Data.Finset.Lattice.Fold
+
+@[expose] public section
 
 /-! Concrete extreme eigenvalues and the exact logarithmic condition number.
 The state-level theorem can therefore choose its spectral bounds internally. -/
@@ -66,3 +70,5 @@ theorem logConditionWidth_nonneg {ρ : Matrix n n ℂ} (hρ : ρ.PosDef) :
 
 end
 end EntropyFluctuation.Quantum
+
+end -- Palomar public export section

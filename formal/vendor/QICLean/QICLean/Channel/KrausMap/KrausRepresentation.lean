@@ -1,9 +1,14 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2025 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: TNLean contributors
 -/
-import QICLean.Channel.Basic
+public import QICLean.Channel.Basic
+
+@[expose] public section
 
 /-!
 # Kraus representation theorem (Wolf Section 2.1, Theorem 2.1)
@@ -245,3 +250,5 @@ theorem kraus_transition_unitary_of_hs_orthonormal
         _ = if i = j then 1 else 0 := hleft
     simpa [Matrix.one_apply] using h_entry
   exact (mul_eq_one_comm).1 hUUh
+
+end -- Palomar public export section

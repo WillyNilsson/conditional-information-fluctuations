@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-14T22:13:12Z",
+  "review_kind": "bounded independent AI policy and pipeline readiness review",
+  "status": "no changed policy or pipeline commit; compatible preparation path identified; port verification pending",
+  "reviewed_source": {
+    "repository": "WillyNilsson/conditional-information-fluctuations",
+    "base_commit": "48c7d9b547d6457355599e21167b38c0153d98e4",
+    "preserved_edition": "https://certxiv.org/abs/certxiv:2612.00093v1"
+  },
+  "official_heads": {
+    "PalomarPolicy": "948d98a183daabdf3936c9524d3900ebe896d790",
+    "PalomarSubmission": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+    "formalization_yaml": "99c678e569c7c4c0772db297c5ddd5e4c9b6322e"
+  },
+  "comparison": {
+    "policy_unchanged_from_numberfield_preflight": true,
+    "pipeline_unchanged_from_numberfield_preflight": true,
+    "comparison_basis": "fresh official Git refs, immutable official files, and the existing accepted local number-field package"
+  },
+  "environment": {
+    "minimum": "v4.35.0-rc2",
+    "selected": "leanprover/lean4:v4.35.0",
+    "minimum_is_not_an_exhaustive_allowlist": true,
+    "canonical_mathlib_repository": "https://github.com/leanprover-community/mathlib4",
+    "canonical_mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "official_mathlib_toolchain_exact_match": true,
+    "canonical_ancestry_freshly_rechecked": false,
+    "ancestry_note": "The accepted number-field preflight used the same pair under the same pipeline; this refresh did not independently repeat canonical Git ancestry authentication.",
+    "render_support_window": [
+      "v4.35.0",
+      "v4.36.0",
+      "v4.37.0-rc1",
+      "v4.37.0-rc2"
+    ],
+    "selected_renderer_commit": "5136a4b205444dd987fe9fd45706b95b81feeaac",
+    "selected_second_kernel_override": {
+      "release_tag": "v4.37.0-rc2",
+      "release_commit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+      "archive_sha256": "21f6c1950765a2fcfd34d9925904fe0032f85ca0601df147037b38b3fe0a1ce6",
+      "binary_sha256": {
+        "con-ron": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+        "con-leche": "4f427da707e247bb9fc63e67ec92fdde3dd73a172d3945af84bec56485324f06"
+      }
+    },
+    "tooling_note": "The pinned executable workflow uses the selected Lean toolchain's lake comparator, exporter, Lean kernel and NanoDa. con-ron/con-leche use checker-revisions.json; the final mechanical report records actual release and executable identities."
+  },
+  "reusable_workflow": {
+    "uses": "PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+    "pipeline_commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+    "mode": "full",
+    "execution_profile": "palomar-standard-v1",
+    "request_id_pattern": "^[a-z0-9]{12}$",
+    "request_id_example": "cond20261214",
+    "options": {
+      "project_path": "formal",
+      "comparator_config_path": "formal/comparator.json",
+      "formalization_metadata_path": "formal/formalization.yaml",
+      "authorization_relationship": "I am a responsible author or maintainer"
+    },
+    "path_base": "All supplied option paths are relative to the repository root.",
+    "exact_source_requirement": "Use the full candidate commit. Local builds or standalone Comparator do not replace the pinned full workflow."
+  },
+  "layout": {
+    "selected_project": "formal",
+    "contained_path_dependency": "formal/vendor/QICLean",
+    "contained_dependency_allowed": true,
+    "consolidation_required": false,
+    "conditions": [
+      "No symlinks or checkout escape; dependency must be a distinct regular directory outside .lake.",
+      "Exactly one lakefile.toml or lakefile.lean per selected/contained package; commit a valid selected-project manifest.",
+      "packagesDir must resolve to a contained .lake/packages directory owned by the selected project or a contained dependency.",
+      "Project-local lean-toolchain takes precedence over a repository-root toolchain."
+    ]
+  },
+  "statement_guards": {
+    "all_regular_committed_lean_require_module": true,
+    "lakefile_lean_module_exception": true,
+    "all_regular_committed_lean_line_limit": 10000,
+    "scan_includes_unused_generated_contained_vendor_and_declared_substantive_source": true,
+    "challenge_lines_max": 1000,
+    "challenge_bytes_max": 102400,
+    "challenge_import_roots": [
+      "Lean core",
+      "canonical Mathlib and exact manifest closure",
+      "canonical Tau Ceti and exact manifest closure",
+      "canonical CSLib and exact manifest closure"
+    ],
+    "challenge_own_project_imports_allowed": false,
+    "challenge_vendor_QICLean_imports_allowed": false,
+    "solution_arbitrary_pinned_dependencies_allowed": true
+  },
+  "comparator": {
+    "required_keys": [
+      "challenge_module",
+      "solution_module",
+      "theorem_names",
+      "permitted_axioms"
+    ],
+    "optional_keys": [
+      "definition_names",
+      "enable_nanoda"
+    ],
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda_authoritative": false,
+    "solution_closure_prohibitions": [
+      "sorryAx",
+      "Lean.ofReduceBool",
+      "custom axioms",
+      "unnamed missing definitions"
+    ],
+    "selected_statement_types_must_match": true
+  },
+  "metadata": {
+    "version": "v0.4",
+    "root_license_path": "LICENSE",
+    "project_license": "CC-BY-4.0",
+    "license_conditions": [
+      "Exactly one conventional repository-root license file containing full recognized standard text, with exact project.license match.",
+      "The selected formal/ subproject does not relocate the root license requirement.",
+      "Preserve QICLean Apache-2.0 license, copyright and attribution notices; disclose the separate-work exception outside the standard root license text."
+    ],
+    "human_only_fields": [
+      "project.authors",
+      "project.responsible_maintainers"
+    ],
+    "nonempty_fields": [
+      "project.name",
+      "project.description",
+      "project.authors",
+      "project.responsible_maintainers",
+      "project.license",
+      "classification.arxiv",
+      "automation.methods",
+      "review.status",
+      "sources"
+    ],
+    "arxiv_count": [
+      1,
+      8
+    ],
+    "msc2020_count": [
+      0,
+      8
+    ],
+    "provenance": "Source-based adaptation of the existing certXiv93v1 result and original exact formalization; use accurate sources relationships and pinned related_formalizations, not original-proof first-presentation status.",
+    "automation": "Credit material ChatGPT/Codex/Claude roles only as actually used; preserve Willy's direction and human maintainer responsibility, without asserting human mathematical review.",
+    "review": "Describe completed internal AI review and machine verification separately. Do not claim a new port build, hosted pass, editorial acceptance or registration before evidence exists."
+  },
+  "limitations": [
+    "This is not a new scientific proof review, license title opinion, port build, dependency ancestry revalidation, or submission.",
+    "No source edits, browser/account actions, remote mutations or intake were performed.",
+    "The toolchain/policy compatibility finding does not guarantee Challenge alignment, resource sufficiency, independent-kernel replay, rendering or editorial acceptance."
+  ]
+}
+

@@ -1,8 +1,12 @@
-import EntropyFluctuation.ConditionalVectorDefinitions
-import EntropyFluctuation.EigenvalueBounds
-import QICLean.Entropy.Relative.KleinInequality
-import Mathlib.Analysis.Calculus.Deriv.Basic
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
+module
+
+public import EntropyFluctuation.ConditionalVectorDefinitions
+public import EntropyFluctuation.EigenvalueBounds
+public import QICLean.Entropy.Relative.KleinInequality
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+
+@[expose] public section
 
 namespace EntropyFluctuation.EntropyGradient
 open Matrix Finset Filter
@@ -110,3 +114,5 @@ theorem entropy_hasDerivAt_linear {ρ X : Matrix n n ℂ}
 
 end
 end EntropyFluctuation.EntropyGradient
+
+end -- Palomar public export section

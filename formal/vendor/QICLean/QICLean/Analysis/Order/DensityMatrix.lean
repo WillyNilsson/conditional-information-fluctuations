@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2025 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,20 +9,22 @@ Authors: TNLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Analysis.Matrix.PosDef
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.Analysis.Matrix.Spectrum
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.CStarAlgebra.Matrix
-import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
-import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs
-import Mathlib.Analysis.RCLike.Lemmas
-import Mathlib.Topology.Algebra.Module.FiniteDimension
-import Mathlib.Topology.Order.OrderClosed
-import Mathlib.Topology.Sequences
-import Mathlib.Topology.MetricSpace.Bounded
-import Mathlib.Topology.Instances.Matrix
+public import QICLean.Init.Irreducible
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.Matrix.Spectrum
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+public import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
+public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs
+public import Mathlib.Analysis.RCLike.Lemmas
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.Order.OrderClosed
+public import Mathlib.Topology.Sequences
+public import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.Instances.Matrix
+
+@[expose] public section
 
 /-!
 # Density matrices
@@ -157,9 +162,7 @@ theorem densityMatrices_isCompact :
     IsCompact (densityMatrices D) := by
   have : ProperSpace (Matrix (Fin D) (Fin D) ℂ) := FiniteDimensional.proper_rclike ℂ _
   have hclosed : IsClosed {A : Matrix (Fin D) (Fin D) ℂ | A.PosSemidef} := by
-    open scoped Matrix.Norms.L2Operator in
-      simpa only [← Matrix.nonneg_iff_posSemidef] using
-        (CStarAlgebra.isClosed_nonneg (A := Matrix (Fin D) (Fin D) ℂ))
+    exact Matrix.posSemidef_is_closed
   exact Metric.isCompact_of_isClosed_isBounded
     (hclosed.inter (isClosed_eq continuous_id.matrix_trace continuous_const))
     ((posSemidef_trace_bounded_isBounded 1).subset fun _ ⟨h1, h2⟩ => ⟨h1, by rw [h2]; simp⟩)
@@ -238,7 +241,7 @@ lemma eigenvectorUnitary_isUnitVector {A : Matrix (Fin D) (Fin D) ℂ}
     IsUnitVector (fun p => hA.eigenvectorUnitary p i) := by
   rw [IsUnitVector, dotProduct_comm]
   have hi := orthonormal_iff_ite.mp hA.eigenvectorBasis.orthonormal i i
-  rw [if_pos rfl] at hi
+  rw [ite_eq_left rfl] at hi
   change (fun p => hA.eigenvectorBasis i p) ⬝ᵥ
     (fun p => star (hA.eigenvectorBasis i p)) = 1
   have hleft : (fun p => hA.eigenvectorBasis i p) = ⇑(hA.eigenvectorBasis i) := rfl
@@ -287,3 +290,5 @@ theorem PosSemidef.l2_opNorm_le_trace_re {A : Matrix n n ℂ} (hA : A.PosSemidef
 end Matrix
 
 end OperatorNorm
+
+end -- Palomar public export section

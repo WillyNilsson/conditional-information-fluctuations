@@ -1,5 +1,9 @@
-import EntropyFluctuation.Sharpness
-import EntropyFluctuation.SharpnessAnalytic
+module
+
+public import EntropyFluctuation.Sharpness
+public import EntropyFluctuation.SharpnessAnalytic
+
+@[expose] public section
 
 namespace EntropyFluctuation.Sharpness
 open Filter
@@ -31,7 +35,8 @@ theorem reciprocal_parameters (r : ℝ) (k : ℕ) (hr : 0 < r) (hk : 0 < k) :
   repeat' constructor
   all_goals
     unfold normalizer Analytic.denominator at *
-    field_simp <;> ring
+    field_simp
+  all_goals ring
 
 theorem information_eq_raw (r : ℝ) (k : ℕ) (hr : 0 < r) (hk : 0 < k) :
     information r k = Analytic.rawInformation r (1/(k : ℝ)) := by
@@ -191,3 +196,5 @@ theorem variance_ratio_limit_exp (b : ℝ) (hb : 0 < b) :
 
 end
 end EntropyFluctuation.Sharpness
+
+end -- Palomar public export section

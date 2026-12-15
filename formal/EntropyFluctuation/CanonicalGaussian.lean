@@ -1,5 +1,9 @@
-import EntropyFluctuation.CanonicalNetwork
-import EntropyFluctuation.GaussianCoupling
+module
+
+public import EntropyFluctuation.CanonicalNetwork
+public import EntropyFluctuation.GaussianCoupling
+
+@[expose] public section
 
 /-! The minimum-event Gaussian comparison instantiated with the actual
 information vectors of a finite tensor-product density matrix. -/
@@ -36,3 +40,5 @@ theorem physical_gaussian_minimum_comparison (cuts : LatticeHom L (Finset Sites)
 
 end
 end EntropyFluctuation.CanonicalCuts
+
+end -- Palomar public export section

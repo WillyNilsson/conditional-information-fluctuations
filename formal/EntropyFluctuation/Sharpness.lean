@@ -1,8 +1,12 @@
-import EntropyFluctuation.SharpScalar
-import Mathlib.Analysis.Calculus.DSlope
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Data.Fintype.Option
+module
+
+public import EntropyFluctuation.SharpScalar
+public import Mathlib.Analysis.Calculus.DSlope
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Data.Fintype.Option
+
+@[expose] public section
 
 /-! An actual strictly positive classical sharpness family.
 
@@ -179,3 +183,5 @@ theorem extrema_ratio (r : ℝ) (k : ℕ) (hr : 0 < r) :
 
 end
 end EntropyFluctuation.Sharpness
+
+end -- Palomar public export section

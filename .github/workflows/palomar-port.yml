@@ -1,0 +1,25 @@
+name: Conditional-information Palomar preflight
+
+on:
+  push:
+    branches:
+      - 'supervisor/2026-12-14-conditional-palomar-port'
+      - 'supervisor/2026-12-15-conditional-palomar-port'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  full-palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: cond20261215
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"formal","comparator_config_path":"formal/comparator.json","formalization_metadata_path":"formal/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}

@@ -1,0 +1,31 @@
+{
+  "source_checkout": "/workspace/scratch/72283e91a400/current-round/conditional-palomar-port",
+  "source_commit": "d68f0db7a382e71784a2552609096bf97a731ee9",
+  "uncommitted_source_recovered": [
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/PosSemidefCommute.lean",
+      "sha256": "3dc1c29cd3895c761cfec656a0e8cb89df0cf1d5a40ccc35481082c877d12b14"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Subspace/ViableSubspace.lean",
+      "sha256": "d5ec6fd5691fc4286c1da8f1d49d954de3095c4774bbe4ff6f583d2a19a8226c"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Convexity/LiebConcavity.lean",
+      "sha256": "1cc04b4184dafc0f2adbd033f3b37283c071f59088fcf745881514000d84b8d4"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/KrausMap/KrausCPTP.lean",
+      "sha256": "b943eb2c0159bf6bf8f7e573ff1dfb9643cd4aacd4fae93085f28cf241eaea46"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyConvexity.lean",
+      "sha256": "fae33ebf853bea724f3dc63b82590742eb974e01bc618925ceafa8014c67a912"
+    },
+    {
+      "path": "publication/palomar-port/compatibility-changes.json",
+      "sha256": "3ada0b6dbe5bcc4a098b2bd81dcd8cf32d63d2dc3ca39d144eb89e8e82f47c67"
+    }
+  ],
+  "policy": "Original checkout is untouched. Isolated compiled objects copied. Pinned dependencies read from prior exact cache."
+}

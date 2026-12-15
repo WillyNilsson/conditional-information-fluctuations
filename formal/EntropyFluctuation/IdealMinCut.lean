@@ -1,5 +1,9 @@
-import EntropyFluctuation.LatticeStability
-import Mathlib.Data.Finset.Max
+module
+
+public import EntropyFluctuation.LatticeStability
+public import Mathlib.Data.Finset.Max
+
+@[expose] public section
 
 /-! Weighted finite ideals reduce exactly to a directed s-t cut problem.
 The cut is encoded by its source-side helper set. Terminal arcs carry the
@@ -50,13 +54,13 @@ theorem terminalCost_eq (w : P → ℝ) (S : Finset P) :
   have hpoint (p : P) : (if p ∈ S then max (w p) 0 else max (-w p) 0) =
       max (-w p) 0 + if p ∈ S then w p else 0 := by
     by_cases hp : p ∈ S
-    · simp only [if_pos hp]
+    · simp only [ite_eq_left hp]
       by_cases hw : 0 ≤ w p
       · rw [max_eq_left hw, max_eq_right (neg_nonpos.mpr hw)]
         ring
       · rw [max_eq_right (le_of_not_ge hw), max_eq_left (neg_nonneg.mpr (le_of_not_ge hw))]
         ring
-    · simp only [if_neg hp, add_zero]
+    · simp only [ite_eq_right hp, add_zero]
   unfold terminalCost negativeMass
   simp_rw [hpoint]
   rw [sum_add_distrib, ← sum_filter]
@@ -156,3 +160,5 @@ theorem exists_minimum_cut_ideal (w : P → ℝ) (M : ℝ)
 
 end
 end EntropyFluctuation.IdealMinCut
+
+end -- Palomar public export section

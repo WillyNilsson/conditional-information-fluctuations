@@ -1,3 +1,18 @@
+# Palomar adapter edition — migration validation pending
+
+This branch is a separate Lean **4.35.0** publication adapter for the result
+already published as [certXiv:2612.00093v1](https://certxiv.org/abs/certxiv:2612.00093v1).
+See [the adapter status and reproduction instructions](publication/palomar-port/README.md).
+It adds an independent Mathlib-only matrix Challenge, matching Solution,
+current dependency pins and a complete pinned full-preflight workflow.
+Historical verification below belongs to source
+[`48c7d9b547d6457355599e21167b38c0153d98e4`](https://github.com/WillyNilsson/conditional-information-fluctuations/tree/48c7d9b547d6457355599e21167b38c0153d98e4),
+not to these migrated source bytes. New-version compilation and mechanical
+checks require new exact-source receipts. No Palomar registration or acceptance
+is claimed. Main and the certXiv v1 edition remain preserved.
+
+## Historical edition description and evidence
+
 # A sharp spectral bound for conditional information fluctuations
 
 This package connects entropy constraints to the **joint fluctuations** of information observables. It proves a sharp conditional-information inequality, constructs states establishing its optimality, and derives quantitative stability for a whole lattice of quantum network cuts.

@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-12-14T22:18:08.883865+00:00",
+  "removed_own_reproducible_bytes": 239324401,
+  "disk_cache": "/workspace/scratch/72283e91a400/current-round/conditional-palomar-owned-disk-cache",
+  "relocated_private_objects": 134,
+  "relocated_bytes": 294888016,
+  "scope": "Only task-owned .lake cached proof objects; no committed files or other task cache modified; hosted validation uses ordinary contained .lake paths."
+}

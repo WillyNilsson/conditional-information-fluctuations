@@ -1,4 +1,4 @@
-name: Verify entropy fluctuation proofs
+name: Verify migrated entropy fluctuation proofs
 on:
   push:
     paths:
@@ -16,12 +16,13 @@ concurrency:
   cancel-in-progress: true
 jobs:
   formal:
-    name: Rebuild sources, audit dependencies and replay the kernel
+    name: Compile migrated sources, audit dependencies and replay the fresh kernel
     runs-on: ubuntu-24.04
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
@@ -36,25 +37,28 @@ jobs:
           tar -xzf "$installer_dir/elan.tar.gz" -C "$installer_dir"
           "$installer_dir/elan-init" -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      - name: Fetch locked dependencies and available upstream cache
+      - name: Check complete migrated source and independent Challenge structure
+        working-directory: formal
+        run: python3 verify_palomar_port.py structure
+      - name: Fetch the exact locked upstream cache closure
         working-directory: formal
         shell: bash
         run: |
           set -euo pipefail
           lake env lean --version
-          mapfile -t cache_roots < <(python3 cache_roots.py)
-          lake exe cache get "${cache_roots[@]}" || echo 'Cache download incomplete; the verifier will compile missing imports from source.'
-      - name: Check the ordinary Lake build with serialized targets
+          mapfile -t cache_roots < <(python3 verify_palomar_port.py mathlib-roots)
+          lake exe cache get "${cache_roots[@]}"
+          git diff --exit-code -- lean-toolchain lakefile.toml lake-manifest.json
+      - name: Compile all migrated and vendored proofs, audit actual axioms, and replay fresh
         working-directory: formal
-        run: python3 build_serial.py
-      - name: Rebuild every project and vendored module, then audit and replay
-        working-directory: formal
-        run: bash verify.sh
+        env:
+          LEAN_NUM_THREADS: '1'
+        run: python3 verify_palomar_port.py verify
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
-          name: entropy-fluctuation-formal-evidence
-          path: results/formal/
+          name: conditional-palomar-port-source-evidence
+          path: results/palomar-port/
           retention-days: 30
           if-no-files-found: error
   diagnostics:
@@ -64,6 +68,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:

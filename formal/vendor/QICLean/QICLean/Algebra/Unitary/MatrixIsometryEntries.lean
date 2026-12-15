@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 QICLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,12 +9,14 @@ Authors: QICLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Data.Complex.Basic
-import Mathlib.LinearAlgebra.Matrix.ConjTranspose
-import Mathlib.Data.Matrix.Mul
-import Mathlib.Analysis.Complex.Order
-import Mathlib.LinearAlgebra.Matrix.Kronecker
+public import QICLean.Init.Irreducible
+public import Mathlib.Data.Complex.Basic
+public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Analysis.Complex.Order
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+
+@[expose] public section
 
 /-!
 # Entrywise identities for rectangular matrix isometries and coisometries
@@ -174,3 +179,5 @@ theorem sigmaDiagonal_mul_conjTranspose_eq_one
 end Matrix
 
 end
+
+end -- Palomar public export section

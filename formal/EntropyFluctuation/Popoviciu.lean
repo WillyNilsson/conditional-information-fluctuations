@@ -1,4 +1,8 @@
-import EntropyFluctuation.SharpScalar
+module
+
+public import EntropyFluctuation.SharpScalar
+
+@[expose] public section
 
 /-! Finite weighted Popoviciu inequality, proved directly for the spectral
 probability weights used by information-vector norm bounds. -/
@@ -56,3 +60,5 @@ theorem norm_le_half_width {ι E : Type*} [Fintype ι] [NormedAddCommGroup E]
 
 end
 end EntropyFluctuation.SpectralWidth
+
+end -- Palomar public export section

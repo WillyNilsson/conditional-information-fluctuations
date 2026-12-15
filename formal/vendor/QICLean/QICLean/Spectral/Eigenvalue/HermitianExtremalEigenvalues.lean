@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,10 +9,12 @@ Authors: TNLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Matrix.PosDef
-import QICLean.Algebra.Matrix.MatrixAux
-import QICLean.Analysis.Order.LowEnergyPerturbation
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Matrix.PosDef
+public import QICLean.Algebra.Matrix.MatrixAux
+public import QICLean.Analysis.Order.LowEnergyPerturbation
+
+@[expose] public section
 
 /-!
 # Hermitian matrix extremal eigenvalues
@@ -691,3 +696,5 @@ theorem energyMinimizer_spec {n : Type*} [Fintype n] [DecidableEq n]
 end Matrix
 
 end EnergyMinimizer
+
+end -- Palomar public export section

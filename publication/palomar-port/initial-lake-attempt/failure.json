@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "at_utc": "2026-12-14T22:19:51.325715+00:00",
+  "error": "Command exited -9; see /workspace/scratch/72283e91a400/current-round/conditional-palomar-port/results/palomar-port/build-EntropyFluctuation.ConditionalDefinitions.log"
+}

@@ -1,0 +1,218 @@
+{
+  "regular_lean_files": 117,
+  "historical_lean_files": 112,
+  "proof_closure_modules": 113,
+  "body_compatibility_changes": [
+    {
+      "path": "formal/EntropyFluctuation/CovarianceTail.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 4,
+        "if_neg": 2
+      },
+      "normalized_sha256": "0392eb7b189e48f0b55b410af66db507ea0fde126fb697b374a5042b831da18c",
+      "historical_sha256": "20a3ddee0533532d2fd5fdd5beac5a841441d29a085dcf61a00e3c7d0e704a53"
+    },
+    {
+      "path": "formal/EntropyFluctuation/GaussianCoupling.lean",
+      "historical_sha256": "b47ec9b93c34eb27810f6e36c6ae0047b3426c222a8fea772c36f4fd193d8c80",
+      "reason": "Import canonical Gaussian.Fernique explicitly so Gaussian integrability and L2 declarations are visible under the module system. Construct the actual HasLaw value from the unchanged proved map equality plus an independently discharged AEMeasurable goal, as required by the Lean 4.35 mgf_gaussianReal API. All theorem types are unchanged.",
+      "normalized_sha256": "b8404efcd9e62ec50d010097f675f086d227595de6a5f789f68b82eeb819c147"
+    },
+    {
+      "path": "formal/EntropyFluctuation/IdealMinCut.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 1,
+        "if_neg": 1
+      },
+      "normalized_sha256": "2877b8b40b55323c6fae3393546e74ce5668e4a20395552a4358014b8288c352",
+      "historical_sha256": "c9206bcd4d7117d1dae3849e95c2268c1f263fc9bdca0f8e53db3e9dd752dea7"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessLimits.lean",
+      "historical_sha256": "5d2af05461cd14a0e3ac4422795191ded935a162e69c9b233fb31339baf7087a",
+      "reason": "The first hosted Lean 4.35 runs reject the redundant all-goals combinator in reciprocal_parameters. Replace field_simp <;> ring with field_simp; ring inside the existing all_goals block. The theorem type, hypotheses, proof steps and strict warning/linter settings are unchanged. Hosted revalidation remains required.",
+      "normalized_sha256": "ae0d1451fd473e1da4a2766cdbfff0819e7bd73ac29669f0cce70d369958eb26"
+    },
+    {
+      "path": "formal/EntropyFluctuation/TensorIndex.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "dif_pos": 15,
+        "dif_neg": 15
+      },
+      "normalized_sha256": "995d99a7f93ab4b86cdb7a995b5cedcb63ee5fe808c40d8c401923d5a63f42f4",
+      "historical_sha256": "96f66b83197e0b9d7e5cfada3a37d125e3aa13a889f9b0f25a8326ef79780b8a"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Combinatorics/FinSum.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "dif_pos": 5,
+        "if_neg": 2,
+        "if_pos": 1
+      },
+      "normalized_sha256": "6c4bbc9ae1f548a6ccd105955e7c6c71e43573bd4c77263de98110f0e1573998",
+      "historical_sha256": "ae68d654cb3acf4f7fb5691416721bf56b2fbfcb55e594ca4b77793da105f812"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Hermitian/OrthogonalProjection.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 1
+      },
+      "normalized_sha256": "20c1ca8f11b74b8e659071006e0e2853520c7e8621a13ffc0246c14f384fccc5",
+      "historical_sha256": "e9da62e73794d5abf24339af1b549041a3413ad654b05fad3d831ef45d8c285b"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Matrix/MatrixTracePairing.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 1
+      },
+      "normalized_sha256": "012d1f9781a7c6922a7fa15b1095dbd6158f032e58755641e01eeb767fe5bc66",
+      "historical_sha256": "aefa8ae2956f2626c54d947735fbcea2be3b43eaa6df6df800f4d2f79ce70bf9"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Unitary/MatrixUnitaryBetween.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 3
+      },
+      "normalized_sha256": "213168335a83855024df837ef63614ad7901556231e9a1197757edb20ea1650f",
+      "historical_sha256": "d5a399432b9e061c8cc5a056768ff16bb2229abad111cacce78e1e9109461a8d"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/CfcKronecker.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 2
+      },
+      "normalized_sha256": "e3c0b112620fb100b6a35d889fd4cc88e07083061b054fe91ed14bc6a63888e5",
+      "historical_sha256": "3cbd114882f20f7f60dc4ff2bdc83ef43e1646f316c4e189c84126135c8281fb"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/MatrixSqrt.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 6
+      },
+      "normalized_sha256": "487a71b3e2769d250cb40e78583abd9408287f1a46b1281727b9f27574207a4a",
+      "historical_sha256": "e54d6fa0c984fc3d2b505bea5ac4e00cacfdae517eaff1a04933209d8d85b662"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/DensityMatrix.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 1
+      },
+      "normalized_sha256": "d3721e5abbaa14267f99eb8eb429587cdbcc2d8d85e5f7fb526f52b43b20ea41",
+      "historical_sha256": "2f1ac977e2252f043fe0681d48af0d3042ad0874191e31d2ecce68e3aae3c2f5",
+      "additional_repair": "Use the actual Mathlib Matrix.posSemidef_is_closed theorem for the unchanged closed positive-semidefinite cone goal. Analysis.Matrix.Order now supplies it directly; the older CStarAlgebra.isClosed_nonneg theorem is not available through this public import closure."
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/LowEnergyPerturbation.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 1,
+        "if_neg": 1
+      },
+      "normalized_sha256": "621bcc3607998ad59f6e2660d2144b64a091dfebc4ad6513ca01a7e7f3a13ee4",
+      "historical_sha256": "575de9b6bb5ec4a000542b313cadc394e2797f04b592866f0c17651f96831f10"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/PosSemidefCommute.lean",
+      "historical_sha256": "ab45ab224b2d3087295aad58d860571b5b31f03d6376fa65d7259271d46f625c",
+      "additional_repair": "Canonical Mathlib now defines PositiveLinearMap.norm_map_star_mul_le. Preserve the entire old compatibility proof as private legacy_norm_map_star_mul_le, avoiding the duplicate declaration; downstream uses now resolve to the actual canonical theorem with weaker NonUnitalRing assumptions and no extra norm/C*-algebra premises.",
+      "normalized_sha256": "58a3219a5cc2aa2903e29c3f228c3e9af2da6f12cc5ee3fc1a74e5b4c13ef9e9"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Subspace/ViableSubspace.lean",
+      "historical_sha256": "1013edf3c6ff45191d3674399885b6b1d4cbb7e34f00aab2157bc1acea33b26c",
+      "reason": "Use the current ContinuousLinearMap.le_def with implicit operator arguments, removing the two obsolete explicit placeholder arguments at each of its two uses. The order/positivity proposition and closeness theorem statement are unchanged.",
+      "normalized_sha256": "93a64463feb74477bbce7e5dbe423d9b81424a93bd3157edb55ba9fdfb6c663d"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Convexity/LiebConcavity.lean",
+      "historical_sha256": "38499047820ffb93b66af9af4013dd9267f5c10c77ce020a478fbdbf9f99c507",
+      "reason": "Import the actual Mathlib continuity and Rpow.Isometric modules explicitly. Their tendsto_cfc_fun and CFC.continuousOn_nnrpow declarations no longer arrive through the transitive public import closure. No theorem statement or proof-body step is changed.",
+      "normalized_sha256": "2831f8c6d04762772c7273b43a1f7b4201a5762929d9b6ceebfc4d98ca94319f"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/KrausMap/KrausCPTP.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 2,
+        "if_pos": 1
+      },
+      "normalized_sha256": "3fd7e01c0a6bebe347a967ac3c98dc900623fc324dbaee39a14bde173cf48aa1",
+      "historical_sha256": "e82c155737f7ad1a86365d24bf443434525c78a02343439cf95a3cc3f53730cc",
+      "additional_repair": "Export the unchanged singleBlock, chosenKrausRank and chosenKraus helper definitions because their bodies occur in the exposed public controlledKrausMap and controlledPartialTraceRightLM definitions. This changes helper visibility only, with no body, hypothesis or conclusion change."
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Twirl/ComplementaryWeylTwirl.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 2
+      },
+      "normalized_sha256": "bbbbabbdbd058e63bda24e1d1c3fe6be1dc6e221a9ad500e2e0ba2ccbf903cff",
+      "historical_sha256": "3b724d2a9ba73f68f3088f6b38c54b0c327095c992cb71ab3a0eaba65d977bea"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Twirl/WeylTwirl.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 2,
+        "if_neg": 7
+      },
+      "normalized_sha256": "b9719a9b899b593f2573289c0989db2605251a238f2cb4cfbb7d113435985e20",
+      "historical_sha256": "2e395aa3d30f7149bfd06e593d19c4abf73a87e9b4e4ccfab9c0b38c69a20504"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyConvexity.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 1
+      },
+      "normalized_sha256": "92aed6dfcfa5049ae8426009c4736060955ecd4e517ae41d28591f8bfd2dc970",
+      "historical_sha256": "2543a75b94265bb18b299198a7dc6ada419941f9a3096786cc0d99f9c8be952d",
+      "additional_repair": "Explicitly import Mathlib.Analysis.Convex.FunctionTopology for the unchanged use of isClosed_setOfPred_convexOn.mem_of_tendsto; the declaration is no longer available through transitive public imports."
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyDataProcessing.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 1
+      },
+      "normalized_sha256": "0fa2cee149f9cf6b9a48d466792d8c0bcba5977ea5529eabb4d92848baa3757d",
+      "historical_sha256": "3fd662414d00691c0a9fe9e4cdc9d8f22d0a55f971ca25d9f183d4f1dac29130"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/StrongSubadditivity/StrongSubadditivityPosDef.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; Existing package warning settings are preserved. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 2,
+        "if_pos": 2
+      },
+      "normalized_sha256": "ceec029f1e4b103335bb4697aeb376e3b3a42f64b95067a43f729a6cf4f69d1c",
+      "historical_sha256": "428e876a70b30c373f04bdc2213c595230b0657b2ec5523ac08c15e0ee3075ed"
+    }
+  ],
+  "challenge_imports": [
+    "Mathlib.Analysis.Matrix.Order",
+    "Mathlib.Analysis.CStarAlgebra.Matrix",
+    "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+    "Mathlib.Data.Finset.Lattice.Fold"
+  ],
+  "selected_theorems": [
+    "ConditionalFluctuations.second_moment_bound",
+    "ConditionalFluctuations.variance_bound",
+    "ConditionalFluctuations.variance_identity",
+    "ConditionalFluctuations.zero_width",
+    "ConditionalFluctuations.second_moment_sharp",
+    "ConditionalFluctuations.variance_sharp"
+  ],
+  "local_structure_only": true,
+  "remaining_official_gate": "recursive authenticated Challenge provenance and full pinned Palomar workflow"
+}

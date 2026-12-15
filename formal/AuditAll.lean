@@ -1,5 +1,9 @@
-import EntropyFluctuation
-import Lean.Util.CollectAxioms
+module
+
+public import EntropyFluctuation
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-! Machine-readable recursive axiom audit of every declaration in this
 package's namespaces, including private implementation declarations. -/
@@ -31,3 +35,5 @@ run_cmd do
   if count == 0 then
     throwError "No package declarations were audited"
   liftIO <| IO.println ("AXIOM_AUDIT_COUNT " ++ toString count)
+
+end -- Palomar public export section

@@ -1,4 +1,8 @@
-import EntropyFluctuation.CanonicalCutGeometry
+module
+
+public import EntropyFluctuation.CanonicalCutGeometry
+
+@[expose] public section
 
 /-! Exact covariance transport from a top marginal to any larger ambient
 positive semidefinite state. In particular, a faithful top marginal may
@@ -37,3 +41,5 @@ theorem ambient_information_real_covariance (e : n ≃ a × b) (f : a ≃ c × d
 
 end
 end EntropyFluctuation.TensorSubsystems
+
+end -- Palomar public export section

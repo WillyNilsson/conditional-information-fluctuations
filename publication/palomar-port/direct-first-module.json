@@ -1,0 +1,19 @@
+{
+  "started_at_utc": "2026-12-14T22:20:47.565626+00:00",
+  "command": [
+    "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "-DmaxSynthPendingDepth=3",
+    "--root",
+    "/workspace/scratch/72283e91a400/current-round/conditional-palomar-port/formal",
+    "-o",
+    "/workspace/scratch/72283e91a400/current-round/conditional-palomar-port/formal/.lake/build/lib/lean/EntropyFluctuation/ConditionalDefinitions.olean",
+    "EntropyFluctuation/ConditionalDefinitions.lean"
+  ],
+  "seconds": 0.278,
+  "exit_code": 1,
+  "log": "direct-first-module.log",
+  "boundary": "direct compiler diagnostic; ordinary Lake source build and full closure/fresh are still separate gates"
+}

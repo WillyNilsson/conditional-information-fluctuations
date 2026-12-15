@@ -1,6 +1,10 @@
-import EntropyFluctuation.MatrixSpectrum
-import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity
-import Mathlib.Analysis.Calculus.Deriv.Slope
+module
+
+public import EntropyFluctuation.MatrixSpectrum
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity
+public import Mathlib.Analysis.Calculus.Deriv.Slope
+
+@[expose] public section
 
 /-!
 # Differentiating traces of scalar convex functions
@@ -112,3 +116,5 @@ theorem trace_hasDerivAt_curve (f d : ℝ → ℝ) (hd : Continuous d)
 
 end
 end EntropyFluctuation.TraceGradient
+
+end -- Palomar public export section

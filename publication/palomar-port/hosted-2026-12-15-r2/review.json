@@ -1,0 +1,85 @@
+{
+  "reviewed_at_utc": "2026-12-15T03:00:11.452305+00:00",
+  "source_receipts": [
+    {
+      "run_id": 49449838321,
+      "job_id": 152220268243,
+      "status": "failed",
+      "successful_module_builds": 103,
+      "total_modules": 113,
+      "next_module": "EntropyFluctuation.SharpnessLimits",
+      "input_hashes_equal_original_142_input_freeze": true,
+      "all_103_success_log_hashes_verified": true,
+      "failed_log_sha256_verified": true,
+      "current_verification_json_absent": true,
+      "audit_or_fresh_replay_reached": false
+    },
+    {
+      "run_id": 49449846042,
+      "job_id": 152220293576,
+      "status": "failed",
+      "successful_module_builds": 103,
+      "total_modules": 113,
+      "next_module": "EntropyFluctuation.SharpnessLimits",
+      "input_hashes_equal_original_142_input_freeze": true,
+      "all_103_success_log_hashes_verified": true,
+      "failed_log_sha256_verified": true,
+      "current_verification_json_absent": true,
+      "audit_or_fresh_replay_reached": false
+    }
+  ],
+  "official_receipts": [
+    {
+      "run_id": 49449846583,
+      "job_id": 152220371718,
+      "status": "fail",
+      "stage": "solution-build",
+      "diagnostic_code": "solution.build_failed",
+      "challenge_provenance_trust_level": "high",
+      "challenge_untrusted_sources": [],
+      "challenge_canonical_olean_sha256": "7ed06264bf8db9d87cbfd9ac5a296e4178fab4bd20901de976eb10c8014c6a2d",
+      "definition_names": [],
+      "kernels": [],
+      "comparator_or_kernel_pass_claimed": false
+    },
+    {
+      "run_id": 49449838922,
+      "job_id": 152220324115,
+      "status": "fail",
+      "stage": "solution-build",
+      "diagnostic_code": "solution.build_failed",
+      "challenge_provenance_trust_level": "high",
+      "challenge_untrusted_sources": [],
+      "challenge_canonical_olean_sha256": "7ed06264bf8db9d87cbfd9ac5a296e4178fab4bd20901de976eb10c8014c6a2d",
+      "definition_names": [],
+      "kernels": [],
+      "comparator_or_kernel_pass_claimed": false
+    }
+  ],
+  "repair": {
+    "path": "formal/EntropyFluctuation/SharpnessLimits.lean",
+    "line_in_parent": 38,
+    "before": "field_simp; ring",
+    "after": "field_simp\n  all_goals ring",
+    "before_sha256": "2eb48bbc23602480d320d8f237cdd93237e95332f15e286e5598f772eff688e7",
+    "after_sha256": "095abfd74bd1ec8cb2fe0311265a4e4266181d54ebb71cbe5d6cbee36d2f416a",
+    "only_proof_source_change_is_bounded_tactic_flow_replacement": true,
+    "theorem_statement_and_hypotheses_unchanged": true,
+    "warning_and_linter_settings_unchanged": true,
+    "local_validation": "Source/structure/hash checks and a bounded six-conjunct control-flow/strict-linter check. No local project or source-theorem compilation or replay.",
+    "independent_ai_review": "Integration release agent reviewed the separate all_goals control flow: closed branches are dropped and ring runs only on remaining goals. No independent source compile was performed; hosted rebuild remains decisive."
+  },
+  "numerical_pr_receipt": {
+    "run_id": 49449846042,
+    "job_id": 152220294027,
+    "artifact_id": 16837851026,
+    "zip_sha256": "b2a6ce94dd9443ef9f6e6d24a6afdcc6f06a6e16a54f73dbb05950363c487a67",
+    "zip_digest_verified_locally": true,
+    "status": "passed",
+    "matrix_case_count": 300,
+    "near_markov_case_count": 6,
+    "scope": "Numerical diagnostics; no theorem verification implied."
+  },
+  "ready_for_publication_or_intake": false,
+  "limitations": "Neither candidate has a full source audit, fresh replay, Comparator pass or official preflight pass. Original hosted receipts certify only the exact parent candidate and stages actually reached."
+}

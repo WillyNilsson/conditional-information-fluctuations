@@ -1,5 +1,9 @@
-import EntropyFluctuation.InformationGeometry
-import QICLean.Analysis.FunctionalCalculus.CfcConjugation
+module
+
+public import EntropyFluctuation.InformationGeometry
+public import QICLean.Analysis.FunctionalCalculus.CfcConjugation
+
+@[expose] public section
 
 /-! Basis-reindex invariance of actual information-vector geometry. -/
 namespace EntropyFluctuation.Quantum
@@ -75,3 +79,5 @@ theorem centeredSelfInformation_reindex (e : m ≃ n) {ρ : Matrix n n ℂ}
 
 end
 end EntropyFluctuation.Quantum
+
+end -- Palomar public export section

@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -7,11 +10,13 @@ Copyright (c) 2025 Gregory Wickham (adapted pre-inner-product core construction)
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.InnerProductSpace.Positive
+public import QICLean.Init.Irreducible
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.InnerProductSpace.Positive
+
+@[expose] public section
 
 /-!
 # Products of commuting positive-semidefinite matrices
@@ -120,11 +125,13 @@ namespace PositiveLinearMap
 variable {E : Type*} [Ring E] [PartialOrder E] [Module ℂ E] [StarRing E]
   [StarOrderedRing E] [SelfAdjointDecompose E] [StarModule ℂ E] [IsScalarTower ℂ E E]
 
-/-- Cauchy--Schwarz for a positive functional, reconstructed from its
-pre-inner-product core for the pinned Mathlib API. The core construction adapts
+/-- Historical Lean 4.33.1 Cauchy--Schwarz compatibility proof, retained
+under a private name. Canonical Mathlib now supplies the public
+`PositiveLinearMap.norm_map_star_mul_le` with weaker non-unital assumptions.
+This preserved proof reconstructs the inequality from its pre-inner-product core. The core construction adapts
 `PositiveLinearMap.preGNSpreInnerProdSpace` from Mathlib's
 `Analysis/CStarAlgebra/GelfandNaimarkSegal.lean` (Gregory Wickham, Apache-2.0). -/
-theorem norm_map_star_mul_le (f : E →ₚ[ℂ] ℂ) (x y : E) :
+private theorem legacy_norm_map_star_mul_le (f : E →ₚ[ℂ] ℂ) (x y : E) :
     ‖f (star x * y)‖ ≤ Real.sqrt ‖f (star x * x)‖ * Real.sqrt ‖f (star y * y)‖ := by
   let c : PreInnerProductSpace.Core ℂ E :=
     { inner a b := f (star a * b)
@@ -301,3 +308,5 @@ end PositiveLinearMap
 open scoped Matrix MatrixOrder Matrix.Norms.L2Operator ComplexOrder Topology
 
 end QuasiLocalGroundStateSupport
+
+end -- Palomar public export section

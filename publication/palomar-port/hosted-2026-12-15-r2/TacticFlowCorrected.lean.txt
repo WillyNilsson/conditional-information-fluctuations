@@ -1,0 +1,12 @@
+module
+
+public import Mathlib.Tactic.Linter.UnusedTactic
+
+set_option linter.unusedTactic true
+set_option warningAsError true
+
+example (P Q : Prop) (hP : P) (hQ : Q) : P ∧ Q ∧ P ∧ Q ∧ P ∧ Q := by
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩
+  all_goals
+    try exact hP
+  all_goals exact hQ

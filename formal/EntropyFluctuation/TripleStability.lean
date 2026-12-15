@@ -1,5 +1,9 @@
-import EntropyFluctuation.TripleGeometry
-import EntropyFluctuation.ConditionalVectors
+module
+
+public import EntropyFluctuation.TripleGeometry
+public import EntropyFluctuation.ConditionalVectors
+
+@[expose] public section
 
 /-! Conditional modular stability for any finite tripartite basis. -/
 namespace EntropyFluctuation.EntropyGradient
@@ -46,3 +50,5 @@ theorem triple_conditional_stability {ρ : Matrix (A × B × C) (A × B × C) �
 
 end
 end EntropyFluctuation.EntropyGradient
+
+end -- Palomar public export section

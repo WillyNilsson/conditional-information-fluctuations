@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4164,
+      "sha256": "6c49c6a4c2cadaf0b5d7a6dd62151551659fc7d2b45fcf9def21ae5e7aee44ba"
+    },
+    {
+      "path": "review.json",
+      "bytes": 6689,
+      "sha256": "02329fba93ca8b9a816c03687182cc5a57103db700d35db304da0642544b646a"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 5009,
+      "sha256": "8883d02e56da8742ad040ad629a1de46ba3851d37d9d09432bb42fe448e6da36"
+    }
+  ]
+}

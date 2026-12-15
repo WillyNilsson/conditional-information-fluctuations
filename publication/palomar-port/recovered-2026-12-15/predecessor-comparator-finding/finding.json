@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-12-14T23:00:07.134071+00:00",
+  "kind": "independent-read-only-comparator-semantics-correction",
+  "status": "confirmed configuration-level weakening; correction and actual Comparator pass still required",
+  "toolchain": {
+    "version": "Lean 4.35.0",
+    "commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "verification": "Installed bin/lean --version returned this exact version and commit. Implementation read from the matching installed source tree.",
+    "implementation_files": [
+      {
+        "installed_relative_path": "lake/Lake/Check/Compare.lean",
+        "upstream_path": "src/lake/Lake/Check/Compare.lean",
+        "sha256": "0281630a33b8f08a9f3f40f229cd843c02441a0cd4d8a6d8548dc2bb8ded4c68",
+        "bytes": 4028
+      },
+      {
+        "installed_relative_path": "lake/Lake/Check/Axioms.lean",
+        "upstream_path": "src/lake/Lake/Check/Axioms.lean",
+        "sha256": "261fa54494a6a17c23b8588d788ab1080e5c39af2143948f8e140cfa295560d1",
+        "bytes": 3359
+      },
+      {
+        "installed_relative_path": "lake/Lake/Check/Util.lean",
+        "upstream_path": "src/lake/Lake/Check/Util.lean",
+        "sha256": "f1e1b1ed49778fdad130a436340d55db72a5d6017cf5bc5d6a5dccdf7f55cb3d",
+        "bytes": 853
+      },
+      {
+        "installed_relative_path": "lake/Lake/CLI/Check.lean",
+        "upstream_path": "src/lake/Lake/CLI/Check.lean",
+        "sha256": "55daf430e5adea38453b21798cbdf4cd099f66ec969494022a566a8ae098c00b",
+        "bytes": 30904
+      },
+      {
+        "installed_relative_path": "lake/Lake/CLI/Help.lean",
+        "upstream_path": "src/lake/Lake/CLI/Help.lean",
+        "sha256": "82e09cc8d8318305b0ba239d740f8650b5435c2f9e8a91b4a58fff7a0b19f6dd",
+        "bytes": 40551
+      },
+      {
+        "installed_relative_path": "Lean/Declaration.lean",
+        "upstream_path": "src/Lean/Declaration.lean",
+        "sha256": "1cf2f06d848086f165b3df0afe494924ae26aaea248d5e0135d5efc2d588948f",
+        "bytes": 21181
+      }
+    ],
+    "upstream_compare_url": "https://github.com/leanprover/lean4/blob/eb6cafb7290e8bd5f2937522d8d804f58f02bafc/src/lake/Lake/Check/Compare.lean",
+    "online_retrieval_limit": "Exact GitHub and raw source URLs were attempted but could not be rendered by the web retrieval tool; conclusions rely on the version-identified installed primary implementation and recorded file hashes."
+  },
+  "candidate_observation": {
+    "recorded_utc": "2026-12-14T22:58:58.084120+00:00",
+    "candidate_head": "d68f0db7a382e71784a2552609096bf97a731ee9",
+    "candidate_files": {
+      "formal/comparator.json": {
+        "sha256": "627a08bee5baf0b9b0e22d72acb73c3c932d25f789436cfdc3d441bdf726a303",
+        "bytes": 1136
+      },
+      "formal/ConditionalFluctuationsChallenge.lean": {
+        "sha256": "c955a6a6fcbd67600f63f9e50e6b0ac248c83c730b262dcb724cb6f5a21f1dfb",
+        "bytes": 4752
+      },
+      "formal/ConditionalFluctuationsSolution.lean": {
+        "sha256": "81eb6da3f44f6f192565dd927bd12f821f450c21603cc2669edc8d39c4d2064b",
+        "bytes": 7247
+      },
+      "formal/formalization.yaml": {
+        "sha256": "30ff2e737235052c05eadb68fd1a174bf0920ccfa5b59a6f73d02f1f68df99f2",
+        "bytes": 4545
+      },
+      "formal/verify_palomar_port.py": {
+        "sha256": "d86184d254f552820a4ab812d8a4ec318cf1a28f381a9ac99c459dee49cdb1b7",
+        "bytes": 14560
+      }
+    },
+    "source_scope": "Read-only file snapshot during active compatibility iteration; this does not assert that the whole checkout was frozen."
+  },
+  "affected_definition_names": [
+    "ConditionalFluctuations.Index",
+    "ConditionalFluctuations.StateMatrix",
+    "ConditionalFluctuations.partialTraceAB",
+    "ConditionalFluctuations.partialTraceBC",
+    "ConditionalFluctuations.partialTraceB",
+    "ConditionalFluctuations.liftAB",
+    "ConditionalFluctuations.liftBC",
+    "ConditionalFluctuations.liftB",
+    "ConditionalFluctuations.informationOperator",
+    "ConditionalFluctuations.information",
+    "ConditionalFluctuations.secondMoment",
+    "ConditionalFluctuations.variance",
+    "ConditionalFluctuations.spectralWidth",
+    "ConditionalFluctuations.coefficient"
+  ],
+  "selected_theorem_count": 6,
+  "findings": [
+    {
+      "location": "Lake/Check/Compare.lean:63\u201365,94\u2013114",
+      "finding": "definitionHoleMatches compares ConstantVal (name, universe parameters and type) and safety. It does not compare the definition value/body, reducibility hints or mutual-definition list. Listing a concrete definition is accepted as a definition target and does not require a visible sorry hole."
+    },
+    {
+      "location": "Lake/Check/Compare.lean:50\u201356",
+      "finding": "Compare.loop explicitly skips full ConstantInfo equality and body dependency traversal for every definition target. It traverses only the solution type in that branch."
+    },
+    {
+      "location": "Lake/Check/Compare.lean:53\u201356 and Lake/Check/Util.lean:14\u201319",
+      "finding": "An unlisted dependency must have exactly equal ConstantInfo in Challenge and Solution; the comparator then traverses both its type and value dependencies. This is the intended protection for fixed definitions."
+    },
+    {
+      "location": "Lake/CLI/Check.lean:523\u2013527; Lake/Check/Axioms.lean:73 onward",
+      "finding": "The CLI passes definition_names as definition targets, then checks the solution axiom closure and kernels. Those checks validate the substituted solution but do not restore equality with the original Challenge definition bodies."
+    },
+    {
+      "location": "Lake/CLI/Help.lean:456; Lake/CLI/Check.lean:544,717",
+      "finding": "The installed help identifies definition_names as definition holes. The field is optional and defaults to an empty array."
+    }
+  ],
+  "impact": "The previous claim that these 14 entries enforce definition-body comparison is incorrect. With the current list, a solution may replace the matrix/index, marginal, lift, information, width or coefficient definitions while retaining the same names and types. A successful Comparator verdict would therefore not by itself certify the literal fixed matrix theorem stated in the Challenge. This is a configuration mistake, not a claimed defect in the official Comparator.",
+  "repair": {
+    "comparator_json": "Remove definition_names or set it to []. Keep all six theorem_names and the explicit permitted_axioms unchanged. Do not replace the concrete Challenge definitions with holes.",
+    "verifier_and_metadata": "Update any verifier assertion, formalization metadata or review statement that treats definition_names as fixed body checks. Preserve a separately labelled source-level 14-definition equality check if useful; do not confuse it with Comparator semantics.",
+    "required_execution": "After compatibility compilation completes, run the actual selected Comparator with the corrected config and then the official pinned full preflight. Structural export mismatches must be repaired honestly; no skip/bypass flag. No completed Comparator or preflight pass is asserted by this review."
+  },
+  "bounded_adapter_checks": {
+    "observed_14_definition_source_blocks_identical": true,
+    "identical_definition_block_sha256": "7c855922ccc70a4139d2d5110fa54a1af0f6c7c31889286614aa74a673645506",
+    "all_14_definitions_source_reachable_from_selected_theorem_types": true,
+    "reachability_scope": "Source-level named-dependency check, not a claim about compiled exports. Extra imports or elaboration may still affect exported constants; the actual Comparator must decide exact equality.",
+    "no_mathematical_claim_retracted": "The current Challenge and Solution concrete source blocks match. The problem is the acceptance contract and the inaccurate earlier claim about what Comparator checks."
+  },
+  "illustrative_reasoning_not_executed": "If a Challenge fixes def x : Nat := 1 and asks for theorem t : x = 0, while a Solution changes x to 0 and proves t by rfl, matching x as a definition hole checks its Nat type but deliberately ignores the changed value. This illustrates why fixed definitions must be omitted from definition_names. No such adversarial run was executed here.",
+  "candidate_edits": false,
+  "builds_or_comparator_runs": false,
+  "remote_mutations": false,
+  "review_type": "Independent AI implementation review; no human-review claim."
+}

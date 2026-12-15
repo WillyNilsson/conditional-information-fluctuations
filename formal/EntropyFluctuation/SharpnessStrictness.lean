@@ -1,4 +1,8 @@
-import EntropyFluctuation.MatrixSpectrum
+module
+
+public import EntropyFluctuation.MatrixSpectrum
+
+@[expose] public section
 
 namespace EntropyFluctuation.Scalar
 open Finset MeasureTheory
@@ -200,3 +204,5 @@ theorem spectral_petz_moment_bound_strict {H K : Matrix n n ℂ}
 
 end
 end EntropyFluctuation.Quantum
+
+end -- Palomar public export section

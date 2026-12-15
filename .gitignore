@@ -1,5 +1,6 @@
 # Retain the logs that substantiate the published verification record.
 .lake/
+.lake
 __pycache__/
 *.pyc
 !results/formal/*.log

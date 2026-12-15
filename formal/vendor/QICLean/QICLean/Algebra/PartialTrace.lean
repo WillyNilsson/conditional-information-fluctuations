@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2025 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,12 +9,14 @@ Authors: TNLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import Mathlib.LinearAlgebra.Matrix.Kronecker
-import Mathlib.LinearAlgebra.Matrix.Trace
-import Mathlib.Analysis.Matrix.PosDef
-import Mathlib.Data.Complex.Basic
-import QICLean.Algebra.Matrix.MatrixReindex
-import QICLean.Algebra.Unitary.MatrixIsometryEntries
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.Data.Complex.Basic
+public import QICLean.Algebra.Matrix.MatrixReindex
+public import QICLean.Algebra.Unitary.MatrixIsometryEntries
+
+@[expose] public section
 
 /-!
 # Partial trace on bipartite matrices
@@ -980,3 +985,5 @@ theorem isStarProjection_kronecker {A B : Type*} [Fintype A] [Fintype B]
 
 end Matrix
 end
+
+end -- Palomar public export section

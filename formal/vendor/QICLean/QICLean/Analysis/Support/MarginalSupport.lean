@@ -1,11 +1,16 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: TNLean contributors
 -/
-import QICLean.Algebra.Combinatorics.FinSum
-import QICLean.Analysis.FunctionalCalculus.MatrixSqrt
-import QICLean.Algebra.PartialTrace
+public import QICLean.Algebra.Combinatorics.FinSum
+public import QICLean.Analysis.FunctionalCalculus.MatrixSqrt
+public import QICLean.Algebra.PartialTrace
+
+@[expose] public section
 
 /-!
 # Marginal support lemma for tripartite density matrices
@@ -345,3 +350,5 @@ theorem marginal_support
 end Marginal
 
 end Matrix
+
+end -- Palomar public export section

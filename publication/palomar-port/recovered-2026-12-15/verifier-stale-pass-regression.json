@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-12-15T00:05:59.218930+00:00",
+  "status": "passed",
+  "scope": "Receipt hygiene fixture only, no proof compilation",
+  "source_sha256": "5b9e74b7047dd2a522086635bab0d3ea4dcf2dde562d8d167bfa92450378d03b",
+  "observed_failure": "intentional structural failure fixture",
+  "current_pass_absent": true,
+  "previous_attempt_and_log_preserved": true,
+  "fixture_directory": "/tmp/conditional-stale-pass-wcqzj5x8"
+}

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DmaxSynthPendingDepth=3",
+    "-DwarningAsError=true",
+    "--root",
+    "/workspace/scratch/72283e91a400/current-round/conditional-palomar-port/formal",
+    "-o",
+    "/workspace/scratch/72283e91a400/current-round/conditional-palomar-port/formal/.lake/build/lib/lean/EntropyFluctuation/TensorIndex.olean",
+    "EntropyFluctuation/TensorIndex.lean"
+  ],
+  "exit_code": 0,
+  "seconds": 2.1915089710018947,
+  "log": "tensor-index-repair.log",
+  "source_sha256": "b98850140433c5cc1fc670815524083ae510134eaca03676355f0783cc9604ee"
+}

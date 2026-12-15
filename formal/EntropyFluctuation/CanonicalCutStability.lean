@@ -1,5 +1,9 @@
-import EntropyFluctuation.CanonicalCutGeometry
-import EntropyFluctuation.TripleStability
+module
+
+public import EntropyFluctuation.CanonicalCutGeometry
+public import EntropyFluctuation.TripleStability
+
+@[expose] public section
 
 /-! Entropy-fluctuation stability for every pair of actual subsystems of
 one finite tensor-product state. The retained union state and all four
@@ -69,3 +73,5 @@ theorem cut_vector_norm_le (p : Sites → Prop)
 
 end
 end EntropyFluctuation.CanonicalCuts
+
+end -- Palomar public export section

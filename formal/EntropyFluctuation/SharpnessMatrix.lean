@@ -1,7 +1,11 @@
-import EntropyFluctuation.Sharpness
-import EntropyFluctuation.SharpnessDiagonal
-import EntropyFluctuation.ConditionalDefinitions
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import EntropyFluctuation.Sharpness
+public import EntropyFluctuation.SharpnessDiagonal
+public import EntropyFluctuation.ConditionalDefinitions
+public import Mathlib.Logic.Equiv.Fin.Basic
+
+@[expose] public section
 
 /-! Concrete faithful diagonal tripartite states realizing the classical
 sharpness family.  The middle system has dimension one. -/
@@ -114,3 +118,5 @@ theorem state_conditionalLog (r : ℝ) (k : ℕ) (hr : 0 < r) :
 
 end
 end EntropyFluctuation.Sharpness
+
+end -- Palomar public export section

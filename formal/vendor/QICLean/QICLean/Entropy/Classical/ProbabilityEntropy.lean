@@ -1,11 +1,16 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: TNLean contributors
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Analysis.Convex.SpecificFunctions.Basic
-import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+public import QICLean.Init.Irreducible
+public import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+
+@[expose] public section
 
 /-!
 # Entropy of a finite probability distribution
@@ -235,3 +240,5 @@ theorem gibbs_core_eq (p q : n → ℝ) (P : n → n → ℝ)
   linarith [hzij]
 
 end TNLean.Klein
+
+end -- Palomar public export section

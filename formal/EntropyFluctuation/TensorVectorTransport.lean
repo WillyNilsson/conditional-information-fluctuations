@@ -1,6 +1,10 @@
-import EntropyFluctuation.SubsystemGeometry
-import EntropyFluctuation.ReindexGeometry
-import EntropyFluctuation.TensorSubsystems
+module
+
+public import EntropyFluctuation.SubsystemGeometry
+public import EntropyFluctuation.ReindexGeometry
+public import EntropyFluctuation.TensorSubsystems
+
+@[expose] public section
 
 /-! Invariance of actual information vectors under coherent basis changes. -/
 namespace EntropyFluctuation.Quantum
@@ -101,3 +105,5 @@ theorem subsystem_entropy_transport (u : m ≃ n)
 end Ambient
 end
 end EntropyFluctuation.EntropyGradient
+
+end -- Palomar public export section

@@ -1,5 +1,9 @@
-import EntropyFluctuation.ConditionalInformation
-import EntropyFluctuation.SharpnessStrictness
+module
+
+public import EntropyFluctuation.ConditionalInformation
+public import EntropyFluctuation.SharpnessStrictness
+
+@[expose] public section
 
 namespace EntropyFluctuation.ConditionalTraceMass
 open Matrix Finset
@@ -57,3 +61,5 @@ theorem conditional_petz_moment_spectral_strict {ρ : MatABC dA dB dC}
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

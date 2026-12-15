@@ -1,0 +1,86 @@
+version: v0.4
+
+project:
+  name: Sharp spectral bound and exact-width optimality for conditional information fluctuations
+  description: >-
+    For every finite tripartite positive-definite complex density matrix of
+    trace one, let K be log rho minus the embedded logarithms of the AB and BC
+    partial traces plus the embedded logarithm of the B partial trace. Let I
+    be Tr(rho K) and b the natural logarithm of the ratio of the largest and
+    smallest eigenvalues of rho. The selected results prove
+    Tr(rho K^2) <= kappa(2b) I and the ordinary centered variance bound
+    Tr(rho (K-I 1)^2) <= kappa(2b) I-I^2, where kappa(M) is
+    M^2/(exp(-M)-1+M) with continuous value two at zero. They identify the
+    centered variance with the second moment minus I^2 and prove that all
+    three quantities vanish at zero width. For every prescribed b>0 and
+    every smaller coefficient, actual finite positive-definite trace-one
+    matrices of exactly that width violate both smaller-coefficient bounds.
+    The Challenge defines the matrix spaces, genuine partial traces, tensor
+    embeddings, matrix logarithms, spectral width and coefficient directly
+    using canonical Mathlib; no project or QICLean proof is an imported
+    Challenge premise. This edition ports the already published result to
+    Lean 4.35.0. The broader Petz-moment, entropy-saturation, network-lattice
+    and Gaussian results remain substantive source but are not the six
+    declarations selected for this Palomar entry.
+  authors: [Willy Nilsson]
+  responsible_maintainers: [Willy Nilsson]
+  license: CC-BY-4.0
+
+classification:
+  arxiv: [quant-ph, math.IT, math-ph]
+  msc2020: [81P45, 94A17, 15B48]
+
+sources:
+  - title: A sharp spectral bound for conditional information fluctuations
+    type: paper
+    authors: [Willy Nilsson]
+    url: https://certxiv.org/abs/certxiv:2612.00093v1
+    relationship: adapts
+    note: >-
+      The present adapter is a new toolchain and module-system edition of
+      this published result, not an independent discovery or first proof.
+      Historical certXiv TCB-0 verification belongs to source commit
+      48c7d9b547d6457355599e21167b38c0153d98e4 and its own replay. It cannot
+      certify the Lean 4.35.0 migration. The nineteen author claim mappings
+      were still unlinked in the dated public venue record; that mapping
+      limitation is separate from the actual successful venue replay.
+
+related_formalizations:
+  - id: https://github.com/WillyNilsson/conditional-information-fluctuations/tree/48c7d9b547d6457355599e21167b38c0153d98e4
+    relationship: adapts
+    note: >-
+      Historical Lean 4.33.1 edition, with 112 committed Lean sources,
+      including the actual 49-module QICLean proof dependency. Its source,
+      verification logs, principal-claim contract and compatibility history
+      remain preserved; this edition adds explicit definition bridges and
+      an independent Mathlib-only Challenge and obtains new evidence.
+  - id: https://github.com/LionSR/QICLean/tree/f806e295e00dfeae30ab0c6610dbf9083333d3bc
+    relationship: adapts
+    note: >-
+      Separately credited Apache-2.0 source proofs of relative entropy,
+      partial-trace data processing, Lieb trace exponential bounds and
+      related finite-matrix facts. The contained source subset retains the
+      original license, attribution, upstream hashes and historical repair
+      patch. Its module/export port is explicitly documented.
+
+automation:
+  methods:
+    - method: agent
+      tool_setup: ChatGPT for the original mathematics, Lean formalization, implementation, writing and supervised Palomar adapter.
+      note: >-
+        Willy Nilsson supplied research direction, coordination, resources
+        and publication authorization. No personal mathematical verification
+        by him is implied. Upstream Mathlib and QICLean contributors retain
+        their source attribution. Migration compilation, actual axiom audit,
+        fresh replay and official full-preflight outcomes are separate
+        exact-source evidence gates, not inferred from historical success.
+
+review:
+  status: self-assessed
+  notes: >-
+    The historical published edition has a dated venue AI review and TCB-0
+    replay. The new adapter has a bounded independent AI policy review and
+    an explicit statement/source correspondence. Its current mechanical
+    status is recorded in publication/palomar-port/README.md and new
+    exact-source receipts. No independent human expert review, Palomar
+    registration or acceptance is claimed.
