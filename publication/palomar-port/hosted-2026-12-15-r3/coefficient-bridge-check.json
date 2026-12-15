@@ -1,0 +1,43 @@
+{
+  "checked_at_utc": "2026-12-15T03:10:15.948908+00:00",
+  "status": "passed",
+  "scope": "Exact coefficient definition and full coefficient_eq_source bridge extracted from the adapter, importing existing pinned SharpScalar proof objects with strict linter settings. No project build, matrix adapter build, all-source audit or fresh replay.",
+  "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "records": [
+    {
+      "case": "CoefficientBridgeControl",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "/tmp/conditional-port-hosted-review-1acb2fe/CoefficientBridgeControl.lean"
+      ],
+      "source_sha256": "c93b7b8b3e8d54cf8638ac857f459d64fe082bb18d857f6c165f7c231d8efd59",
+      "exit_code": 1,
+      "seconds": 28.909,
+      "log_sha256": "e790a947b5243822bba58e3f68882a9215d4dfec6a166344ed71d8a6948d4c23",
+      "unsolved_goals_reported": true,
+      "unused_simp_argument_reported": true
+    },
+    {
+      "case": "CoefficientBridgeCorrected",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "/tmp/conditional-port-hosted-review-1acb2fe/CoefficientBridgeCorrected.lean"
+      ],
+      "source_sha256": "254e1d2910d89d808dbcd32a4402023de74b608d56647c632c2b8db9f7f5f03f",
+      "exit_code": 0,
+      "seconds": 3.284,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unsolved_goals_reported": false,
+      "unused_simp_argument_reported": false
+    }
+  ],
+  "targeted_sources_preserved_as": [
+    "CoefficientBridgeControl.lean.txt",
+    "CoefficientBridgeCorrected.lean.txt"
+  ]
+}

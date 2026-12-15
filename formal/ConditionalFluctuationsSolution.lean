@@ -91,7 +91,7 @@ theorem coefficient_eq_source (M : ℝ) :
     coefficient M = EntropyFluctuation.Scalar.coefficient M := by
   by_cases h : M = 0
   · subst M
-    simp only [coefficient, ite_eq_left rfl, EntropyFluctuation.Scalar.coefficient_zero]
+    rw [coefficient, ite_eq_left rfl, EntropyFluctuation.Scalar.coefficient_zero]
   · rw [coefficient, ite_eq_right h, EntropyFluctuation.Scalar.coefficient_formula M h]
 
 theorem variance_eq_source {ρ : StateMatrix dA dB dC}

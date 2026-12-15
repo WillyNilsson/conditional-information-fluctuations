@@ -1,0 +1,85 @@
+{
+  "reviewed_at_utc": "2026-12-15T03:14:27.546800+00:00",
+  "source_receipts": [
+    {
+      "run_id": 49451562825,
+      "job_id": 152226022987,
+      "status": "failed",
+      "successful_module_builds": 111,
+      "total_modules": 113,
+      "next_module": "ConditionalFluctuationsSolution",
+      "input_hashes_equal_original_142_input_freeze": true,
+      "all_111_success_log_hashes_verified": true,
+      "failed_log_sha256_verified": true,
+      "current_verification_json_absent": true,
+      "audit_or_fresh_replay_reached": false
+    },
+    {
+      "run_id": 49451571150,
+      "job_id": 152226049866,
+      "status": "failed",
+      "successful_module_builds": 111,
+      "total_modules": 113,
+      "next_module": "ConditionalFluctuationsSolution",
+      "input_hashes_equal_original_142_input_freeze": true,
+      "all_111_success_log_hashes_verified": true,
+      "failed_log_sha256_verified": true,
+      "current_verification_json_absent": true,
+      "audit_or_fresh_replay_reached": false
+    }
+  ],
+  "official_receipts": [
+    {
+      "run_id": 49451571404,
+      "job_id": 152226109991,
+      "status": "fail",
+      "stage": "solution-build",
+      "diagnostic_code": "solution.build_failed",
+      "challenge_provenance_trust_level": "high",
+      "challenge_untrusted_sources": [],
+      "challenge_canonical_olean_sha256": "7ed06264bf8db9d87cbfd9ac5a296e4178fab4bd20901de976eb10c8014c6a2d",
+      "definition_names": [],
+      "kernels": [],
+      "comparator_or_kernel_pass_claimed": false
+    },
+    {
+      "run_id": 49451563074,
+      "job_id": 152226098025,
+      "status": "fail",
+      "stage": "solution-build",
+      "diagnostic_code": "solution.build_failed",
+      "challenge_provenance_trust_level": "high",
+      "challenge_untrusted_sources": [],
+      "challenge_canonical_olean_sha256": "7ed06264bf8db9d87cbfd9ac5a296e4178fab4bd20901de976eb10c8014c6a2d",
+      "definition_names": [],
+      "kernels": [],
+      "comparator_or_kernel_pass_claimed": false
+    }
+  ],
+  "repair": {
+    "path": "formal/ConditionalFluctuationsSolution.lean",
+    "line_in_parent": 94,
+    "before": "simp only [coefficient, ite_eq_left rfl, EntropyFluctuation.Scalar.coefficient_zero]",
+    "after": "rw [coefficient, ite_eq_left rfl, EntropyFluctuation.Scalar.coefficient_zero]",
+    "before_sha256": "81eb6da3f44f6f192565dd927bd12f821f450c21603cc2669edc8d39c4d2064b",
+    "after_sha256": "dc4cb9cace7b0b5d5b800f1c1197df7538cd8b3af4415dfece6a53b807b44d28",
+    "only_proof_source_change_is_one_simp_to_rw_substitution": true,
+    "theorem_statement_and_hypotheses_unchanged": true,
+    "warning_and_linter_settings_unchanged": true,
+    "local_validation": "The exact coefficient definition and full bridge were extracted and compiled with existing pinned SharpScalar imports under strict lint settings. Original control failed as hosted; rw correction passed both branches. No project build, matrix adapter build, all-source audit, or fresh replay.",
+    "independent_ai_review": "No new independent proof review was requested for this one-line tactic substitution. The parent supervisor approved the bounded compatibility scope; the targeted Lean check is recorded separately."
+  },
+  "numerical_pr_receipt": {
+    "run_id": 49451571150,
+    "job_id": 152226050340,
+    "artifact_id": 16838331931,
+    "zip_sha256": "477f56eb6d3d17d8314bef8bedb81ce89b3bc6444ef2998aff5d09d4c6e34d7a",
+    "zip_digest_verified_locally": true,
+    "status": "passed",
+    "matrix_case_count": 300,
+    "near_markov_case_count": 6,
+    "scope": "Numerical diagnostics; no theorem verification implied."
+  },
+  "ready_for_publication_or_intake": false,
+  "limitations": "Neither candidate has a full source audit, fresh replay, Comparator pass or official preflight pass. Original hosted receipts certify only the exact parent candidate and stages actually reached."
+}

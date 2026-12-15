@@ -1,0 +1,10 @@
+/tmp/conditional-port-hosted-review-1acb2fe/CoefficientBridgeControl.lean:19:2: error: unsolved goals
+case pos
+⊢ (if True then 2 else 0 ^ 2 / (Real.exp (-0) - 1 + 0)) = 2
+/tmp/conditional-port-hosted-review-1acb2fe/CoefficientBridgeControl.lean:20:28: error: This simp argument is unused:
+  ite_eq_left rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [coefficient, EntropyFluctuation.Scalar.coefficient_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

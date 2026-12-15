@@ -1,0 +1,133 @@
+{
+  "observed_at_utc": "2026-12-15 03:12:09 UTC",
+  "repository": "WillyNilsson/conditional-information-fluctuations",
+  "pull_request": 4,
+  "draft": true,
+  "head_commit": "1acb2fe0648a4bc19de92ff6160c2732837d8adb",
+  "tree": "dc1b9699dfbd5b0ffb81a1a4940d46fef71f2774",
+  "runs": [
+    {
+      "id": 49451571404,
+      "name": "Conditional-information Palomar preflight",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "1acb2fe0648a4bc19de92ff6160c2732837d8adb",
+      "run_attempt": 1,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49451571404",
+      "created_at": "2026-12-15T03:01:13Z",
+      "updated_at": "2026-12-15T03:07:18Z"
+    },
+    {
+      "id": 49451571150,
+      "name": "Verify migrated entropy fluctuation proofs",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "1acb2fe0648a4bc19de92ff6160c2732837d8adb",
+      "run_attempt": 1,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49451571150",
+      "created_at": "2026-12-15T03:01:13Z",
+      "updated_at": "2026-12-15T03:08:08Z"
+    },
+    {
+      "id": 49451563074,
+      "name": "Conditional-information Palomar preflight",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "1acb2fe0648a4bc19de92ff6160c2732837d8adb",
+      "run_attempt": 1,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49451563074",
+      "created_at": "2026-12-15T03:01:10Z",
+      "updated_at": "2026-12-15T03:07:10Z"
+    },
+    {
+      "id": 49451562825,
+      "name": "Verify migrated entropy fluctuation proofs",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "1acb2fe0648a4bc19de92ff6160c2732837d8adb",
+      "run_attempt": 1,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49451562825",
+      "created_at": "2026-12-15T03:01:10Z",
+      "updated_at": "2026-12-15T03:11:16Z"
+    }
+  ],
+  "artifacts": [
+    {
+      "run_id": 49451571404,
+      "job_id": 152226109991,
+      "artifact_id": 16839615583,
+      "kind": "official-pr",
+      "sha256": "18aa5a30d6b64939364526b4ccfb4ca57d421e1939686b804fdf7a43a410a7e4",
+      "file": "official-pr-16839615583.zip",
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49451571404/artifacts/16839615583",
+      "zip_digest_verified_locally": true
+    },
+    {
+      "run_id": 49451563074,
+      "job_id": 152226098025,
+      "artifact_id": 16839640265,
+      "kind": "official-push",
+      "sha256": "c56f5c49286cabce510a4e0db12f205ec8a41a253bc17012e32353bd68494930",
+      "file": "official-push-16839640265.zip",
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49451563074/artifacts/16839640265",
+      "zip_digest_verified_locally": true
+    },
+    {
+      "run_id": 49451571150,
+      "job_id": 152226049866,
+      "artifact_id": 16838367706,
+      "kind": "source-pr",
+      "sha256": "a0046e41b359b74876f53d819e562a00ec04e4cb8b33fdd70beee4f4f089a5ee",
+      "file": "source-pr-16838367706.zip",
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49451571150/artifacts/16838367706",
+      "zip_digest_verified_locally": true
+    },
+    {
+      "run_id": 49451562825,
+      "job_id": 152226022987,
+      "artifact_id": 16838666437,
+      "kind": "source-push",
+      "sha256": "adbe075fa89b8b2bbe24acebbad5c63742c76d729e1435389a423c6ac5d72ca5",
+      "file": "source-push-16838666437.zip",
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49451562825/artifacts/16838666437",
+      "zip_digest_verified_locally": true
+    }
+  ],
+  "source_result": {
+    "status": "failed",
+    "successful_modules_per_run": 111,
+    "total_modules": 113,
+    "failed_module": "ConditionalFluctuationsSolution",
+    "diagnostic": "coefficient_eq_source zero branch: unsolved if-True goal and unused ite_eq_left rfl simp argument",
+    "source_audits_reached": false,
+    "fresh_kernel_replay_reached": false
+  },
+  "official_result": {
+    "status": "fail",
+    "stage": "solution-build",
+    "diagnostic_code": "solution.build_failed",
+    "challenge_untrusted_sources": [],
+    "comparator_passed": false,
+    "additional_kernels_accepted": []
+  },
+  "numerical_result": {
+    "status": "passed",
+    "scope": "Separate finite diagnostics only"
+  },
+  "venue_intake": "blocked; no intake or submission performed",
+  "pending_local_repair": {
+    "published": false,
+    "change": "Use rw instead of simp only in the zero branch of coefficient_eq_source; fixed definitions and theorem statements unchanged",
+    "targeted_check": "Exact coefficient definition and complete bridge reproduced the original error and passed with rw, using existing pinned SharpScalar imports and strict lint settings",
+    "full_gate_pass": false
+  },
+  "historical_packet_paths": [
+    "publication/palomar-port/hosted-2026-12-15-r1/",
+    "publication/palomar-port/hosted-2026-12-15-r2/"
+  ],
+  "source_edition": "Separate Lean 4.35 port of historical commit 48c7d9b; no merge with editorial main 6e5b2f6."
+}
