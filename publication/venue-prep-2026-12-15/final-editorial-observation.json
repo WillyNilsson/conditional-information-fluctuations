@@ -1,0 +1,67 @@
+{
+  "observed_at_utc": "2026-12-15T00:07:56.470080+00:00",
+  "decision": "Final source delta remains editorial; the explicit prior-publication/version note addresses the earlier recommendation. No mathematical statement or proof-source change identified. Accept this final editorial package for the already-authorized supervisor venue assessment.",
+  "additional_changes_reviewed": [
+    "Revision date changed to Editorial revision, 15 December 2026.",
+    "Added exact certXiv v1 URL, 14 December 2026 publication date and 48c7d9b predecessor commit; explicitly states unchanged mathematical results / Lean 4.33.1 sources and separates the 4.35.0 Palomar port.",
+    "Split the long covariance theorem reference into name plus namespace without changing declaration identity or claimed composition.",
+    "Raised TeX emergencystretch from 3em to 10em; this changes line layout only.",
+    "Hexagon TeX author and PDFauthor list only Willy Nilsson, while Section 9 retains ChatGPT mathematical, formalization, implementation, review and writing credit."
+  ],
+  "sections_abstract_through_7_byte_unchanged": true,
+  "all_equation_tags_unchanged": true,
+  "proof_or_historical_receipt_changes": [],
+  "exact_prior_url_present": true,
+  "body_matches_current_generated_tex": true,
+  "human_only_author_metadata": true,
+  "ai_credit_preserved": true,
+  "source_hashes": {
+    "MANUSCRIPT.md": "1e27b7077bb95dcc485d3a7b413ea445b1f05392502d9d83830b40d0c71c5fd9",
+    "REFERENCES.bib": "60cb4ce892c9b6c2b07b4ea4334ef3fc63ea07fec50c3a62a4d761f159396076",
+    "VERIFICATION.md": "ab38aabdc1f3de2cb79a2304e8338b790d27012248f5910f68d09d022289cd68",
+    "build_paper.py": "469ad2def79630dd67833b723cf7edbcd2936fe86db181f58f72ace05b9aa381",
+    "publication/manuscript_source.tex": "537ae649c333bec38a50ea8ecc65cd0d2ca2365a2a980378fcb760b7d62ad0dc"
+  },
+  "built_package": {
+    "path": "/home/agent/conditional-editorial-20261215/publication/venue-prep-2026-12-15",
+    "receipt_sha256": "2147adba94862897ea331f1cce36e637f5b1118197e8ee6a2bb2f84e8ba790fb",
+    "pages": 12,
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "build_commands": [
+      {
+        "pass": 1,
+        "exit_code_in_receipt": 0,
+        "sha256_match": true,
+        "warning_lines": [
+          "Package longtable Warning: Column widths have changed",
+          "Package longtable Warning: Table widths have changed. Rerun LaTeX.",
+          "LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right."
+        ]
+      },
+      {
+        "pass": 2,
+        "exit_code_in_receipt": 0,
+        "sha256_match": true,
+        "warning_lines": []
+      }
+    ],
+    "output_hashes": {
+      "paper.tex": "e613d056686ca8b46757537855b40c648728f77567690369135dd906839c2369",
+      "REFERENCES.bib": "60cb4ce892c9b6c2b07b4ea4334ef3fc63ea07fec50c3a62a4d761f159396076",
+      "paper.pdf": "c9bb3f99faf826b4c780b2d8bf465b749bda5188159ff3961b2518710e350be2",
+      "conditional-information-fluctuations-hexagon-source.zip": "dacfd860a3658c1c92401a4a9f9e5780fdb16284a0e68ae57e4510e5fdf33916"
+    },
+    "all_output_hashes_match": true,
+    "zip_members": [
+      "paper.tex",
+      "REFERENCES.bib"
+    ],
+    "zip_member_bytes_match_sources": true,
+    "zip_bytes": 18204,
+    "expanded_bytes": 46626,
+    "only_tex_and_bib_no_lean_attachments": true
+  },
+  "visual_review": "Parent reports overview of all 12 pages and detailed inspection of pages 4, 10, 11. This child independently checked source/receipt/package identity, not visual rendering.",
+  "new_compilation_or_replay_performed_by_this_review": false,
+  "external_action_performed": false
+}

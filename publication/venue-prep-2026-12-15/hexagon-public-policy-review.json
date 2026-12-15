@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "checked_at_utc": "2026-12-15T00:08:46.829284+00:00",
+  "scope": "Official public Hexagon pages only; no browser, sign-in or submission action.",
+  "decision": "No public-policy blocker found for the approved editorial second-venue candidate. CertXiv is not specifically named in the public cross-posting statement; absence of a prohibition and explicit permission for parallel arXiv posting support, but do not constitute a venue-specific certXiv ruling. Parent is independently inspecting live intake fields.",
+  "official_sources": [
+    {
+      "url": "https://hexagonmath.org/about",
+      "role": "Current submission rules, rights, moderation, source requirements and limits",
+      "retrieval": "Opened through public search service; current page retrieved."
+    },
+    {
+      "url": "https://hexagonmath.org/",
+      "role": "Repository scope and public provenance labels",
+      "retrieval": "Opened through public search service."
+    },
+    {
+      "url": "https://hexagonmath.org/submit",
+      "resolved_url": "https://hexagonmath.org/access?next=/submit",
+      "role": "Public sign-in boundary",
+      "retrieval": "Public link resolves to ORCID access page; no authentication attempted."
+    },
+    {
+      "url": "https://hexagonmath.org/api/v1",
+      "role": "Official public API index",
+      "retrieval": "Opened through official About-page API link. No write operation invoked."
+    }
+  ],
+  "public_requirements": [
+    "Parallel arXiv posting is allowed; certXiv is not specifically addressed.",
+    "Contributors should reasonably believe the work correct and interesting, with good-faith prior-work attribution.",
+    "Contributors use ORCID; AI systems cannot be contributors. AI provenance supplements are optional.",
+    "Upload pdfLaTeX sources. Lean code is excluded; external formalization links are permitted.",
+    "ZIP limit: 100 MiB; ZIP plus extracted files: 250 MiB; individual-file total: 250 MiB.",
+    "New accounts: one deposit per UTC day; later account limits may increase.",
+    "Deposit confirms contributor authorization, lawful distribution, third-party permissions and authority to grant rights.",
+    "Copyright remains with contributors; Hexagon receives a perpetual nonexclusive irrevocable repository/preservation license.",
+    "Public versions retain permanent identifiers/history, including after revision or withdrawal."
+  ],
+  "candidate_application": {
+    "prior_publication": "Current manuscript explicitly identifies certXiv:2612.00093v1, its publication date and immutable predecessor 48c7d9b. The revision is labeled editorial, not a purported new certXiv deposit. If this is the first Hexagon deposit, its Hexagon version history is separate from certXiv version numbering.",
+    "ai_attribution": "Current Hexagon paper.tex/PDF name Willy Nilsson as human contributor and preserve ChatGPT technical and mathematical credit. Intake provenance should accurately describe primarily AI-generated mathematics/text and should not assert human proof understanding unsupported by the session. This is an application of source facts, not an assertion that the public policy dictates one specific dropdown choice.",
+    "upload": "Reviewed archive has only paper.tex and REFERENCES.bib; 18,204 compressed bytes and 46,626 uncompressed bytes. Final pdfLaTeX pass has zero warnings, 12 pages; all package hashes match receipt. No Lean file attachment or special runtime files are included.",
+    "formal_evidence": "Use links to the old Lean 4.33.1 source/receipts described by the manuscript. Do not describe the separate still-active Lean 4.35.0 Palomar port as the formal edition behind this PDF.",
+    "authorization": "Standing supervisor publication authorization is supplied by the parent context. No new permission request is triggered by this read-only policy review.",
+    "quota": "The known earlier number-field Hexagon deposit was on 14 December UTC. Current candidate review is on 15 December UTC. That known deposit alone does not consume the new UTC-day quota; actual account state belongs to parent live-intake inspection."
+  },
+  "real_blockers_identified": [],
+  "limits": [
+    "The public submit URL is behind ORCID access. Account-specific form fields, actual quota and final declaration wording were not inspected by this child.",
+    "No explicit standalone public certXiv-crossposting or detailed revision-procedure rule was located; the manuscript disclosure is accurate and no conflicting public prohibition was found.",
+    "Official llms.txt, OpenAPI document and the previously published number-field work URL were inaccessible via the public search tool. No inference of site absence or policy prohibition follows.",
+    "Public repository moderation is not independent peer review or certification of mathematical quality."
+  ],
+  "local_final_observation": "/tmp/conditional-editorial-independent-review/final-editorial-observation.json",
+  "no_external_action": true
+}

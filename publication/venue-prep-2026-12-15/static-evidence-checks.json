@@ -1,0 +1,92 @@
+{
+  "release_inputs": {
+    "count": 126,
+    "mismatches": []
+  },
+  "rebuilt_sources": {
+    "count": 110,
+    "mismatches": []
+  },
+  "command_logs": {
+    "count": 112,
+    "mismatches": []
+  },
+  "audit": {
+    "rows": 1197,
+    "groups": 19,
+    "names": 61,
+    "missing": [],
+    "unexpected_axioms": [],
+    "all_command_exits_zero": true
+  },
+  "changed_files": [
+    "MANUSCRIPT.md",
+    "REFERENCES.bib",
+    "VERIFICATION.md",
+    "build_paper.py",
+    "publication/conditional_information_fluctuations.pdf",
+    "publication/manuscript_source.md",
+    "publication/manuscript_source.tex",
+    "publication/paper-build.json"
+  ],
+  "formal_source_changes": [],
+  "sections_1_to_7_byte_unchanged": true,
+  "equation_tags_unchanged": true,
+  "citations": {
+    "used_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "map": {
+      "1": "LiebRuskai1973",
+      "2": "Ruskai2002",
+      "3": "BertaSeshadreesanWilde2015",
+      "4": "NussbaumSzkola2009",
+      "5": "VanErvenEtAl2015",
+      "6": "SasonVerdu2016",
+      "7": "HaydenJozsaPetzWinter2004",
+      "8": "OpenAIAreaLaw2026",
+      "9": "PicardQueyranne1980",
+      "10": "CompanionNetwork2026",
+      "11": "ThermalCompanion2026"
+    },
+    "bibkeys": [
+      "LiebRuskai1973",
+      "Ruskai2002",
+      "BertaSeshadreesanWilde2015",
+      "NussbaumSzkola2009",
+      "VanErvenEtAl2015",
+      "SasonVerdu2016",
+      "HaydenJozsaPetzWinter2004",
+      "OpenAIAreaLaw2026",
+      "PicardQueyranne1980",
+      "CompanionNetwork2026",
+      "ThermalCompanion2026"
+    ],
+    "exact_key_cover": true,
+    "exact_numeric_cover": true,
+    "removed_key_absent": true
+  },
+  "working_source_hashes": {
+    "MANUSCRIPT.md": "035329dc4ef8ecf57d2ae69b4bdc8056553c40d1faae964be48b38d6ed872023",
+    "REFERENCES.bib": "60cb4ce892c9b6c2b07b4ea4334ef3fc63ea07fec50c3a62a4d761f159396076",
+    "VERIFICATION.md": "ab38aabdc1f3de2cb79a2304e8338b790d27012248f5910f68d09d022289cd68",
+    "build_paper.py": "469ad2def79630dd67833b723cf7edbcd2936fe86db181f58f72ace05b9aa381"
+  },
+  "build_receipt": {
+    "hash_mismatches": [],
+    "pandoc": "pandoc 3.1.11.1",
+    "tectonic": "Tectonic 0.17.0"
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "patch_sha256": "3c98efadea079f7a09cd9c6eac3993dd4b5d714f7ec8599cd1e6dfcdf1046a0e"
+}

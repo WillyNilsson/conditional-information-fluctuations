@@ -91,7 +91,7 @@
 \newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
 \usepackage{amsmath,amssymb,mathtools}
 \usepackage{microtype}
-\setlength{\emergencystretch}{3em}
+\setlength{\emergencystretch}{10em}
 \ifLuaTeX
   \usepackage{selnolig}  % disable illegal ligatures
 \fi
@@ -119,7 +119,7 @@
 network cut models}
 \author{Willy Nilsson, research direction; ChatGPT, mathematics and
 writing}
-\date{13 December 2026}
+\date{Editorial revision, 15 December 2026}
 
 \begin{document}
 \maketitle
@@ -845,9 +845,7 @@ The exact entropy-cut lattice identity and \(h+1\) rank reduction
 already appear in the repository at commit
 \texttt{612f037c56b35f3f3ff63a318060444acd8fb944} {[}1{]}. Here they
 serve as the equality boundary for the quantitative reconstruction,
-covariance-tail and Gaussian-comparison estimates. The larger
-observation that joint processing can exceed componentwise descriptions
-is also part of existing tensor-network resource theory {[}11{]}.
+covariance-tail and Gaussian-comparison estimates.
 
 A targeted primary-source search did not identify Theorems 1 and 2 with
 the same global spectral parameter and sharpness construction, or the
@@ -857,7 +855,7 @@ precise formulations and their proofs. No independent human review or
 scientific acceptance has occurred.
 
 The concurrent companion manuscript on thermal interaction bounds
-{[}12{]} uses the same scalar coefficient with a different resource
+{[}11{]} uses the same scalar coefficient with a different resource
 parameter. Its canonical, or Bogoliubov--Kubo--Mori, variance theorem
 controls fluctuations by interaction width without bounding the local
 energy widths. Its ordinary conditional-information bound requires a
@@ -877,6 +875,15 @@ capacity theorem.
 
 \section{9. Verification and
 reproducibility}\label{verification-and-reproducibility}
+
+This is an editorial revision of
+\href{https://certxiv.org/abs/certxiv:2612.00093v1}{certXiv:2612.00093v1},
+published on 14 December 2026, based on repository source
+\texttt{48c7d9b547d6457355599e21167b38c0153d98e4}. It removes one
+contextual citation and clarifies the theorem correspondence and
+historical verification evidence. The mathematical results and Lean
+4.33.1 proof sources are unchanged. The separate Lean 4.35.0 Palomar
+port is not the proof edition described here.
 
 The accompanying formal project covers Theorems 1 and 2 from an actual
 faithful complex density matrix: its entrywise partial traces,
@@ -906,6 +913,20 @@ calculations in any ambient positive semidefinite state, including a
 purification. Full ambient faithfulness is therefore unnecessary for the
 network application.
 
+The declaration \texttt{finite\_distributive\_covariance\_tail} in
+\texttt{CovarianceTail} gives the sharper \(m+1\) covariance tail in
+(14) when applied to the actual field
+\texttt{CanonicalCuts.latticeVector}. Its norm-defect hypothesis is
+supplied by \texttt{CanonicalCuts.lattice\_norm\_defect};
+\texttt{Scalar.coefficient\_monotone} permits the upper bound \(b\) on
+the actual spectral width. The count \(m\) is
+\texttt{Fintype.card\ (Irreducibles\ L)}. An injective helper-coordinate
+lattice map gives \(m\le h\) through
+\texttt{LatticeStability.irreducible\_card\_le}, and
+\texttt{CanonicalCuts.physical\_covariance\_tail} records the resulting
+\(h+1\) bound. These declarations all lie in the
+\texttt{EntropyFluctuation} namespace.
+
 The root Lean library imports every project proof module. The release
 verifier rebuilds all project and reachable vendored quantum sources,
 recursively checks the axioms of all project declarations, requires
@@ -915,6 +936,19 @@ complete imported environment with Lean's kernel. Only \texttt{propext},
 machine receipts, declaration types, logs and source hashes are in
 \texttt{results/formal}. This is replay using Lean's own kernel, rather
 than an independently implemented proof checker.
+
+For the preserved version-1 source
+\texttt{48c7d9b547d6457355599e21167b38c0153d98e4},
+\href{https://certxiv.org/api/v1/jobs/job-168113a27555}{certXiv
+verification job \texttt{job-168113a27555}} completed with TCB-0 on 14
+December 2026. Its
+\href{https://certxiv.org/objects/verifications/job-168113a27555/TKYTJKNBQD6YS7VAV4KAEZRDTA/report.json}{public
+report} records a successful build and Lean kernel replay. This later
+venue replay is separate from the source-bound fresh replay documented
+in \texttt{VERIFICATION.md}. At the recorded observation, the venue had
+not linked its nineteen author claim mappings to standing declaration
+checks; the venue label does not certify those mappings or scientific
+novelty.
 
 The formal scope is the principal results and quantitative consequences
 just listed. The illustrative counterexample asymptotics and
@@ -1020,15 +1054,8 @@ Programming Study}, vol. 13, pp. 8--16, 1980, doi:
 spectral gap.''} 2026. Available:
 \url{https://github.com/openai/math/blob/main/preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/build/sections/04-conditional.tex}}
 
-\bibitem[\citeproctext]{ref-ChristandlEtAl2024}
-\CSLLeftMargin{{[}11{]} }%
-\CSLRightInline{M. Christandl, V. Lysikov, V. Steffan, A. H. Werner, and
-F. Witteveen, {``The resource theory of tensor networks,''}
-\emph{Quantum}, vol. 8, p. 1560, 2024, Available:
-\url{https://arxiv.org/abs/2307.07394}}
-
 \bibitem[\citeproctext]{ref-ThermalCompanion2026}
-\CSLLeftMargin{{[}12{]} }%
+\CSLLeftMargin{{[}11{]} }%
 \CSLRightInline{W. Nilsson, {``Sharp interaction bounds for ordinary and
 canonical information fluctuations.''} 2026. Available:
 \url{https://certxiv.org/abs/certxiv:2612.00084v1}}

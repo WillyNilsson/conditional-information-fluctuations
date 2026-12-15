@@ -4,6 +4,12 @@ Title: **A sharp spectral bound for conditional information fluctuations**
 
 Responsible human author: **Willy Nilsson, Independent researcher**. Research direction and publication authorization: Willy Nilsson. Mathematics, formalization, implementation and writing: ChatGPT. Imported proofs retain their upstream attribution and licence.
 
+## Current status, 15 December 2026
+
+The first edition is published as [certXiv:2612.00093v1](https://certxiv.org/abs/certxiv:2612.00093v1), dated 14 December 2026, under CC BY 4.0. Its later [verification job](https://certxiv.org/api/v1/jobs/job-168113a27555) completed at 19:13:39 UTC on 14 December with TCB-0 for exact proof source 48c7d9b547d6457355599e21167b38c0153d98e4. The nineteen author mappings remain a separate unresolved venue linkage; see VERIFICATION.md for the precise evidence boundary.
+
+The current working manuscript is an editorial revision dated 15 December. Its mathematics and Lean 4.33.1 proof sources are unchanged. The [new preparation package](venue-prep-2026-12-15/README.md) contains the independently reviewed revision and a 12-page pdfLaTeX source/PDF pair. No new certXiv version or Hexagon submission has been made by this preparation. The earlier dated preparation directory and published edition remain preserved. The separate Lean 4.35.0 Palomar source port does not replace this proof edition.
+
 ## Public verified release
 
 The complete standalone source package is public at:
@@ -22,13 +28,13 @@ The standalone release root and the shared-repository package subtree both have 
 
 Complete source rebuilding, recursive axiom auditing and fresh kernel replay passed in [GitHub Actions run 49184969795](https://github.com/WillyNilsson/OpenAIAnthropicMathExtensions/actions/runs/49184969795), for source commit `92d861ef2b17c14af122e570b3e23000b6196cfe`. The exact 126-file proof/configuration/provenance binding is in `../results/formal/verification.json`.
 
-## Prepared submission
+## Historical preparation before the first publication
 
 Category: `quant-ph`. Requested verification tier: `TCB-0`, subject to certXiv's own replay and returned verdict. Repository URL:
 
 https://github.com/WillyNilsson/conditional-information-fluctuations
 
-The submission form has been prepared with the matching title, abstract, bibliography, source-repository URL and explicit human/AI credit. **No certXiv submission, identifier, acceptance or verification tier is claimed by this file.** Final attachment and author-agreement steps remain pending as of 14 December 2026.
+The submission form has been prepared with the matching title, abstract, bibliography, source-repository URL and explicit human/AI credit. At that earlier preparation checkpoint, the final attachment and author-agreement steps remained pending. The completed publication and later replay are recorded in the current status above; this paragraph is retained as history.
 
 Submission files:
 

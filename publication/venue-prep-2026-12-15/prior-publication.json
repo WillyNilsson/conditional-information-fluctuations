@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-15T00:07:21.645584Z",
+  "work": "A sharp spectral bound for conditional information fluctuations",
+  "current_package": "Editorial revision, 15 December 2026",
+  "prior_publication": {
+    "venue": "certXiv",
+    "id": "certxiv:2612.00093v1",
+    "url": "https://certxiv.org/abs/certxiv:2612.00093v1",
+    "published_utc": "2026-12-14T18:55:20Z",
+    "license": "CC-BY-4.0",
+    "proof_source_commit": "48c7d9b547d6457355599e21167b38c0153d98e4",
+    "prepared_manuscript_package_commit": "a2a2cc90023c8fedb901b88ae35fc538cce8dfdf"
+  },
+  "changes": [
+    "Remove one unnecessary contextual citation and consistently renumber the thermal companion.",
+    "Clarify the m+1 covariance-tail composition and its h+1 physical specialization.",
+    "Record the completed historical certXiv replay without conflating it with the distinct fresh source replay or all nineteen author claim mappings.",
+    "Identify the predecessor edition and separate the unchanged Lean4.33.1 proof edition from the active Lean4.35.0 port.",
+    "Update the editorial date and typesetting line-break tolerance."
+  ],
+  "mathematical_results_changed": false,
+  "lean_source_changed": false,
+  "new_certxiv_version_deposited": false,
+  "hexagon_submission_performed": false,
+  "historical_preparation_preserved": "publication/venue-prep-2026-12-14",
+  "responsibility": "Willy Nilsson directs and authorizes; ChatGPT performs mathematical, implementation, review and writing work. No human mathematical review is asserted."
+}

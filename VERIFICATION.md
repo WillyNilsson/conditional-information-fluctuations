@@ -2,6 +2,16 @@
 
 This document describes the evidence produced by the formal project. **The complete release verification passed** in [GitHub Actions run 49184969795](https://github.com/WillyNilsson/OpenAIAnthropicMathExtensions/actions/runs/49184969795), checking commit `92d861ef2b17c14af122e570b3e23000b6196cfe`. The authoritative machine record is [`results/formal/verification.json`](results/formal/verification.json), generated only after the complete rebuild, recursive axiom audit and fresh kernel replay succeed.
 
+## Later version-1 venue replay
+
+The preserved standalone source [`48c7d9b547d6457355599e21167b38c0153d98e4`](https://github.com/WillyNilsson/conditional-information-fluctuations/tree/48c7d9b547d6457355599e21167b38c0153d98e4) earned TCB-0 in [certXiv job `job-168113a27555`](https://certxiv.org/api/v1/jobs/job-168113a27555), completed at 19:13:39 UTC on 14 December 2026. The [public machine report](https://certxiv.org/objects/verifications/job-168113a27555/TKYTJKNBQD6YS7VAV4KAEZRDTA/report.json) records a successful build and Lean 4.33.1 kernel replay at that exact commit. Its Merkle root is `158f601d80c1d14a931a316f3d0377b573e179bf1d37ac41198ae0bab14be37d`.
+
+This venue run used the ordinary `leanchecker` command. The historical fresh replay below is a separate receipt. A subsequent source audit matched all 126 historical proof/configuration hashes, all 110 rebuilt source hashes and all 112 command-log hashes to the files at the standalone commit. The historical `kernel-replay.log` contains a start message; successful completion is recorded by the structured receipt's zero exit code and log hash, not by a final line in that log.
+
+At the 19:16:58 UTC public observation, the venue listed 61 compiled Lean files, 50 detected theorem names and 15 generic verified declaration records. Its nineteen author claim mappings remained unlinked to standing declaration checks. These counts describe different evidence scopes and do not replace the repository's recursive audit of 1,197 declarations and 61 named declarations in nineteen claim groups. The venue did not run the Python diagnostics. Its scanner's noncrediting of 48 vendored files is not itself a proof-failure report; the separate source-rebuild receipt supplies the wider provenance evidence.
+
+The AI review `rev-129065bd2658`, created at 18:58:22 UTC, predates this completed replay. Its request for evidence of a successful run should be read alongside the later report. The review and machine verification are not independent human review or novelty certification. The nineteen venue claim mappings still need a supported evidence-linking mechanism; they are not described here as venue-verified claims.
+
 ## Completed release evidence
 
 | Check | Recorded result |

@@ -1,0 +1,23 @@
+{
+  "scope": "Reviewed 15 December editorial preparation; preserved prior edition remains unchanged",
+  "sha256": {
+    "publication/venue-prep-2026-12-15/README.md": "e6dcb22047e0e1b80950de86f29f6e3d82c005be85d236f72093aeccf60bb05f",
+    "publication/venue-prep-2026-12-15/build_hexagon.py": "33878d3597182d61359e7a05f3c5e97513fdec5d39f8a6d25c7163895a56a144",
+    "publication/venue-prep-2026-12-15/evidence/pdf-fonts.txt": "275809fb09921281f8c1b12150a856120889206732f93900bc57b3662d1a27a7",
+    "publication/venue-prep-2026-12-15/evidence/pdf-info.txt": "ef311272a7f6121bfe0998aab879e8bd01a1f977f1a4409232e8cab2550c5087",
+    "publication/venue-prep-2026-12-15/evidence/pdflatex-pass-1.txt": "81237580d5d77b0ba4b4750c289c028c76b348b8fad42c2d257c3577b4aa86fe",
+    "publication/venue-prep-2026-12-15/evidence/pdflatex-pass-2.txt": "689d2fc9a32ce1a4e8ee649701df8f9a23d3000c4c8168190cac5697e71fcabf",
+    "publication/venue-prep-2026-12-15/final-editorial-observation.json": "9b33318cbcfb3efddb89a620544fe8ae70008e8b0a9c1ab14ed14efaaf0fffbf",
+    "publication/venue-prep-2026-12-15/hexagon/REFERENCES.bib": "60cb4ce892c9b6c2b07b4ea4334ef3fc63ea07fec50c3a62a4d761f159396076",
+    "publication/venue-prep-2026-12-15/hexagon/conditional-information-fluctuations-hexagon-source.zip": "dacfd860a3658c1c92401a4a9f9e5780fdb16284a0e68ae57e4510e5fdf33916",
+    "publication/venue-prep-2026-12-15/hexagon/paper.pdf": "c9bb3f99faf826b4c780b2d8bf465b749bda5188159ff3961b2518710e350be2",
+    "publication/venue-prep-2026-12-15/hexagon/paper.tex": "e613d056686ca8b46757537855b40c648728f77567690369135dd906839c2369",
+    "publication/venue-prep-2026-12-15/hexagon-build.json": "2147adba94862897ea331f1cce36e637f5b1118197e8ee6a2bb2f84e8ba790fb",
+    "publication/venue-prep-2026-12-15/hexagon-public-policy-review.json": "631512208b32b86c2cc9774d7eb80936944540c733072df29d26b54a536ed302",
+    "publication/venue-prep-2026-12-15/independent-editorial-review.json": "ae80f4f72155ded262af5311d36cdd12329dbbefce26d165feb09d3065a1a247",
+    "publication/venue-prep-2026-12-15/prior-publication.json": "a9322bb2b26a782fd28936cd26c6680931275fa8d7e8b4674b97058c710eb310",
+    "publication/venue-prep-2026-12-15/static-evidence-checks.json": "472518a215db45bef5769860df2daba33b2afe3e9b3047dacfa0dc8466e4bf32",
+    "publication/venue-prep-2026-12-15/submission-metadata.json": "aee34608515f1e8ecc1ba98736dae07fe72530f554c2d660fa3f2e9ac55a00eb",
+    "publication/venue-prep-2026-12-15/visual-review.json": "2d4938b2606e5761f4110637e48a63cc41288c017eb02fb74b8eeaf6de39a10f"
+  }
+}

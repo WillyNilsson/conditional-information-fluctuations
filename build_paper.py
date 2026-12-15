@@ -17,8 +17,8 @@ KEYS = {
     1: "LiebRuskai1973", 2: "Ruskai2002", 3: "BertaSeshadreesanWilde2015",
     4: "NussbaumSzkola2009", 5: "VanErvenEtAl2015", 6: "SasonVerdu2016",
     7: "HaydenJozsaPetzWinter2004", 8: "OpenAIAreaLaw2026",
-    9: "PicardQueyranne1980", 10: "CompanionNetwork2026", 11: "ChristandlEtAl2024",
-    12: "ThermalCompanion2026",
+    9: "PicardQueyranne1980", 10: "CompanionNetwork2026",
+    11: "ThermalCompanion2026",
 }
 
 
