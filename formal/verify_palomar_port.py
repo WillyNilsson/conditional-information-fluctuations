@@ -196,6 +196,84 @@ def run(command: list[str], name: str, timeout: int = 7200) -> dict:
     return record
 
 
+def audit_records(exported_text: str, raw_text: str, ordered: list[str],
+                  required_names: list[str]) -> tuple[list[dict], list[dict], dict]:
+    """Retain module occurrences while validating the merged declaration inventory.
+
+    Lean 4.35 Environment.subsumesInfo permits compatible generated theorems
+    with the same name in different modules. Their module provenance remains
+    separate here; the unchanged private-body audit binds each occurrence.
+    """
+    raw_lines = raw_text.splitlines()
+    raw_roots = [json.loads(line.removeprefix("RAW_ROOTS "))
+                 for line in raw_lines if line.startswith("RAW_ROOTS ")]
+    raw_summaries = [json.loads(line.removeprefix("RAW_SUMMARY "))
+                     for line in raw_lines if line.startswith("RAW_SUMMARY ")]
+    if len(raw_summaries) != 1 or raw_lines.count("RAW_AXIOM_AUDIT_PASSED") != 1:
+        raise ValueError("Incomplete raw-body axiom audit")
+    raw_summary = raw_summaries[0]
+    if (len(set(ordered)) != len(ordered)
+            or len(raw_roots) != len(ordered)
+            or len({row["module"] for row in raw_roots}) != len(raw_roots)
+            or {row["module"] for row in raw_roots} != set(ordered)
+            or len(raw_summary["modules"]) != len(ordered)
+            or set(raw_summary["modules"]) != set(ordered)
+            or set(raw_summary["reachable_axioms"]) - ALLOWED):
+        raise ValueError("Raw-body module or axiom scope differs")
+    for row in raw_roots:
+        if len(row["names"]) != len(set(row["names"])):
+            raise ValueError(f"Duplicate raw-body occurrence in module {row['module']}")
+    raw_names = {name for row in raw_roots for name in row["names"]}
+    if (len(raw_names) != raw_summary["root_declarations"]
+            or any(name not in raw_names for name in required_names)):
+        raise ValueError("Raw-body roots omit a selected or historical declaration")
+    raw_by_module = {row["module"]: set(row["names"]) for row in raw_roots}
+
+    declarations, occurrences, seen_pairs = {}, [], set()
+    counts, module_counts = [], []
+    for line in exported_text.splitlines():
+        if line.startswith("PORT_AXIOM_AUDIT "):
+            item = json.loads(line.removeprefix("PORT_AXIOM_AUDIT "))
+            if (set(item) != {"module", "name", "kind", "type", "axioms"}
+                    or any(not isinstance(item[key], str) or not item[key]
+                           for key in ["module", "name", "kind", "type"])
+                    or item["kind"] not in {"theorem", "declaration"}
+                    or not isinstance(item["axioms"], list)
+                    or any(not isinstance(name, str) for name in item["axioms"])
+                    or set(item["axioms"]) - ALLOWED):
+                raise ValueError("Invalid actual axiom row")
+            pair = (item["module"], item["name"])
+            if pair in seen_pairs:
+                raise ValueError(f"Duplicate actual axiom occurrence {pair}")
+            if (item["module"] not in raw_by_module
+                    or item["name"] not in raw_by_module[item["module"]]):
+                raise ValueError(f"Exported occurrence absent from its module's raw roots: {pair}")
+            seen_pairs.add(pair)
+            fields = {key: value for key, value in item.items() if key != "module"}
+            previous = declarations.get(item["name"])
+            if previous is not None:
+                if (fields["kind"] != "theorem"
+                        or fields != {key: value for key, value in previous.items() if key != "modules"}):
+                    raise ValueError(f"Conflicting or non-theorem repeated declaration {item['name']}")
+                previous["modules"].append(item["module"])
+            else:
+                declarations[item["name"]] = {**fields, "modules": [item["module"]]}
+            occurrences.append(item)
+        elif line.startswith("PORT_AXIOM_AUDIT_COUNT "):
+            counts.append(int(line.removeprefix("PORT_AXIOM_AUDIT_COUNT ")))
+        elif line.startswith("PORT_MODULE_COUNT "):
+            module_counts.append(int(line.removeprefix("PORT_MODULE_COUNT ")))
+        elif line.startswith(("PORT_AXIOM_AUDIT_COUNT", "PORT_MODULE_COUNT")):
+            raise ValueError("Malformed actual axiom audit count footer")
+    if not occurrences or counts != [len(occurrences)] or module_counts != [len(ordered)]:
+        raise ValueError("Incomplete actual axiom audit occurrence/module counts")
+    if any(name not in declarations for name in required_names):
+        raise ValueError("Missing selected or historical claim declaration")
+    for item in declarations.values():
+        item["modules"].sort()
+    return sorted(declarations.values(), key=lambda item: item["name"]), occurrences, raw_summary
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=["structure", "mathlib-roots", "verify"])
@@ -246,39 +324,14 @@ def main() -> None:
     stages.append(run(["lake", "env", "lean", "-j1", "-DautoImplicit=false",
                        "-DwarningAsError=true", "--run", f"{RAW_AUDIT}.lean"],
                       "raw-body-axioms.log"))
-    rows = {}
-    count = None
-    for line in (OUT / "all-source-axioms.log").read_text().splitlines():
-        if line.startswith("PORT_AXIOM_AUDIT "):
-            item = json.loads(line.removeprefix("PORT_AXIOM_AUDIT "))
-            if item["name"] in rows or set(item["axioms"]) - ALLOWED:
-                raise ValueError("Invalid or duplicate actual axiom row")
-            rows[item["name"]] = item
-        elif line.startswith("PORT_AXIOM_AUDIT_COUNT "):
-            count = int(line.removeprefix("PORT_AXIOM_AUDIT_COUNT "))
-    if not rows or count != len(rows): raise ValueError("Incomplete actual axiom audit")
+    progress("audits-complete")
     selected = json.loads((ROOT / "comparator.json").read_text())["theorem_names"]
     historical = [name for group in json.loads((ROOT / "CLAIMS.json").read_text()) for name in group["declarations"]]
-    if any(name not in rows for name in selected + historical):
-        raise ValueError("Missing selected or historical claim declaration")
-    raw_lines = (OUT / "raw-body-axioms.log").read_text().splitlines()
-    raw_roots = [json.loads(line.removeprefix("RAW_ROOTS "))
-                 for line in raw_lines if line.startswith("RAW_ROOTS ")]
-    raw_summaries = [json.loads(line.removeprefix("RAW_SUMMARY "))
-                     for line in raw_lines if line.startswith("RAW_SUMMARY ")]
-    if len(raw_summaries) != 1 or raw_lines.count("RAW_AXIOM_AUDIT_PASSED") != 1:
-        raise ValueError("Incomplete raw-body axiom audit")
-    raw_summary = raw_summaries[0]
-    if (len(raw_roots) != len(ordered)
-            or {row["module"] for row in raw_roots} != set(ordered)
-            or set(raw_summary["modules"]) != set(ordered)
-            or set(raw_summary["reachable_axioms"]) - ALLOWED):
-        raise ValueError("Raw-body module or axiom scope differs")
-    raw_names = {name for row in raw_roots for name in row["names"]}
-    if (len(raw_names) != raw_summary["root_declarations"]
-            or any(name not in raw_names for name in selected + historical)):
-        raise ValueError("Raw-body roots omit a selected or historical declaration")
-    write_json(OUT / "audited-declarations.json", sorted(rows.values(), key=lambda x: x["name"]))
+    declarations, occurrences, raw_summary = audit_records(
+        (OUT / "all-source-axioms.log").read_text(), (OUT / "raw-body-axioms.log").read_text(),
+        ordered, selected + historical)
+    write_json(OUT / "audited-declarations.json", declarations)
+    write_json(OUT / "audited-occurrences.json", occurrences)
     objects = {str(p.relative_to(ROOT)): sha(p) for base in
                [ROOT / ".lake/build/lib/lean", ROOT / "vendor/QICLean/.lake/build/lib/lean"]
                for p in sorted(base.rglob("*.olean*")) if p.is_file()}
@@ -292,12 +345,14 @@ def main() -> None:
     record = {"status": "passed", "verified_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
               "started_at_utc": started, "seconds": round(time.monotonic() - t0, 3),
               "lean": lean, "structure": report, "inputs": frozen, "dependencies": pins,
-              "stages": stages, "audited_declaration_count": len(rows), "selected_theorems": selected,
+              "stages": stages, "audited_declaration_count": len(declarations),
+              "audited_occurrence_count": len(occurrences), "selected_theorems": selected,
               "historical_claim_declaration_count": len(historical), "objects_before_after_fresh": objects,
               "raw_body_audit": raw_summary,
               "official_full_palomar_preflight": "separate mandatory gate; not certified by this script"}
     write_json(OUT / "verification.json", record)
-    print(f"PASS: {len(ordered)} substantive modules; {len(rows)} actual axiom rows; fresh replay", flush=True)
+    print(f"PASS: {len(ordered)} substantive modules; {len(declarations)} unique audited declarations; "
+          f"{len(occurrences)} module occurrences; fresh replay", flush=True)
 
 
 if __name__ == "__main__":

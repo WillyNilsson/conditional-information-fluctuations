@@ -1,0 +1,29 @@
+{
+  "recorded_at_utc": "2026-12-15T04:09:25.699130+00:00",
+  "path": "formal/verify_palomar_port.py",
+  "sha256": "ed7e78ba57e89b9f396b10d317c521bbc3ffa6d689086f54710010c5d6c2b177",
+  "parent_commit": "ed1dc6cb3a68b6c39ecc86f334bd9d2bf80ece49",
+  "contract": [
+    "preserve all exported occurrences and contributing modules",
+    "reject duplicate module/name pairs in exported and raw inventories",
+    "allow repeated names only for theorems with identical audited fields",
+    "validate each exported occurrence against the same raw module",
+    "retain all permitted-axiom, claim-coverage and complete-module guards",
+    "reject wrong/repeated/malformed reserved count footers",
+    "retain fresh replay and unchanged-input/object gates"
+  ],
+  "new_outputs": [
+    "audited-occurrences.json",
+    "audited_occurrence_count"
+  ],
+  "changed_output": "audited-declarations.json groups unique names with every contributing module",
+  "progress": "Checkpoint all completed audit commands before parsing their output",
+  "positive_parser_cases": 1,
+  "negative_parser_cases": 25,
+  "bounded_command_seconds": 0.773,
+  "bounded_command_exit_code": 0,
+  "independent_parser_invocations": 8,
+  "local_lean_or_project_build": false,
+  "fresh_replay_for_repair": "pending",
+  "complete_source_pass_for_repair": false
+}

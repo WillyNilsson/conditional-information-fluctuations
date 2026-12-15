@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "reviewed_utc": "2026-12-15T04:02:13.636117+00:00",
+  "status": "exact_failure_cause_authenticated_repair_review_pending",
+  "public_head": "ed1dc6cb3a68b6c39ecc86f334bd9d2bf80ece49",
+  "source_run": 49457786801,
+  "source_artifact_id": 16842392321,
+  "source_zip_sha256": "f2850a381469d382c1dc4d81410aecf7d185043cc9fd1e0be3830e2356aad361",
+  "source_zip_bytes": 219919,
+  "source_zip_members": 119,
+  "reviewed_member_sha256": {
+    "all-source-axioms.log": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+    "raw-body-axioms.log": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+    "historical-audit.log": "fa7c9914202dac872956bbec1959b7e7300cd0f57180ce565f9ad69c5cdc3227",
+    "failure.json": "4343722c336ecfe132b5e9ab68ccb114af64493f9c311988891681f00fd94d10",
+    "progress.json": "e5f5f7e20e37fe07df1e9a0409605cdee390d01cecc1b1800d7361cff803f78f"
+  },
+  "public_python_verifier_sha256": "5b9e74b7047dd2a522086635bab0d3ea4dcf2dde562d8d167bfa92450378d03b",
+  "exact_old_parser_executed_on_actual_log": {
+    "error": "Invalid or duplicate actual axiom row",
+    "row": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "module": "EntropyFluctuation.ReindexGeometry",
+      "name": "EntropyFluctuation.Quantum.centeredSelfInformation.eq_1",
+      "type": "\u2200 {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (\u03c1 : Matrix n n \u2102) (H : \u211d),\n  EntropyFluctuation.Quantum.centeredSelfInformation \u03c1 H = -CFC.log \u03c1 - H \u2022 1"
+    },
+    "previous_row": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "module": "EntropyFluctuation.InformationWidth",
+      "name": "EntropyFluctuation.Quantum.centeredSelfInformation.eq_1",
+      "type": "\u2200 {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (\u03c1 : Matrix n n \u2102) (H : \u211d),\n  EntropyFluctuation.Quantum.centeredSelfInformation \u03c1 H = -CFC.log \u03c1 - H \u2022 1"
+    }
+  },
+  "exported_occurrences": 2017,
+  "unique_declaration_names": 2005,
+  "unique_module_name_pairs": 2017,
+  "repeated_names": [
+    {
+      "name": "EntropyFluctuation.Quantum.mean.eq_1",
+      "occurrence_count": 3,
+      "modules": [
+        "EntropyFluctuation.InformationWidth",
+        "EntropyFluctuation.ConditionalBounds",
+        "EntropyFluctuation.SharpnessStrictness"
+      ],
+      "log_lines": [
+        264,
+        392,
+        1860
+      ],
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_module_fields_identical": true
+    },
+    {
+      "name": "EntropyFluctuation.Quantum.centeredSelfInformation.eq_1",
+      "occurrence_count": 2,
+      "modules": [
+        "EntropyFluctuation.InformationWidth",
+        "EntropyFluctuation.ReindexGeometry"
+      ],
+      "log_lines": [
+        268,
+        364
+      ],
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_module_fields_identical": true
+    },
+    {
+      "name": "EntropyFluctuation.EntropyGradient.embed.congr_simp",
+      "occurrence_count": 2,
+      "modules": [
+        "EntropyFluctuation.SubsystemGeometry",
+        "EntropyFluctuation.SharpnessActiveConstraints"
+      ],
+      "log_lines": [
+        346,
+        1663
+      ],
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_module_fields_identical": true
+    },
+    {
+      "name": "EntropyFluctuation.Quantum.centeredSelfInformation.congr_simp",
+      "occurrence_count": 2,
+      "modules": [
+        "EntropyFluctuation.SubsystemObservables",
+        "EntropyFluctuation.TensorVectorTransport"
+      ],
+      "log_lines": [
+        372,
+        380
+      ],
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_module_fields_identical": true
+    },
+    {
+      "name": "EntropyFluctuation.ConditionalTraceMass.conditionalLog.eq_1",
+      "occurrence_count": 3,
+      "modules": [
+        "EntropyFluctuation.ConditionalVectorDefinitions",
+        "EntropyFluctuation.ConditionalTraceMass",
+        "EntropyFluctuation.SharpnessMatrix"
+      ],
+      "log_lines": [
+        420,
+        1462,
+        1912
+      ],
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_module_fields_identical": true
+    },
+    {
+      "name": "Matrix.IsHermitian.cfc.congr_simp",
+      "occurrence_count": 2,
+      "modules": [
+        "QICLean.Analysis.FunctionalCalculus.MatrixSqrt",
+        "QICLean.Analysis.FunctionalCalculus.SpectralQuadraticForm"
+      ],
+      "log_lines": [
+        873,
+        1335
+      ],
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_module_fields_identical": true
+    },
+    {
+      "name": "EntropyFluctuation.Quantum.logConditionWidth.congr_simp",
+      "occurrence_count": 2,
+      "modules": [
+        "EntropyFluctuation.ConditionalInformation",
+        "EntropyFluctuation.SharpnessQuantum"
+      ],
+      "log_lines": [
+        1469,
+        1975
+      ],
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_module_fields_identical": true
+    },
+    {
+      "name": "EntropyFluctuation.ConditionalTraceMass.conditionalVariance.eq_1",
+      "occurrence_count": 3,
+      "modules": [
+        "EntropyFluctuation.ConditionalInformation",
+        "EntropyFluctuation.SharpnessConditionalSingular",
+        "EntropyFluctuation.SharpnessQuantum"
+      ],
+      "log_lines": [
+        1472,
+        1855,
+        1977
+      ],
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_module_fields_identical": true
+    },
+    {
+      "name": "EntropyFluctuation.ConditionalTraceMass.entropy.eq_1",
+      "occurrence_count": 2,
+      "modules": [
+        "EntropyFluctuation.SharpnessEntropyGradient",
+        "EntropyFluctuation.SharpnessEntropyDilation"
+      ],
+      "log_lines": [
+        1655,
+        1716
+      ],
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_module_fields_identical": true
+    }
+  ],
+  "repeated_name_count": 9,
+  "extra_occurrences": 12,
+  "disallowed_axiom_rows": 0,
+  "all_occurrences_bound_to_same_module_raw_roots": true,
+  "raw_module_inventory_matches_all_113_builds": true,
+  "raw_modules_with_no_exported_rows": [
+    "QICLean.Init.Irreducible",
+    "EntropyFluctuation",
+    "QICLean",
+    "ConditionalFluctuationsPort"
+  ],
+  "selected_names_present": 6,
+  "historical_names_present": 61,
+  "raw_summary": {
+    "modules": [
+      "ConditionalFluctuationsPort",
+      "ConditionalFluctuationsSolution",
+      "EntropyFluctuation",
+      "EntropyFluctuation.AmbientCovariance",
+      "EntropyFluctuation.ApproximateValuation",
+      "EntropyFluctuation.CanonicalCutField",
+      "EntropyFluctuation.CanonicalCutGeometry",
+      "EntropyFluctuation.CanonicalCutLattice",
+      "EntropyFluctuation.CanonicalCutStability",
+      "EntropyFluctuation.CanonicalGaussian",
+      "EntropyFluctuation.CanonicalNetwork",
+      "EntropyFluctuation.CanonicalTensorFactors",
+      "EntropyFluctuation.ConditionalBounds",
+      "EntropyFluctuation.ConditionalDefinitions",
+      "EntropyFluctuation.ConditionalInformation",
+      "EntropyFluctuation.ConditionalTraceMass",
+      "EntropyFluctuation.ConditionalTracePairing",
+      "EntropyFluctuation.ConditionalVectorDefinitions",
+      "EntropyFluctuation.ConditionalVectors",
+      "EntropyFluctuation.CovarianceTail",
+      "EntropyFluctuation.EigenvalueBounds",
+      "EntropyFluctuation.FiniteCoupling",
+      "EntropyFluctuation.GaussianCoupling",
+      "EntropyFluctuation.HilbertSchmidt",
+      "EntropyFluctuation.IdealMinCut",
+      "EntropyFluctuation.ImaginaryCovariance",
+      "EntropyFluctuation.InformationGeometry",
+      "EntropyFluctuation.InformationWidth",
+      "EntropyFluctuation.LatticeStability",
+      "EntropyFluctuation.MarginalGeometry",
+      "EntropyFluctuation.MatrixSpectrum",
+      "EntropyFluctuation.Popoviciu",
+      "EntropyFluctuation.ReindexGeometry",
+      "EntropyFluctuation.ScalarMoments",
+      "EntropyFluctuation.ScalarMonotonicity",
+      "EntropyFluctuation.SharpScalar",
+      "EntropyFluctuation.Sharpness",
+      "EntropyFluctuation.SharpnessActiveConstraints",
+      "EntropyFluctuation.SharpnessAmplitudeConstraints",
+      "EntropyFluctuation.SharpnessAnalytic",
+      "EntropyFluctuation.SharpnessConditionalFamily",
+      "EntropyFluctuation.SharpnessConditionalSingular",
+      "EntropyFluctuation.SharpnessConditionalStrictness",
+      "EntropyFluctuation.SharpnessDiagonal",
+      "EntropyFluctuation.SharpnessEntropyDilation",
+      "EntropyFluctuation.SharpnessEntropyGradient",
+      "EntropyFluctuation.SharpnessEntropySquare",
+      "EntropyFluctuation.SharpnessLimits",
+      "EntropyFluctuation.SharpnessMatrix",
+      "EntropyFluctuation.SharpnessMoments",
+      "EntropyFluctuation.SharpnessQuantum",
+      "EntropyFluctuation.SharpnessSpectrum",
+      "EntropyFluctuation.SharpnessStrictness",
+      "EntropyFluctuation.SharpnessSubsystems",
+      "EntropyFluctuation.SharpnessTraceGradient",
+      "EntropyFluctuation.SubsystemGeometry",
+      "EntropyFluctuation.SubsystemObservables",
+      "EntropyFluctuation.TensorIndex",
+      "EntropyFluctuation.TensorSubsystems",
+      "EntropyFluctuation.TensorVectorTransport",
+      "EntropyFluctuation.TripleGeometry",
+      "EntropyFluctuation.TripleStability",
+      "EntropyFluctuation.WidthCorollaries",
+      "QICLean",
+      "QICLean.Algebra.Combinatorics.FinSum",
+      "QICLean.Algebra.Hermitian.OrthogonalProjection",
+      "QICLean.Algebra.Matrix.KroneckerEmbed",
+      "QICLean.Algebra.Matrix.MatrixAux",
+      "QICLean.Algebra.Matrix.MatrixReindex",
+      "QICLean.Algebra.Matrix.MatrixTracePairing",
+      "QICLean.Algebra.PartialTrace",
+      "QICLean.Algebra.Unitary.MatrixIsometryEntries",
+      "QICLean.Algebra.Unitary.MatrixUnitaryBetween",
+      "QICLean.Analysis.Calculus.LiebScalarIntegral",
+      "QICLean.Analysis.Convexity.LiebIntegrandConcave",
+      "QICLean.Analysis.Convexity.LiebOperatorConcave",
+      "QICLean.Analysis.Convexity.LiebOperatorIntegral",
+      "QICLean.Analysis.Convexity.OperatorConvexity",
+      "QICLean.Analysis.FunctionalCalculus.CfcConjugation",
+      "QICLean.Analysis.FunctionalCalculus.CfcKronecker",
+      "QICLean.Analysis.FunctionalCalculus.MatrixPowers",
+      "QICLean.Analysis.FunctionalCalculus.MatrixSqrt",
+      "QICLean.Analysis.FunctionalCalculus.SpectralQuadraticForm",
+      "QICLean.Analysis.FunctionalCalculus.TraceCFC",
+      "QICLean.Analysis.Order.DensityMatrix",
+      "QICLean.Analysis.Order.LowEnergyPerturbation",
+      "QICLean.Analysis.Order.PosSemidefCommute",
+      "QICLean.Analysis.Order.SuperoperatorResolvent",
+      "QICLean.Analysis.Projection.PosSemidefSupport",
+      "QICLean.Analysis.Real.ComplexSqrt",
+      "QICLean.Analysis.Resolvent.FunctionalCalculus",
+      "QICLean.Analysis.Subspace.ViableSubspace",
+      "QICLean.Analysis.Support.MarginalSupport",
+      "QICLean.Channel.Basic",
+      "QICLean.Channel.Convexity.IntegralJensen",
+      "QICLean.Channel.Convexity.LiebConcavity",
+      "QICLean.Channel.Convexity.OperatorJensenAux",
+      "QICLean.Channel.KrausMap.KrausCPTP",
+      "QICLean.Channel.KrausMap.KrausRepresentation",
+      "QICLean.Channel.Schwarz.AndoLieb",
+      "QICLean.Channel.Twirl.ComplementaryWeylTwirl",
+      "QICLean.Channel.Twirl.WeylTwirl",
+      "QICLean.Entropy.Classical.ProbabilityEntropy",
+      "QICLean.Entropy.Relative.KleinInequality",
+      "QICLean.Entropy.Relative.LiebTraceExponential",
+      "QICLean.Entropy.Relative.RelativeEntropyConvexity",
+      "QICLean.Entropy.Relative.RelativeEntropyDataProcessing",
+      "QICLean.Entropy.Relative.RelativeEntropyUnitaryInvariance",
+      "QICLean.Entropy.Relative.ResolventIntegral",
+      "QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef",
+      "QICLean.Entropy.VonNeumann.Entropy",
+      "QICLean.Init.Irreducible",
+      "QICLean.Spectral.Eigenvalue.HermitianExtremalEigenvalues"
+    ],
+    "partial_declarations_included": 0,
+    "quotient_primitives": [
+      "Quot",
+      "Quot.ind",
+      "Quot.lift",
+      "Quot.mk"
+    ],
+    "reachable_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "reachable_declarations": 70007,
+    "root_declarations": 2503,
+    "unsafe_declarations_included": 0
+  },
+  "raw_pass_marker_exactly_once": true,
+  "fresh_replay_log_present": false,
+  "full_source_pass_receipt_present": false,
+  "pinned_primary_source": {
+    "path": "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/src/lean/Lean/Environment.lean",
+    "sha256": "6c90105aecc4d28efe94cc9aef1704c284e7a748b28270b5f8513d2562331e43",
+    "documentation_starts_at_line": 2249,
+    "function": "subsumesInfo",
+    "function_starts_at_line": 2269,
+    "scope": "The importer permits compatible repeated generated theorem declarations across files; name/type/universe-parameter compatibility is required. This does not authorize silently dropping module occurrences."
+  },
+  "scope": "Read-only source/artifact inspection and bounded execution of the exact old Python row-parser statements against the existing log. No Lean command, project build or production/admin edit.",
+  "declared_occurrence_counts": [
+    2017
+  ],
+  "declared_module_counts": [
+    113
+  ]
+}

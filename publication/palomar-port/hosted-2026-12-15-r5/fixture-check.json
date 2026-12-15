@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "checked_at_utc": "2026-12-15T04:03:46.538015+00:00",
+  "source_commit": "ed1dc6cb3a68b6c39ecc86f334bd9d2bf80ece49",
+  "source_artifact_id": 16842392321,
+  "original_verifier_sha256": "5b9e74b7047dd2a522086635bab0d3ea4dcf2dde562d8d167bfa92450378d03b",
+  "candidate_verifier_sha256": "a14763eb3b0d5ee32e912af8de4af1f149f0f6cc81adfaf20e1fbd4c9b13b22e",
+  "driver_sha256": "678006ac82b0b1ac0a06425c772308217f2364ecc7a14883d274cc29a37fd0d1",
+  "original_control": {
+    "accepted": false,
+    "error": "Invalid or duplicate actual axiom row",
+    "control_sha256": "fed2b94315ef7d60b6b316766bde37a1a5c5a7c43b80ee9aba0af456a79d47c0"
+  },
+  "cases": [
+    {
+      "case": "actual_authenticated_logs",
+      "exported_sha256": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.080454,
+      "accepted": true,
+      "declarations": 2005,
+      "occurrences": 2017,
+      "all_module_provenance_retained": true,
+      "grouped_result_sha256": "7baf9b374ae55c15c120907acded9bd0a335aa0ae0bbbae425413983ddd1b766",
+      "occurrence_result_sha256": "8454684f7a07740a365da2ea0e8bc2eaadc0ca55686d5c45a72ed6466d60eae5"
+    },
+    {
+      "case": "duplicate_same_module_name",
+      "exported_sha256": "b7ff70daa820f49a4d7c3761514b4deafeca3e485b079bda2757754cd0eff202",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.033718,
+      "accepted": false,
+      "expected_error_contains": "Duplicate actual axiom occurrence",
+      "error": "Duplicate actual axiom occurrence ('EntropyFluctuation.ConditionalDefinitions', 'EntropyFluctuation.ConditionalTraceMass.marginalAB_posSemidef')"
+    },
+    {
+      "case": "conflicting_type",
+      "exported_sha256": "a6697cc7e94f582c2a5968606ba22e94412c4a2b7a63fbf1c03172db10fdb92c",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.009896,
+      "accepted": false,
+      "expected_error_contains": "Conflicting or non-theorem repeated declaration",
+      "error": "Conflicting or non-theorem repeated declaration EntropyFluctuation.Quantum.centeredSelfInformation.eq_1"
+    },
+    {
+      "case": "conflicting_permitted_axiom_record",
+      "exported_sha256": "a0f4ab85ad672260965c4795186bca9c3f34f0945744e34c138f0fc26c78dafb",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.009942,
+      "accepted": false,
+      "expected_error_contains": "Conflicting or non-theorem repeated declaration",
+      "error": "Conflicting or non-theorem repeated declaration EntropyFluctuation.Quantum.centeredSelfInformation.eq_1"
+    },
+    {
+      "case": "conflicting_kind",
+      "exported_sha256": "9b330a464b7ade5d4ea3134b53141810fa4d13959d504da441af2e665a8562a8",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.009884,
+      "accepted": false,
+      "expected_error_contains": "Conflicting or non-theorem repeated declaration",
+      "error": "Conflicting or non-theorem repeated declaration EntropyFluctuation.Quantum.centeredSelfInformation.eq_1"
+    },
+    {
+      "case": "repeated_non_theorem",
+      "exported_sha256": "ac758c1054bd5c31a218abae05b717be3ae3216e27fcd658ad3a327e579808b7",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.011231,
+      "accepted": false,
+      "expected_error_contains": "Conflicting or non-theorem repeated declaration",
+      "error": "Conflicting or non-theorem repeated declaration EntropyFluctuation.Quantum.centeredSelfInformation.eq_1"
+    },
+    {
+      "case": "forbidden_exported_axiom",
+      "exported_sha256": "4714fcb17d87ef7c1654c737c5967610eac9391a759eb65460417e9b99b8a74a",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.006295,
+      "accepted": false,
+      "expected_error_contains": "Invalid actual axiom row",
+      "error": "Invalid actual axiom row"
+    },
+    {
+      "case": "unexpected_exported_module",
+      "exported_sha256": "1a8021adeb7f6085fdbf5f27345c83eb392555c20817fa5f6e600010c51d1f66",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.00621,
+      "accepted": false,
+      "expected_error_contains": "Exported occurrence absent from its module's raw roots",
+      "error": "Exported occurrence absent from its module's raw roots: ('Unexpected.Module', 'EntropyFluctuation.ConditionalTraceMass.marginalAB_posSemidef')"
+    },
+    {
+      "case": "missing_same_module_raw_membership",
+      "exported_sha256": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+      "raw_sha256": "be690df554bad02e5d5354f22496dd53a9e7a46ea45bd59b3283e970ba156e78",
+      "seconds": 0.009944,
+      "accepted": false,
+      "expected_error_contains": "Exported occurrence absent from its module's raw roots",
+      "error": "Exported occurrence absent from its module's raw roots: ('EntropyFluctuation.InformationWidth', 'EntropyFluctuation.Quantum.centeredSelfInformation.eq_1')"
+    },
+    {
+      "case": "wrong_occurrence_footer",
+      "exported_sha256": "65ccaf2a90950b70433d1c89cf9b2fcc48fc569b46a585a0d8af88c9b5023ee7",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.031206,
+      "accepted": false,
+      "expected_error_contains": "Incomplete actual axiom audit occurrence/module counts",
+      "error": "Incomplete actual axiom audit occurrence/module counts"
+    },
+    {
+      "case": "duplicate_occurrence_footer",
+      "exported_sha256": "574bee4a1d4ca953f11b29757c1f3a7f2924ad028fe65cb4f423d2d846a9317d",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.029398,
+      "accepted": false,
+      "expected_error_contains": "Incomplete actual axiom audit occurrence/module counts",
+      "error": "Incomplete actual axiom audit occurrence/module counts"
+    },
+    {
+      "case": "missing_occurrence_footer",
+      "exported_sha256": "6cc2b7835415881da1b3455e73c6525bf3637298fc3f20d26776396e1b8d0149",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.028183,
+      "accepted": false,
+      "expected_error_contains": "Incomplete actual axiom audit occurrence/module counts",
+      "error": "Incomplete actual axiom audit occurrence/module counts"
+    },
+    {
+      "case": "wrong_module_footer",
+      "exported_sha256": "373a90d0b9f5877fd9c7c92c42d41aa762e5363d5c9893ea6ce66c4515ae53ff",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.035689,
+      "accepted": false,
+      "expected_error_contains": "Incomplete actual axiom audit occurrence/module counts",
+      "error": "Incomplete actual axiom audit occurrence/module counts"
+    },
+    {
+      "case": "duplicate_module_footer",
+      "exported_sha256": "1130557ebc80d225d585b95c3f92eadaf9b480c3cac1cdebfd353c3647feb843",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.028767,
+      "accepted": false,
+      "expected_error_contains": "Incomplete actual axiom audit occurrence/module counts",
+      "error": "Incomplete actual axiom audit occurrence/module counts"
+    },
+    {
+      "case": "missing_required_declaration",
+      "exported_sha256": "43fa86c8230face7396744a67606823190f01b7af47b6cbe3daa97768f931020",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.029661,
+      "accepted": false,
+      "expected_error_contains": "Missing selected or historical claim declaration",
+      "error": "Missing selected or historical claim declaration"
+    },
+    {
+      "case": "missing_raw_module",
+      "exported_sha256": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+      "raw_sha256": "10cafc99d16ac5780f52cac40a52a09d45dd1bbd65f908194f67fb18fd00bf99",
+      "seconds": 0.003669,
+      "accepted": false,
+      "expected_error_contains": "Raw-body module or axiom scope differs",
+      "error": "Raw-body module or axiom scope differs"
+    },
+    {
+      "case": "forbidden_raw_axiom",
+      "exported_sha256": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+      "raw_sha256": "1312b9cd849f0cbe92588dce5440707a8dadf2d7139b8c2246249242888c5a08",
+      "seconds": 0.003123,
+      "accepted": false,
+      "expected_error_contains": "Raw-body module or axiom scope differs",
+      "error": "Raw-body module or axiom scope differs"
+    },
+    {
+      "case": "duplicate_raw_pass_marker",
+      "exported_sha256": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+      "raw_sha256": "91c713d8d66ec7a1ca26e5979edae3f1f08f288645f20a571f988b0269524625",
+      "seconds": 0.003042,
+      "accepted": false,
+      "expected_error_contains": "Incomplete raw-body axiom audit",
+      "error": "Incomplete raw-body axiom audit"
+    },
+    {
+      "case": "missing_raw_pass_marker",
+      "exported_sha256": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+      "raw_sha256": "1fd2732e635eb2960e93e69dcadacec81990dbc2cb690c9696ace49c94c6fbd2",
+      "seconds": 0.003278,
+      "accepted": false,
+      "expected_error_contains": "Incomplete raw-body axiom audit",
+      "error": "Incomplete raw-body axiom audit"
+    },
+    {
+      "case": "wrong_raw_root_count",
+      "exported_sha256": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+      "raw_sha256": "39ae87430efbb3a9de96bb8eb2612d95a78b60abac283fb2f6e3f3ca508c9d16",
+      "seconds": 0.00354,
+      "accepted": false,
+      "expected_error_contains": "Raw-body roots omit a selected or historical declaration",
+      "error": "Raw-body roots omit a selected or historical declaration"
+    },
+    {
+      "case": "empty_exported_audit",
+      "exported_sha256": "c146715a9e3ce3439c19362ccefab40bdd8b93a4317f5e20989b575d6094582f",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+      "seconds": 0.001858,
+      "accepted": false,
+      "expected_error_contains": "Incomplete actual axiom audit occurrence/module counts",
+      "error": "Incomplete actual axiom audit occurrence/module counts"
+    }
+  ],
+  "case_count": 21,
+  "positive_cases": 1,
+  "negative_cases_rejected": 20,
+  "input_files": {
+    "all-source-axioms.log": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+    "raw-body-axioms.log": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c",
+    "progress.json": "e5f5f7e20e37fe07df1e9a0409605cdee390d01cecc1b1800d7361cff803f78f"
+  },
+  "scope": "Pure Python parser/data checks against actual authenticated hosted logs and deterministic corruptions; no Lean or project build; no fresh kernel replay."
+}

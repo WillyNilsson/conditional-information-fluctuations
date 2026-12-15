@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "reviewed_utc": "2026-12-15T04:06:17.931154+00:00",
+  "status": "bounded_parser_review_passed_full_source_successor_pending",
+  "candidate_sha256": "ed7e78ba57e89b9f396b10d317c521bbc3ffa6d689086f54710010c5d6c2b177",
+  "owner_fixture_report_sha256": "1b575d7d528c5836bb3f2204f8c6cc7af28a5108c3274d53dd7a265ed1e1d276",
+  "owner_fixture_log_sha256": "9b61f4dd3e10a7a9e17c6f9ae30b7c1ea9988bf9bd7c06d69964065d7f4682db",
+  "owner_fixture_cases_authenticated": 26,
+  "owner_negative_rejections_authenticated": 25,
+  "independent_pure_parser_cases": [
+    {
+      "case": "actual_data_exact_occurrences_grouped_provenance_counts",
+      "accepted": true,
+      "declarations": 2005,
+      "occurrences": 2017,
+      "raw_modules": 113,
+      "empty_exported_modules_retained": 4
+    },
+    {
+      "case": "reviewer_counterexample_duplicate_raw_pair",
+      "accepted": false,
+      "error": "Duplicate raw-body occurrence in module EntropyFluctuation.ConditionalDefinitions",
+      "exported_sha256": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+      "raw_sha256": "224f7a21f30061eca890c9ce14f250db3af73820f9e9ec350108a3e0d990ddbd"
+    },
+    {
+      "case": "reviewer_counterexample_malformed_extra_occurrence_footer",
+      "accepted": false,
+      "error": "Malformed actual axiom audit count footer",
+      "exported_sha256": "4c3797ad553a5735c2ef76df90faaf6a38491ac12e7d7e96f4fe1c3a2ac8bda8",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c"
+    },
+    {
+      "case": "malformed_extra_module_footer",
+      "accepted": false,
+      "error": "Malformed actual axiom audit count footer",
+      "exported_sha256": "8b468610cd078f3bbe4441296b3c5a2fc7c27f5e82fe4c4b0736a4d3f6dd24aa",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c"
+    },
+    {
+      "case": "missing_historical_name_with_rebalanced_count",
+      "accepted": false,
+      "error": "Missing selected or historical claim declaration",
+      "exported_sha256": "82243b1aad9b05e7d98e3fd6fb481468dd3d89b15b697272e745055384d414ae",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c"
+    },
+    {
+      "case": "unique_name_count_cannot_replace_occurrence_count",
+      "accepted": false,
+      "error": "Incomplete actual axiom audit occurrence/module counts",
+      "exported_sha256": "978c1e42e6b70e19b1295935baa0c1400619df2dd3d79cb25c3dfcf8805f357a",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c"
+    },
+    {
+      "case": "unknown_raw_module",
+      "accepted": false,
+      "error": "Raw-body module or axiom scope differs",
+      "exported_sha256": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+      "raw_sha256": "09e97695498229e3bead3a90fc53558aa855f95653660f50a4d082052d92ff5b"
+    },
+    {
+      "case": "nonnumeric_occurrence_footer",
+      "accepted": false,
+      "error": "invalid literal for int() with base 10: 'invalid'",
+      "exported_sha256": "66f3c945f0599ff843841f61f12d6951c1e729483e3761af9ac06b002bc070c9",
+      "raw_sha256": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c"
+    }
+  ],
+  "only_production_diff": [
+    "formal/verify_palomar_port.py"
+  ],
+  "lean_exported_and_raw_helpers_unchanged": true,
+  "all_scientific_sources_unchanged": true,
+  "administrative_draft_edited": false,
+  "scope": "Pure Python parsing of authenticated existing logs and bounded corruptions only. No Lean command, project build, fresh replay, production edit or remote write."
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "observed_at_utc": "2026-12-15T04:05:04Z",
+  "repository": "WillyNilsson/conditional-information-fluctuations",
+  "pull_request": 4,
+  "head_commit": "ed1dc6cb3a68b6c39ecc86f334bd9d2bf80ece49",
+  "head_tree": "079a0a771e546f6ea5361d84e7ffcbb1f324ab1d",
+  "parent_commit": "5f56070eacf8cdd66d24882be364c25daadf5129",
+  "runs": [
+    {
+      "id": 49457786801,
+      "name": "Verify migrated entropy fluctuation proofs",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "ed1dc6cb3a68b6c39ecc86f334bd9d2bf80ece49",
+      "updated_at": "2026-12-15T03:58:03Z",
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49457786801"
+    },
+    {
+      "id": 49457787018,
+      "name": "Conditional-information Palomar preflight",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "ed1dc6cb3a68b6c39ecc86f334bd9d2bf80ece49",
+      "updated_at": "2026-12-15T03:55:56Z",
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49457787018"
+    }
+  ],
+  "source": {
+    "successful_module_builds": 113,
+    "independent_challenge_build": "completed",
+    "historical_audit": {
+      "rows": 950,
+      "claims": 61,
+      "status": "completed"
+    },
+    "exported_audit_command": "completed",
+    "exported_occurrences": 2017,
+    "unique_exported_declarations": 2005,
+    "repeated_theorem_names": 9,
+    "extra_occurrences": 12,
+    "invalid_axiom_rows": [],
+    "all_module_name_pairs_unique": true,
+    "all_exported_occurrences_in_same_module_raw_roots": true,
+    "raw_body_audit": {
+      "status": "passed",
+      "modules": 113,
+      "roots": 2503,
+      "reachable_declarations": 70007,
+      "reachable_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "unsafe_declarations_included": 0,
+      "partial_declarations_included": 0
+    },
+    "failure_stage": "Python parser rejected cross-module generated theorem repetition",
+    "fresh_replay": "not reached",
+    "full_source_pass": false
+  },
+  "official": {
+    "status": "pass",
+    "stage": "complete",
+    "selected_theorems": 6,
+    "definition_names": [],
+    "lean_default_kernel_accepted": true,
+    "con_ron_accepted_declarations": 60952,
+    "nanoda_accepted": true,
+    "report_warnings": [],
+    "report_errors": [],
+    "artifact_id": 16842361113,
+    "artifact_sha256": "c48dd1c3d84158d49557c8989fe073936ff9d0cbc7733beddc327c1ac4a2a099"
+  },
+  "source_artifact": {
+    "id": 16842392321,
+    "sha256": "f2850a381469d382c1dc4d81410aecf7d185043cc9fd1e0be3830e2356aad361"
+  },
+  "numerical": {
+    "status": "passed",
+    "artifact_id": 16841940886,
+    "sha256": "ec3764b7802f46237c1a3f3edf955d87c09ac7e68ecfb8b234fe121421542aa7"
+  },
+  "pull_request_event_runs_observed": [],
+  "draft": true,
+  "intake_allowed": false,
+  "venue_intake_performed": false
+}

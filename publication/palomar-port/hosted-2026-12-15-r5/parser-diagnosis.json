@@ -1,0 +1,428 @@
+{
+  "schema": 1,
+  "observed_at_utc": "2026-12-15T04:01:19.975378+00:00",
+  "head_commit": "ed1dc6cb3a68b6c39ecc86f334bd9d2bf80ece49",
+  "failure": {
+    "status": "failed",
+    "at_utc": "2026-12-15T03:57:59.784481+00:00",
+    "error": "Invalid or duplicate actual axiom row"
+  },
+  "failure_stage": "Python exported-row validation after all three audit commands",
+  "frozen_input_count": 142,
+  "frozen_inputs_match": true,
+  "successful_build_module_logs_verified": 113,
+  "independent_challenge_build_completed": true,
+  "historical_rows": 950,
+  "historical_claims_present": 61,
+  "exported_occurrences": 2017,
+  "exported_unique_names": 2005,
+  "repeated_names": 9,
+  "extra_cross_module_occurrences": 12,
+  "duplicate_module_name_pairs": [],
+  "invalid_axiom_rows": [],
+  "all_repeated_records_are_theorems_and_match_except_module": true,
+  "all_exported_occurrences_present_in_same_module_raw_roots": true,
+  "selected_targets_present": 6,
+  "raw_audit": {
+    "modules": [
+      "ConditionalFluctuationsPort",
+      "ConditionalFluctuationsSolution",
+      "EntropyFluctuation",
+      "EntropyFluctuation.AmbientCovariance",
+      "EntropyFluctuation.ApproximateValuation",
+      "EntropyFluctuation.CanonicalCutField",
+      "EntropyFluctuation.CanonicalCutGeometry",
+      "EntropyFluctuation.CanonicalCutLattice",
+      "EntropyFluctuation.CanonicalCutStability",
+      "EntropyFluctuation.CanonicalGaussian",
+      "EntropyFluctuation.CanonicalNetwork",
+      "EntropyFluctuation.CanonicalTensorFactors",
+      "EntropyFluctuation.ConditionalBounds",
+      "EntropyFluctuation.ConditionalDefinitions",
+      "EntropyFluctuation.ConditionalInformation",
+      "EntropyFluctuation.ConditionalTraceMass",
+      "EntropyFluctuation.ConditionalTracePairing",
+      "EntropyFluctuation.ConditionalVectorDefinitions",
+      "EntropyFluctuation.ConditionalVectors",
+      "EntropyFluctuation.CovarianceTail",
+      "EntropyFluctuation.EigenvalueBounds",
+      "EntropyFluctuation.FiniteCoupling",
+      "EntropyFluctuation.GaussianCoupling",
+      "EntropyFluctuation.HilbertSchmidt",
+      "EntropyFluctuation.IdealMinCut",
+      "EntropyFluctuation.ImaginaryCovariance",
+      "EntropyFluctuation.InformationGeometry",
+      "EntropyFluctuation.InformationWidth",
+      "EntropyFluctuation.LatticeStability",
+      "EntropyFluctuation.MarginalGeometry",
+      "EntropyFluctuation.MatrixSpectrum",
+      "EntropyFluctuation.Popoviciu",
+      "EntropyFluctuation.ReindexGeometry",
+      "EntropyFluctuation.ScalarMoments",
+      "EntropyFluctuation.ScalarMonotonicity",
+      "EntropyFluctuation.SharpScalar",
+      "EntropyFluctuation.Sharpness",
+      "EntropyFluctuation.SharpnessActiveConstraints",
+      "EntropyFluctuation.SharpnessAmplitudeConstraints",
+      "EntropyFluctuation.SharpnessAnalytic",
+      "EntropyFluctuation.SharpnessConditionalFamily",
+      "EntropyFluctuation.SharpnessConditionalSingular",
+      "EntropyFluctuation.SharpnessConditionalStrictness",
+      "EntropyFluctuation.SharpnessDiagonal",
+      "EntropyFluctuation.SharpnessEntropyDilation",
+      "EntropyFluctuation.SharpnessEntropyGradient",
+      "EntropyFluctuation.SharpnessEntropySquare",
+      "EntropyFluctuation.SharpnessLimits",
+      "EntropyFluctuation.SharpnessMatrix",
+      "EntropyFluctuation.SharpnessMoments",
+      "EntropyFluctuation.SharpnessQuantum",
+      "EntropyFluctuation.SharpnessSpectrum",
+      "EntropyFluctuation.SharpnessStrictness",
+      "EntropyFluctuation.SharpnessSubsystems",
+      "EntropyFluctuation.SharpnessTraceGradient",
+      "EntropyFluctuation.SubsystemGeometry",
+      "EntropyFluctuation.SubsystemObservables",
+      "EntropyFluctuation.TensorIndex",
+      "EntropyFluctuation.TensorSubsystems",
+      "EntropyFluctuation.TensorVectorTransport",
+      "EntropyFluctuation.TripleGeometry",
+      "EntropyFluctuation.TripleStability",
+      "EntropyFluctuation.WidthCorollaries",
+      "QICLean",
+      "QICLean.Algebra.Combinatorics.FinSum",
+      "QICLean.Algebra.Hermitian.OrthogonalProjection",
+      "QICLean.Algebra.Matrix.KroneckerEmbed",
+      "QICLean.Algebra.Matrix.MatrixAux",
+      "QICLean.Algebra.Matrix.MatrixReindex",
+      "QICLean.Algebra.Matrix.MatrixTracePairing",
+      "QICLean.Algebra.PartialTrace",
+      "QICLean.Algebra.Unitary.MatrixIsometryEntries",
+      "QICLean.Algebra.Unitary.MatrixUnitaryBetween",
+      "QICLean.Analysis.Calculus.LiebScalarIntegral",
+      "QICLean.Analysis.Convexity.LiebIntegrandConcave",
+      "QICLean.Analysis.Convexity.LiebOperatorConcave",
+      "QICLean.Analysis.Convexity.LiebOperatorIntegral",
+      "QICLean.Analysis.Convexity.OperatorConvexity",
+      "QICLean.Analysis.FunctionalCalculus.CfcConjugation",
+      "QICLean.Analysis.FunctionalCalculus.CfcKronecker",
+      "QICLean.Analysis.FunctionalCalculus.MatrixPowers",
+      "QICLean.Analysis.FunctionalCalculus.MatrixSqrt",
+      "QICLean.Analysis.FunctionalCalculus.SpectralQuadraticForm",
+      "QICLean.Analysis.FunctionalCalculus.TraceCFC",
+      "QICLean.Analysis.Order.DensityMatrix",
+      "QICLean.Analysis.Order.LowEnergyPerturbation",
+      "QICLean.Analysis.Order.PosSemidefCommute",
+      "QICLean.Analysis.Order.SuperoperatorResolvent",
+      "QICLean.Analysis.Projection.PosSemidefSupport",
+      "QICLean.Analysis.Real.ComplexSqrt",
+      "QICLean.Analysis.Resolvent.FunctionalCalculus",
+      "QICLean.Analysis.Subspace.ViableSubspace",
+      "QICLean.Analysis.Support.MarginalSupport",
+      "QICLean.Channel.Basic",
+      "QICLean.Channel.Convexity.IntegralJensen",
+      "QICLean.Channel.Convexity.LiebConcavity",
+      "QICLean.Channel.Convexity.OperatorJensenAux",
+      "QICLean.Channel.KrausMap.KrausCPTP",
+      "QICLean.Channel.KrausMap.KrausRepresentation",
+      "QICLean.Channel.Schwarz.AndoLieb",
+      "QICLean.Channel.Twirl.ComplementaryWeylTwirl",
+      "QICLean.Channel.Twirl.WeylTwirl",
+      "QICLean.Entropy.Classical.ProbabilityEntropy",
+      "QICLean.Entropy.Relative.KleinInequality",
+      "QICLean.Entropy.Relative.LiebTraceExponential",
+      "QICLean.Entropy.Relative.RelativeEntropyConvexity",
+      "QICLean.Entropy.Relative.RelativeEntropyDataProcessing",
+      "QICLean.Entropy.Relative.RelativeEntropyUnitaryInvariance",
+      "QICLean.Entropy.Relative.ResolventIntegral",
+      "QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef",
+      "QICLean.Entropy.VonNeumann.Entropy",
+      "QICLean.Init.Irreducible",
+      "QICLean.Spectral.Eigenvalue.HermitianExtremalEigenvalues"
+    ],
+    "partial_declarations_included": 0,
+    "quotient_primitives": [
+      "Quot",
+      "Quot.ind",
+      "Quot.lift",
+      "Quot.mk"
+    ],
+    "reachable_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "reachable_declarations": 70007,
+    "root_declarations": 2503,
+    "unsafe_declarations_included": 0
+  },
+  "raw_pass_marker_present": true,
+  "fresh_replay_reached": false,
+  "final_source_pass": false,
+  "process_completion_evidence": "No failed-command receipt; exact pinned driver reaches parser line 255 after all audit run() calls return; complete exported footers and raw pass marker.",
+  "logs": {
+    "build-challenge.log": "ddc8196326fad6f1177b2c76ae3ddb5bfbc4a7f08dece39adb5e8f95e026d728",
+    "historical-audit.log": "fa7c9914202dac872956bbec1959b7e7300cd0f57180ce565f9ad69c5cdc3227",
+    "all-source-axioms.log": "7c72d68233850f89f2c0987733e02da2dd058c2dc48f743d2c24af74723360ab",
+    "raw-body-axioms.log": "d97a1429fe5031715c3d4b345f637ad258e319f70c93b3e82c1658278b21707c"
+  },
+  "repeated_records": {
+    "EntropyFluctuation.Quantum.mean.eq_1": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.InformationWidth",
+        "name": "EntropyFluctuation.Quantum.mean.eq_1",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (H K : Matrix n n ℂ),\n  EntropyFluctuation.Quantum.mean H K = (NormedSpace.exp H * (H - K)).trace.re"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.ConditionalBounds",
+        "name": "EntropyFluctuation.Quantum.mean.eq_1",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (H K : Matrix n n ℂ),\n  EntropyFluctuation.Quantum.mean H K = (NormedSpace.exp H * (H - K)).trace.re"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SharpnessStrictness",
+        "name": "EntropyFluctuation.Quantum.mean.eq_1",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (H K : Matrix n n ℂ),\n  EntropyFluctuation.Quantum.mean H K = (NormedSpace.exp H * (H - K)).trace.re"
+      }
+    ],
+    "EntropyFluctuation.Quantum.centeredSelfInformation.eq_1": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.InformationWidth",
+        "name": "EntropyFluctuation.Quantum.centeredSelfInformation.eq_1",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (ρ : Matrix n n ℂ) (H : ℝ),\n  EntropyFluctuation.Quantum.centeredSelfInformation ρ H = -CFC.log ρ - H • 1"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.ReindexGeometry",
+        "name": "EntropyFluctuation.Quantum.centeredSelfInformation.eq_1",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (ρ : Matrix n n ℂ) (H : ℝ),\n  EntropyFluctuation.Quantum.centeredSelfInformation ρ H = -CFC.log ρ - H • 1"
+      }
+    ],
+    "EntropyFluctuation.EntropyGradient.embed.congr_simp": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SubsystemGeometry",
+        "name": "EntropyFluctuation.EntropyGradient.embed.congr_simp",
+        "type": "∀ {n : Type u_1} {a : Type u_2} {b : Type u_3} {inst : DecidableEq b} [inst_1 : DecidableEq b] (e e_1 : n ≃ a × b),\n  e = e_1 →\n    ∀ (M M_1 : Matrix a a ℂ),\n      M = M_1 →\n        ∀ (a_1 a_2 : n),\n          a_1 = a_2 →\n            ∀ (a_3 a_4 : n),\n              a_3 = a_4 →\n                EntropyFluctuation.EntropyGradient.embed e M a_1 a_3 =\n                  EntropyFluctuation.EntropyGradient.embed e_1 M_1 a_2 a_4"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SharpnessActiveConstraints",
+        "name": "EntropyFluctuation.EntropyGradient.embed.congr_simp",
+        "type": "∀ {n : Type u_1} {a : Type u_2} {b : Type u_3} {inst : DecidableEq b} [inst_1 : DecidableEq b] (e e_1 : n ≃ a × b),\n  e = e_1 →\n    ∀ (M M_1 : Matrix a a ℂ),\n      M = M_1 →\n        ∀ (a_1 a_2 : n),\n          a_1 = a_2 →\n            ∀ (a_3 a_4 : n),\n              a_3 = a_4 →\n                EntropyFluctuation.EntropyGradient.embed e M a_1 a_3 =\n                  EntropyFluctuation.EntropyGradient.embed e_1 M_1 a_2 a_4"
+      }
+    ],
+    "EntropyFluctuation.Quantum.centeredSelfInformation.congr_simp": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SubsystemObservables",
+        "name": "EntropyFluctuation.Quantum.centeredSelfInformation.congr_simp",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] {inst_1 : DecidableEq n} [inst_2 : DecidableEq n] (ρ ρ_1 : Matrix n n ℂ),\n  ρ = ρ_1 →\n    ∀ (H H_1 : ℝ),\n      H = H_1 →\n        ∀ (a a_1 : n),\n          a = a_1 →\n            ∀ (a_2 a_3 : n),\n              a_2 = a_3 →\n                EntropyFluctuation.Quantum.centeredSelfInformation ρ H a a_2 =\n                  EntropyFluctuation.Quantum.centeredSelfInformation ρ_1 H_1 a_1 a_3"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.TensorVectorTransport",
+        "name": "EntropyFluctuation.Quantum.centeredSelfInformation.congr_simp",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] {inst_1 : DecidableEq n} [inst_2 : DecidableEq n] (ρ ρ_1 : Matrix n n ℂ),\n  ρ = ρ_1 →\n    ∀ (H H_1 : ℝ),\n      H = H_1 →\n        ∀ (a a_1 : n),\n          a = a_1 →\n            ∀ (a_2 a_3 : n),\n              a_2 = a_3 →\n                EntropyFluctuation.Quantum.centeredSelfInformation ρ H a a_2 =\n                  EntropyFluctuation.Quantum.centeredSelfInformation ρ_1 H_1 a_1 a_3"
+      }
+    ],
+    "EntropyFluctuation.ConditionalTraceMass.conditionalLog.eq_1": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.ConditionalVectorDefinitions",
+        "name": "EntropyFluctuation.ConditionalTraceMass.conditionalLog.eq_1",
+        "type": "∀ {dA dB dC : ℕ} (ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC),\n  EntropyFluctuation.ConditionalTraceMass.conditionalLog ρ =\n    EntropyFluctuation.ConditionalTraceMass.liftAB (CFC.log (EntropyFluctuation.ConditionalTraceMass.marginalAB ρ)) +\n        EntropyFluctuation.ConditionalTraceMass.liftBC\n          (CFC.log (EntropyFluctuation.ConditionalTraceMass.marginalBC ρ)) -\n      EntropyFluctuation.ConditionalTraceMass.liftB (CFC.log (EntropyFluctuation.ConditionalTraceMass.marginalB ρ))"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.ConditionalTraceMass",
+        "name": "EntropyFluctuation.ConditionalTraceMass.conditionalLog.eq_1",
+        "type": "∀ {dA dB dC : ℕ} (ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC),\n  EntropyFluctuation.ConditionalTraceMass.conditionalLog ρ =\n    EntropyFluctuation.ConditionalTraceMass.liftAB (CFC.log (EntropyFluctuation.ConditionalTraceMass.marginalAB ρ)) +\n        EntropyFluctuation.ConditionalTraceMass.liftBC\n          (CFC.log (EntropyFluctuation.ConditionalTraceMass.marginalBC ρ)) -\n      EntropyFluctuation.ConditionalTraceMass.liftB (CFC.log (EntropyFluctuation.ConditionalTraceMass.marginalB ρ))"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SharpnessMatrix",
+        "name": "EntropyFluctuation.ConditionalTraceMass.conditionalLog.eq_1",
+        "type": "∀ {dA dB dC : ℕ} (ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC),\n  EntropyFluctuation.ConditionalTraceMass.conditionalLog ρ =\n    EntropyFluctuation.ConditionalTraceMass.liftAB (CFC.log (EntropyFluctuation.ConditionalTraceMass.marginalAB ρ)) +\n        EntropyFluctuation.ConditionalTraceMass.liftBC\n          (CFC.log (EntropyFluctuation.ConditionalTraceMass.marginalBC ρ)) -\n      EntropyFluctuation.ConditionalTraceMass.liftB (CFC.log (EntropyFluctuation.ConditionalTraceMass.marginalB ρ))"
+      }
+    ],
+    "Matrix.IsHermitian.cfc.congr_simp": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "QICLean.Analysis.FunctionalCalculus.MatrixSqrt",
+        "name": "Matrix.IsHermitian.cfc.congr_simp",
+        "type": "∀ {n : Type u_1} {𝕜 : Type u_2} [inst : RCLike 𝕜] [inst_1 : Fintype n] {inst_2 : DecidableEq n} [inst_3 : DecidableEq n]\n  {A A_1 : Matrix n n 𝕜} (e_A : A = A_1) (hA : A.IsHermitian) (f f_1 : ℝ → ℝ),\n  f = f_1 → ∀ (a a_1 : n), a = a_1 → ∀ (a_2 a_3 : n), a_2 = a_3 → hA.cfc f a a_2 = ⋯.cfc f_1 a_1 a_3"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "QICLean.Analysis.FunctionalCalculus.SpectralQuadraticForm",
+        "name": "Matrix.IsHermitian.cfc.congr_simp",
+        "type": "∀ {n : Type u_1} {𝕜 : Type u_2} [inst : RCLike 𝕜] [inst_1 : Fintype n] {inst_2 : DecidableEq n} [inst_3 : DecidableEq n]\n  {A A_1 : Matrix n n 𝕜} (e_A : A = A_1) (hA : A.IsHermitian) (f f_1 : ℝ → ℝ),\n  f = f_1 → ∀ (a a_1 : n), a = a_1 → ∀ (a_2 a_3 : n), a_2 = a_3 → hA.cfc f a a_2 = ⋯.cfc f_1 a_1 a_3"
+      }
+    ],
+    "EntropyFluctuation.Quantum.logConditionWidth.congr_simp": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.ConditionalInformation",
+        "name": "EntropyFluctuation.Quantum.logConditionWidth.congr_simp",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] {inst_1 : DecidableEq n} [inst_2 : DecidableEq n] [inst_3 : Nonempty n]\n  {ρ ρ_1 : Matrix n n ℂ} (e_ρ : ρ = ρ_1) (hρ : ρ.PosDef),\n  EntropyFluctuation.Quantum.logConditionWidth hρ = EntropyFluctuation.Quantum.logConditionWidth ⋯"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SharpnessQuantum",
+        "name": "EntropyFluctuation.Quantum.logConditionWidth.congr_simp",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] {inst_1 : DecidableEq n} [inst_2 : DecidableEq n] [inst_3 : Nonempty n]\n  {ρ ρ_1 : Matrix n n ℂ} (e_ρ : ρ = ρ_1) (hρ : ρ.PosDef),\n  EntropyFluctuation.Quantum.logConditionWidth hρ = EntropyFluctuation.Quantum.logConditionWidth ⋯"
+      }
+    ],
+    "EntropyFluctuation.ConditionalTraceMass.conditionalVariance.eq_1": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.ConditionalInformation",
+        "name": "EntropyFluctuation.ConditionalTraceMass.conditionalVariance.eq_1",
+        "type": "∀ {dA dB dC : ℕ} (ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC),\n  EntropyFluctuation.ConditionalTraceMass.conditionalVariance ρ =\n    EntropyFluctuation.ConditionalTraceMass.conditionalSecondMoment ρ -\n      EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ ^ 2"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SharpnessConditionalSingular",
+        "name": "EntropyFluctuation.ConditionalTraceMass.conditionalVariance.eq_1",
+        "type": "∀ {dA dB dC : ℕ} (ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC),\n  EntropyFluctuation.ConditionalTraceMass.conditionalVariance ρ =\n    EntropyFluctuation.ConditionalTraceMass.conditionalSecondMoment ρ -\n      EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ ^ 2"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SharpnessQuantum",
+        "name": "EntropyFluctuation.ConditionalTraceMass.conditionalVariance.eq_1",
+        "type": "∀ {dA dB dC : ℕ} (ρ : EntropyFluctuation.ConditionalTraceMass.MatABC dA dB dC),\n  EntropyFluctuation.ConditionalTraceMass.conditionalVariance ρ =\n    EntropyFluctuation.ConditionalTraceMass.conditionalSecondMoment ρ -\n      EntropyFluctuation.ConditionalTraceMass.conditionalInformation ρ ^ 2"
+      }
+    ],
+    "EntropyFluctuation.ConditionalTraceMass.entropy.eq_1": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SharpnessEntropyGradient",
+        "name": "EntropyFluctuation.ConditionalTraceMass.entropy.eq_1",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (ρ : Matrix n n ℂ),\n  EntropyFluctuation.ConditionalTraceMass.entropy ρ = -(ρ * CFC.log ρ).trace.re"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "kind": "theorem",
+        "module": "EntropyFluctuation.SharpnessEntropyDilation",
+        "name": "EntropyFluctuation.ConditionalTraceMass.entropy.eq_1",
+        "type": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (ρ : Matrix n n ℂ),\n  EntropyFluctuation.ConditionalTraceMass.entropy ρ = -(ρ * CFC.log ρ).trace.re"
+      }
+    ]
+  },
+  "lean_importer": {
+    "path": "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/src/lean/Lean/Environment.lean",
+    "sha256": "6c90105aecc4d28efe94cc9aef1704c284e7a748b28270b5f8513d2562331e43",
+    "source_symbols": [
+      "subsumesInfo",
+      "finalizeImport"
+    ],
+    "semantics": "Generated theorem names may occur in multiple modules; subsumesInfo requires matching name/type/universe signature and compatible theorem metadata. const2ModIdx keeps the first module while the merged theorem entry may be replaced."
+  }
+}

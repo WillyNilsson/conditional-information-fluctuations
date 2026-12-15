@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "reviewed_utc": "2026-12-15T04:07:49.790628+00:00",
+  "status": "bounded_independent_review_passed_hosted_successor_required",
+  "public_base_commit": "ed1dc6cb3a68b6c39ecc86f334bd9d2bf80ece49",
+  "candidate_path": "formal/verify_palomar_port.py",
+  "candidate_sha256": "ed7e78ba57e89b9f396b10d317c521bbc3ffa6d689086f54710010c5d6c2b177",
+  "only_production_source_changed": "formal/verify_palomar_port.py",
+  "underlying_lean_helpers_and_scientific_files_unchanged": true,
+  "exact_failure_diagnosis": "The old parser rejected repeated declaration names globally. The authenticated log contains nine generated theorem names emitted by multiple distinct module inventories, adding 12 valid module occurrences. Each repeat has identical non-module fields. No disallowed axiom caused this failure.",
+  "actual_old_source_boundary": {
+    "source_run": 49457786801,
+    "source_artifact": 16842392321,
+    "exported_occurrences": 2017,
+    "unique_names": 2005,
+    "raw_modules": 113,
+    "raw_roots": 2503,
+    "raw_reachable": 70007,
+    "raw_auditor_passed": true,
+    "python_postprocessing_failed": true,
+    "fresh_replay_reached": false,
+    "overall_source_gate_passed": false,
+    "official_selected_target_preflight": "Passed separately for exact ed1; not a substitute for the whole-source gate.",
+    "dated_outcome_observation_sha256": "d0f803a9427d9bf89b0e1af4883a7e5dab83f7cb12cee0487ca4b586b56d95d0"
+  },
+  "resolved_review_findings": [
+    {
+      "candidate_sha256": "a14763eb3b0d5ee32e912af8de4af1f149f0f6cc81adfaf20e1fbd4c9b13b22e",
+      "finding": "Duplicate raw (module,name) occurrences were lost by set conversion.",
+      "resolution": "Final parser rejects duplicate names within each raw module and duplicate raw modules before constructing sets/maps; raw summary module multiplicity is also checked."
+    },
+    {
+      "candidate_sha256": "a14763eb3b0d5ee32e912af8de4af1f149f0f6cc81adfaf20e1fbd4c9b13b22e",
+      "finding": "Malformed extra reserved count prefixes were ignored.",
+      "resolution": "Final parser rejects malformed reserved count prefixes; exactly one correct occurrence footer and exactly one correct module footer are required."
+    }
+  ],
+  "accepted_final_contract": [
+    "Retain all 2,017 module/name occurrence records, in their original order and with exact fields.",
+    "Emit 2,005 unique grouped declaration records with every contributing module retained.",
+    "Reject duplicate (module,name) exported occurrences, unknown modules and occurrences missing from that same module’s raw roots.",
+    "Cross-module repetition is permitted only for theorem rows whose complete non-module fields agree; type/kind/axiom disagreement and repeated non-theorems reject.",
+    "Keep the original allowed axiom set exactly propext, Quot.sound and Classical.choice; reject forbidden exported or raw axioms.",
+    "Bind the raw module inventory and its summary to every unique expected build module; retain four legitimate zero-exported-row modules.",
+    "Validate declared occurrence count against all occurrences, not unique names, and module count against the full expected inventory.",
+    "Require all six selected and 61 historical names in the unique exported inventory and raw roots.",
+    "Retain raw pass-marker, summary cardinality and unique raw-root-count guards.",
+    "Write separate audited-occurrences.json and grouped audited-declarations.json. Record successful Lean command stages before parser postprocessing; keep fresh replay, source/pin/object identity checks and final-pass issuance unchanged."
+  ],
+  "evidence_review": {
+    "diagnosis": "diagnosis.json",
+    "diagnosis_sha256": "ffbccd9cce1af0190c08b4199b6a21621f0c1d4e61a32e4d2c97f8a2f8348c25",
+    "checks": "final-parser-checks.json",
+    "checks_sha256": "c1be5fe9953e28726247b461cbf663965d8757408acadcc50523bb5cea1f925d",
+    "owner_fixture_report_sha256": "1b575d7d528c5836bb3f2204f8c6cc7af28a5108c3274d53dd7a265ed1e1d276",
+    "owner_fixture_driver_sha256": "3bdfa404f9829a10113616518c12818191e566bf2891ba99cd41f22a2c7bda7d",
+    "owner_fixture_command_sha256": "c40d6c5fb46e93a655a6702fa82bb6210ec65c10e2bd90f70183842e30067204",
+    "owner_fixture_log_sha256": "9b61f4dd3e10a7a9e17c6f9ae30b7c1ea9988bf9bd7c06d69964065d7f4682db",
+    "owner_actual_positive_cases": 1,
+    "owner_negative_cases_authenticated": 25,
+    "reviewer_independent_invocations": 8,
+    "reviewer_independent_positive_cases": 1,
+    "reviewer_independent_negative_cases": 7,
+    "note": "The independent cases overlap owner cases and are not represented as 33 distinct corruption tests."
+  },
+  "primary_source": {
+    "path": "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/src/lean/Lean/Environment.lean",
+    "sha256": "6c90105aecc4d28efe94cc9aef1704c284e7a748b28270b5f8513d2562331e43",
+    "documentation_starts_at_line": 2249,
+    "function": "subsumesInfo",
+    "function_starts_at_line": 2269,
+    "scope": "The importer permits compatible repeated generated theorem declarations across files; name/type/universe-parameter compatibility is required. This does not authorize silently dropping module occurrences."
+  },
+  "remaining_code_review_blockers": [],
+  "limits": [
+    "This reviewer executed only the exact old/new pure Python parser logic on existing authenticated data and bounded corruptions.",
+    "No Lean commands, project build, fresh kernel replay, production edits, administrative draft edits or remote writes.",
+    "The real ed1 failure remains preserved. No later hosted source or official preflight success is inferred from these parser fixtures.",
+    "The exact published successor still requires the complete hosted source gate and fresh replay, with a separately observed official preflight outcome, before intake."
+  ]
+}
