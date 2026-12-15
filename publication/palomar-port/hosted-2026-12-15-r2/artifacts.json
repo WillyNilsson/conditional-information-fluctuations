@@ -1,0 +1,1194 @@
+{
+  "recorded_at_utc": "2026-12-15T03:00:11.452305+00:00",
+  "repository": "WillyNilsson/conditional-information-fluctuations",
+  "candidate_commit": "5ccb9d22e8b8ab7267c179aca99be3444edbbc1f",
+  "candidate_tree": "a073504af1e2da82063bf12ff9339452b12efd64",
+  "runs": [
+    {
+      "id": 49449846583,
+      "name": "Conditional-information Palomar preflight",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "5ccb9d22e8b8ab7267c179aca99be3444edbbc1f",
+      "run_attempt": 1,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49449846583",
+      "created_at": "2026-12-15T02:48:41Z",
+      "updated_at": "2026-12-15T02:55:24Z"
+    },
+    {
+      "id": 49449846042,
+      "name": "Verify migrated entropy fluctuation proofs",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "5ccb9d22e8b8ab7267c179aca99be3444edbbc1f",
+      "run_attempt": 1,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49449846042",
+      "created_at": "2026-12-15T02:48:40Z",
+      "updated_at": "2026-12-15T02:55:13Z"
+    },
+    {
+      "id": 49449838922,
+      "name": "Conditional-information Palomar preflight",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "5ccb9d22e8b8ab7267c179aca99be3444edbbc1f",
+      "run_attempt": 1,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49449838922",
+      "created_at": "2026-12-15T02:48:37Z",
+      "updated_at": "2026-12-15T02:55:37Z"
+    },
+    {
+      "id": 49449838321,
+      "name": "Verify migrated entropy fluctuation proofs",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "5ccb9d22e8b8ab7267c179aca99be3444edbbc1f",
+      "run_attempt": 1,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49449838321",
+      "created_at": "2026-12-15T02:48:37Z",
+      "updated_at": "2026-12-15T02:55:16Z"
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "official-pr-16836129647.zip",
+      "artifact_id": 16836129647,
+      "run_id": 49449846583,
+      "job_id": 152220371718,
+      "head_commit": "5ccb9d22e8b8ab7267c179aca99be3444edbbc1f",
+      "bytes": 9162,
+      "sha256": "5cb419473a3fcefa43d1f0ae6ecbba74429b9ffa3a6fb9ecddaab3a339c22a0a",
+      "github_digest": "sha256:5cb419473a3fcefa43d1f0ae6ecbba74429b9ffa3a6fb9ecddaab3a339c22a0a",
+      "downloaded_zip_digest_matches_github": true,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49449846583/artifacts/16836129647",
+      "members": [
+        {
+          "path": "mechanical-report.json",
+          "bytes": 67158,
+          "sha256": "1623898e9aea3e5b23dc28ce746490f21d970ce911f2c54d0549df3e5091a3d8"
+        }
+      ]
+    },
+    {
+      "file": "official-push-16838236059.zip",
+      "artifact_id": 16838236059,
+      "run_id": 49449838922,
+      "job_id": 152220324115,
+      "head_commit": "5ccb9d22e8b8ab7267c179aca99be3444edbbc1f",
+      "bytes": 9196,
+      "sha256": "bbc333341186ce14acfdae94cbc65d9258a7f777b4211b83874fd043e3c13b92",
+      "github_digest": "sha256:bbc333341186ce14acfdae94cbc65d9258a7f777b4211b83874fd043e3c13b92",
+      "downloaded_zip_digest_matches_github": true,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49449838922/artifacts/16838236059",
+      "members": [
+        {
+          "path": "mechanical-report.json",
+          "bytes": 67157,
+          "sha256": "b902928fea8884b54fb267dc81d3874e2b7d103c01e54c2d0edce04cfa623fea"
+        }
+      ]
+    },
+    {
+      "file": "source-push-16838116245.zip",
+      "artifact_id": 16838116245,
+      "run_id": 49449838321,
+      "job_id": 152220268243,
+      "head_commit": "5ccb9d22e8b8ab7267c179aca99be3444edbbc1f",
+      "bytes": 64208,
+      "sha256": "a864302a93805be2d1cc50575470f28b3ad23ab73fffa7ae0d58aa15d8c60dca",
+      "github_digest": "sha256:a864302a93805be2d1cc50575470f28b3ad23ab73fffa7ae0d58aa15d8c60dca",
+      "downloaded_zip_digest_matches_github": true,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49449838321/artifacts/16838116245",
+      "members": [
+        {
+          "path": "build-EntropyFluctuation.AmbientCovariance.log",
+          "bytes": 578,
+          "sha256": "0c4e4fce992540cdf7a3b6d5d681a8fe8191b42f8fd1fc2d745d1e611cacfb71"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalCutField.log",
+          "bytes": 3245,
+          "sha256": "f824983a9dcd8f56d7de5e943c75a55506b6bf693df23e9a132dafedc4e1caa0"
+        },
+        {
+          "path": "build-EntropyFluctuation.ApproximateValuation.log",
+          "bytes": 112,
+          "sha256": "d32c5b72e9124d0d5781de84b3660ce244734f11c5b14d39296b913c0a00aab7"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalCutGeometry.log",
+          "bytes": 581,
+          "sha256": "8409b4d497fd74e807e65e97b1a08a495ab972f3bc9cb0c2c868f152aec87833"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalCutLattice.log",
+          "bytes": 580,
+          "sha256": "0730932f0d623664a8dc39bb321d6e64f5a11887a4f482371b60068de5e92e0c"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalCutStability.log",
+          "bytes": 3249,
+          "sha256": "0646e92e6043d2fe5786c66b373da306c1f536fd1f25db6a824b89f1efd630bd"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalGaussian.log",
+          "bytes": 3245,
+          "sha256": "c200a2d3a17cdc34ce894e075f6e9ea5b238edebc12a7b4ac1b924756a02faf8"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalNetwork.log",
+          "bytes": 3244,
+          "sha256": "bcd930b1817f165b05fea1db7dfebf1513b5c8f71a0e87e76019391818c9edbf"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalTensorFactors.log",
+          "bytes": 113,
+          "sha256": "2246deda113b46df0e80c5bcc4f3c86e1d6590165a906c4bfcccf9bcf52eeaf1"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalBounds.log",
+          "bytes": 108,
+          "sha256": "e956b9b817fcca8bbc109d0a5d35485754f05622cf6a92f60744d7bced45d786"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalDefinitions.log",
+          "bytes": 113,
+          "sha256": "b5e84abdddc2c26a81c4f29bd0311a2b372456682be408318c3ec9902374db6f"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalInformation.log",
+          "bytes": 3250,
+          "sha256": "9edf22a217516c748a4bbd81e7e1367087d804c0a3130b60d98e610c4cdd5456"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalTracePairing.log",
+          "bytes": 114,
+          "sha256": "bb0879ed35d97c6ff74e6f66b18defea50c578402c823fa2977f35b3df866a59"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalVectorDefinitions.log",
+          "bytes": 119,
+          "sha256": "f86f570f92adec3ff39f34409bf366d9ea10461e52b298b29bec337757836e9f"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalTraceMass.log",
+          "bytes": 3248,
+          "sha256": "a948678cf2203df11beea4ca8e4a377007f5d62c40955eb2a363b1a57b516db4"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalVectors.log",
+          "bytes": 3246,
+          "sha256": "a875157e32942c0ec01a8467f5cb1e658018c60dff47f17ba9f3c5873622b48a"
+        },
+        {
+          "path": "build-EntropyFluctuation.CovarianceTail.log",
+          "bytes": 105,
+          "sha256": "b01fdc383e9824f438a455aba6b6874f218979a874aeede1439f7c5a85816a27"
+        },
+        {
+          "path": "build-EntropyFluctuation.EigenvalueBounds.log",
+          "bytes": 107,
+          "sha256": "0dbf48f6dac50cb98c4dcd862e71488fb7254f50115129bb919d531a09eedc0f"
+        },
+        {
+          "path": "build-EntropyFluctuation.FiniteCoupling.log",
+          "bytes": 105,
+          "sha256": "993f1853b22d1b5f8304936cd1f926bbfe644545d5634c40e63ee788736cb252"
+        },
+        {
+          "path": "build-EntropyFluctuation.GaussianCoupling.log",
+          "bytes": 107,
+          "sha256": "78bb18455f66dbdb4814d0cde1aab3bdd5b610987be4abcd8f24301ea1e2aa6c"
+        },
+        {
+          "path": "build-EntropyFluctuation.HilbertSchmidt.log",
+          "bytes": 105,
+          "sha256": "8960462b47dcf7467967a7dfa3812e9bc0b4575f6a2f800ae1c749f8bb6ac02c"
+        },
+        {
+          "path": "build-EntropyFluctuation.IdealMinCut.log",
+          "bytes": 103,
+          "sha256": "1cb3954c58969f8b2b77de1b75730a2ad6ec41eafbeedda6dd8c438647e088d3"
+        },
+        {
+          "path": "build-EntropyFluctuation.ImaginaryCovariance.log",
+          "bytes": 110,
+          "sha256": "3f1a865865463de21ae2ee2e4c541808ebe70b4f3d4aabe9feed8b0020d8e9d5"
+        },
+        {
+          "path": "build-EntropyFluctuation.InformationGeometry.log",
+          "bytes": 110,
+          "sha256": "6e4f0b41b5f33fc65714ad3ae170c9e245cfd14b89f0eeab92af63b19285d183"
+        },
+        {
+          "path": "build-EntropyFluctuation.InformationWidth.log",
+          "bytes": 107,
+          "sha256": "50e697e9536bdc00282122891f2ac46a56ed4c27d9e8060fb94c8b08d2c44fbc"
+        },
+        {
+          "path": "build-EntropyFluctuation.LatticeStability.log",
+          "bytes": 107,
+          "sha256": "7363574c1b0667ef6f3c0cf912616df24052bbfc0c354ca6171d680bea8b519b"
+        },
+        {
+          "path": "build-EntropyFluctuation.MatrixSpectrum.log",
+          "bytes": 105,
+          "sha256": "131406dfb61c41241d0d093c110a12e70e46d3e1b4a81305f3ba6bd6b31b4426"
+        },
+        {
+          "path": "build-EntropyFluctuation.MarginalGeometry.log",
+          "bytes": 107,
+          "sha256": "433b45d8cd898d34908f4acd6a03a7c358915a69003bc4ce38a898ec382ac10f"
+        },
+        {
+          "path": "build-EntropyFluctuation.Popoviciu.log",
+          "bytes": 100,
+          "sha256": "b8c857254a60428666c71a4b62df5fddcda61fc89f1aafe61e831fca89a9ad9c"
+        },
+        {
+          "path": "build-EntropyFluctuation.ReindexGeometry.log",
+          "bytes": 576,
+          "sha256": "7197f066fe25a4a5d78959e55992088a321aea1f234f51da5f03f5cf09fe6379"
+        },
+        {
+          "path": "build-EntropyFluctuation.ScalarMoments.log",
+          "bytes": 104,
+          "sha256": "24bc81370b72d0b9e7b36dc1ce905d89541aa50f93d52d4913304c5f6804f79e"
+        },
+        {
+          "path": "build-EntropyFluctuation.ScalarMonotonicity.log",
+          "bytes": 110,
+          "sha256": "4065255814d9f5b62899dc3561542a9b9254eeead6490d33529f1f95eaff3c56"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpScalar.log",
+          "bytes": 102,
+          "sha256": "e6a85544098e12fad28fc18ae63f3bef73054b00bf041d35181be96d1ee2462f"
+        },
+        {
+          "path": "build-EntropyFluctuation.Sharpness.log",
+          "bytes": 100,
+          "sha256": "fe4e69a8f3ad78f8345e017e483f848e0b2a570faae02653cb28ca50f12cef67"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessActiveConstraints.log",
+          "bytes": 1541,
+          "sha256": "06b846de58f2c10d2b01a61a923bce0c6b01649f34aa37ee66ecea65f686cba2"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessAmplitudeConstraints.log",
+          "bytes": 1544,
+          "sha256": "4d48bdf25ee633e92b85a290af4c27aaaf0bef0183dc146d8510dbfe7885e1ff"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessAnalytic.log",
+          "bytes": 108,
+          "sha256": "e6ddb1a065591ccddfd00f0fff06635185d0065981e6b5b17eef580f0834d822"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessConditionalFamily.log",
+          "bytes": 1541,
+          "sha256": "d238f515b204329ce256f4162f7a1f185c9de6694ac94ea077989953226c4814"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessConditionalStrictness.log",
+          "bytes": 3258,
+          "sha256": "7ae0da9a55393d511e4718d6ae6612e264dbae0d966a6ab9e553823cf0f4fc1a"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessConditionalSingular.log",
+          "bytes": 3256,
+          "sha256": "2a143b53523f0d1fac9026da23e05c94c2be5001a0ec00f5c33007ebaa3e2f23"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessDiagonal.log",
+          "bytes": 108,
+          "sha256": "70cf22e6d8ee77916681e2a19b1d07e4fed70f8505527d88989b9fbfd30fdc9d"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessEntropyDilation.log",
+          "bytes": 585,
+          "sha256": "47997d458ed3ff27113071cd8d979eac52007444add6e1b7d9e1b67152007c25"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessEntropyGradient.log",
+          "bytes": 1539,
+          "sha256": "ae96db39d020598a2447488fa31bd913014df0ca69e9a343cd552591bb548211"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessEntropySquare.log",
+          "bytes": 113,
+          "sha256": "0fd1d08eaf05d4c39643cd48b14d14f4f24cae8251debf96389317b59155e61e"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessLimits.log",
+          "bytes": 2827,
+          "sha256": "b9df00bd012297bb54eee4652219e7ba3287c441122557bdb82c0c27b9f6348a"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessStrictness.log",
+          "bytes": 110,
+          "sha256": "a17aa38f68db6cf9eed0f213126b035b1ef1971be159995af96a4f42879764e3"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessSubsystems.log",
+          "bytes": 110,
+          "sha256": "0f994e1599b24c8e16604aa76e2cb02d07263a279d5e81a87eb49db663449f89"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessTraceGradient.log",
+          "bytes": 113,
+          "sha256": "7cc6258d035652ec79a83cb9d916b8c19babbff4658c356fc06152bd0fc12f0c"
+        },
+        {
+          "path": "build-EntropyFluctuation.SubsystemGeometry.log",
+          "bytes": 578,
+          "sha256": "f968a93b4886c148ef13bd5437096f502ac7096ef6eb792214a3562ef76ac1da"
+        },
+        {
+          "path": "build-EntropyFluctuation.SubsystemObservables.log",
+          "bytes": 581,
+          "sha256": "4f5913665258a813f7c27b50fe6104f4d24b4e159379eb534d16fbd6c01df130"
+        },
+        {
+          "path": "build-EntropyFluctuation.TensorIndex.log",
+          "bytes": 100,
+          "sha256": "f55e83fd424d1372ab4c037284e6c7b4bfa7f7a798dc1c2be05ebe0904390161"
+        },
+        {
+          "path": "build-EntropyFluctuation.TensorSubsystems.log",
+          "bytes": 107,
+          "sha256": "582e36bce5434a70dbca28486250dd668d36fe2f59fcfc52569ebaf003ee1b91"
+        },
+        {
+          "path": "build-EntropyFluctuation.TensorVectorTransport.log",
+          "bytes": 582,
+          "sha256": "a14e6922d3d73161d9fd24c0de4417313a905705ce55dc5dfaa493c483404bea"
+        },
+        {
+          "path": "build-EntropyFluctuation.TripleGeometry.log",
+          "bytes": 575,
+          "sha256": "84b5c355d32d595c765e129b06a3cd9112de4dde6e4e6bcf0341ccf7ff8fc8c8"
+        },
+        {
+          "path": "build-EntropyFluctuation.TripleStability.log",
+          "bytes": 3243,
+          "sha256": "0f37473892687d90ce863f8729aad903fd7c4f981a1edd093fab215cf65db613"
+        },
+        {
+          "path": "build-QICLean.Algebra.Combinatorics.FinSum.log",
+          "bytes": 281,
+          "sha256": "b521dd26a8beacf4b6daa13e27ea8ccaf98ad09c80f0a5e6f6e4781473e9d69e"
+        },
+        {
+          "path": "build-QICLean.Algebra.Hermitian.OrthogonalProjection.log",
+          "bytes": 371,
+          "sha256": "c05fd8aea6671af6681f1c2f9623825a86ae19e80780018a39912b2796aa88a2"
+        },
+        {
+          "path": "build-QICLean.Algebra.Matrix.KroneckerEmbed.log",
+          "bytes": 283,
+          "sha256": "5b16000326b6ca466d2dcdd3110be3bbfc77d084ba0da240787282b134adab32"
+        },
+        {
+          "path": "build-QICLean.Algebra.Matrix.MatrixAux.log",
+          "bytes": 104,
+          "sha256": "bdae9c6a44cea02ef23e14ec1919cb36cc257ec18d35299b99c07c816b774cb8"
+        },
+        {
+          "path": "build-QICLean.Algebra.Matrix.MatrixReindex.log",
+          "bytes": 516,
+          "sha256": "9323cd28d23f424a6472070a5589d1931bc3422fecea2cf880c47ca0eed27129"
+        },
+        {
+          "path": "build-QICLean.Algebra.Matrix.MatrixTracePairing.log",
+          "bytes": 761,
+          "sha256": "9f7ffb51e74cc8b391a98f74b4ad3804a4a7a53881c995b7c3246c12965638a4"
+        },
+        {
+          "path": "build-QICLean.Algebra.PartialTrace.log",
+          "bytes": 988,
+          "sha256": "5e80e5634474cf1fa6ccf01d5b336e80d4168d25ecc2571a7be2c7d9c581c170"
+        },
+        {
+          "path": "build-QICLean.Algebra.Unitary.MatrixIsometryEntries.log",
+          "bytes": 299,
+          "sha256": "961bbdf222ce44ce1bff4c3a9a3ce6072d0de9de68d88f2c25634e4aa1120147"
+        },
+        {
+          "path": "build-QICLean.Algebra.Unitary.MatrixUnitaryBetween.log",
+          "bytes": 297,
+          "sha256": "753db2784b34a3b29a1dffe07ef4c42ed5313d58b917b9335c2da7d015ab47b2"
+        },
+        {
+          "path": "build-QICLean.Analysis.Calculus.LiebScalarIntegral.log",
+          "bytes": 116,
+          "sha256": "68017a82ab6238133b42c6d1d540eef66f1e498ac99121236c3f49a937c5bfad"
+        },
+        {
+          "path": "build-QICLean.Analysis.Convexity.LiebIntegrandConcave.log",
+          "bytes": 119,
+          "sha256": "b62a160b90034430511e8d483fd76fda9f4f08490a14d3ff08906625c82074c6"
+        },
+        {
+          "path": "build-QICLean.Analysis.Convexity.LiebOperatorConcave.log",
+          "bytes": 588,
+          "sha256": "e937a25ef55e55e6101360e059c6937099207232cc6dd1f0c390e36b01df9cc1"
+        },
+        {
+          "path": "build-QICLean.Analysis.Convexity.LiebOperatorIntegral.log",
+          "bytes": 589,
+          "sha256": "d15ab10613d68e6c81875b11e8418a6dbe261db755768fb041a8c92e0e109400"
+        },
+        {
+          "path": "build-QICLean.Analysis.Convexity.OperatorConvexity.log",
+          "bytes": 369,
+          "sha256": "e0df15c20d6a04a239e7afe9527d23bed7f0f4ec03a50f7a60fdd1ce8bd06d9d"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.CfcConjugation.log",
+          "bytes": 592,
+          "sha256": "a53a2c8daa48755b57ef36c6a232e7cc21a60057972c8f915edfa29c26941910"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.CfcKronecker.log",
+          "bytes": 1080,
+          "sha256": "97459c2c5fb6ec42d7065d0200c26852e33cd8cec5954e6bc70327b9ba390211"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.MatrixPowers.log",
+          "bytes": 1880,
+          "sha256": "3a1282b2b40c010a680a45af91c9d273b569da038a2a52250bd0de5a8829373a"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.MatrixSqrt.log",
+          "bytes": 1078,
+          "sha256": "49574176766223d89d1a2785f2dec69b632480b371f1aa062a773a773a6cb043"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.TraceCFC.log",
+          "bytes": 116,
+          "sha256": "f659556a3319f201abb637f65adcc98e8cbe96fe591fdad9604639d704022b79"
+        },
+        {
+          "path": "build-QICLean.Analysis.Order.DensityMatrix.log",
+          "bytes": 108,
+          "sha256": "c7c037b951a82baa5e4c6a818bb361c1a395fff685b3fc5069df1c237d772113"
+        },
+        {
+          "path": "build-QICLean.Analysis.Order.LowEnergyPerturbation.log",
+          "bytes": 786,
+          "sha256": "13f8bcabbe993330ac1cf277e0f11f26f7d0b7bf8b36457af379fecfcddad746"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.SpectralQuadraticForm.log",
+          "bytes": 382,
+          "sha256": "0f75b3cc072b0a909ef23f63540c93c15880dfaa0d03fb0f4f21818350acf0fa"
+        },
+        {
+          "path": "build-QICLean.Analysis.Order.PosSemidefCommute.log",
+          "bytes": 846,
+          "sha256": "cfa1dd78adfdc3b6886775f6c3b97a8f7d2c805c671cc177a5b57735ec18f3f8"
+        },
+        {
+          "path": "build-QICLean.Analysis.Order.SuperoperatorResolvent.log",
+          "bytes": 117,
+          "sha256": "036f2a0226f7a01bbe6cb247229b91eec13935fe46a510546ecdc8aeebe54718"
+        },
+        {
+          "path": "build-QICLean.Analysis.Projection.PosSemidefSupport.log",
+          "bytes": 370,
+          "sha256": "1ff3604b534532089d742097f6f137e30b4ec2916bd1dee030addb9752d7b6f4"
+        },
+        {
+          "path": "build-QICLean.Analysis.Real.ComplexSqrt.log",
+          "bytes": 275,
+          "sha256": "09c63b5131434e8e45d1e0d0d023d273deab610af7203eb5954637483f348a84"
+        },
+        {
+          "path": "build-QICLean.Analysis.Resolvent.FunctionalCalculus.log",
+          "bytes": 1077,
+          "sha256": "9088c8fa6d3f3efeb01ec9816aa873f6338e8fca6e87de4560760e0be91d91be"
+        },
+        {
+          "path": "build-QICLean.Analysis.Subspace.ViableSubspace.log",
+          "bytes": 479,
+          "sha256": "127dde77a15bce3ee8559d93237cbb3ad0f92cd7cdeea6c40aac25a7f831f622"
+        },
+        {
+          "path": "build-QICLean.Analysis.Support.MarginalSupport.log",
+          "bytes": 1291,
+          "sha256": "ee8ab48d3ff516ba2a3b454a82808b75b6f40a90f908b975bdc422646acdd2a4"
+        },
+        {
+          "path": "build-QICLean.Channel.Convexity.IntegralJensen.log",
+          "bytes": 1317,
+          "sha256": "0054beba051635fc975c523c53071022b1383e9d6a3eea937080fecadd04153c"
+        },
+        {
+          "path": "build-QICLean.Channel.Basic.log",
+          "bytes": 808,
+          "sha256": "50e1f2db38bafcddfe62cdcb0e2c5fbe403c75c42b1b3831383bad328974ad76"
+        },
+        {
+          "path": "build-QICLean.Channel.Convexity.LiebConcavity.log",
+          "bytes": 1749,
+          "sha256": "94b3ccf8e6788f9ad9faf55741c6c4deaa44bda281d38d6975e1507d1d722327"
+        },
+        {
+          "path": "build-QICLean.Channel.Convexity.OperatorJensenAux.log",
+          "bytes": 1320,
+          "sha256": "9110d28bbe6da0fa28a49f1044a27e11ab37fa3c41f0f514e4f9049ec59e628d"
+        },
+        {
+          "path": "build-QICLean.Channel.KrausMap.KrausCPTP.log",
+          "bytes": 1530,
+          "sha256": "f0ac0f09d25890c8e318ffb37740bd40ecaf8697d17b4c8df195f402e3bb75d5"
+        },
+        {
+          "path": "build-QICLean.Channel.KrausMap.KrausRepresentation.log",
+          "bytes": 831,
+          "sha256": "efeff8d9b043a5e170f8addc8cf09e3a2ead8a102e7d16e439e7104736943a45"
+        },
+        {
+          "path": "build-QICLean.Channel.Schwarz.AndoLieb.log",
+          "bytes": 1742,
+          "sha256": "ec63935080c004c267f322231689c538e6b21378cdd5a007dd7f4157a9dac797"
+        },
+        {
+          "path": "build-QICLean.Channel.Twirl.ComplementaryWeylTwirl.log",
+          "bytes": 1538,
+          "sha256": "20fdbaf0a4f2e6d5110147b1dd6dcfec6049c862f176a0f8b12a0dd925a031b7"
+        },
+        {
+          "path": "build-QICLean.Channel.Twirl.WeylTwirl.log",
+          "bytes": 332,
+          "sha256": "ce12a45e365f6b4de16865652b84d7a311fac0bcf8644354b2fc8507ac1de931"
+        },
+        {
+          "path": "build-QICLean.Entropy.Classical.ProbabilityEntropy.log",
+          "bytes": 116,
+          "sha256": "8c3d3f85234aa4d09689e98823282d1607a03656cb75993e9f6745446c882463"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.KleinInequality.log",
+          "bytes": 1536,
+          "sha256": "69d8fd60ec84099c8886eafc38558b1bd5087ec8d0aef58dd31f8de771df73ef"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.LiebTraceExponential.log",
+          "bytes": 3254,
+          "sha256": "c10b62dcca951e2a15c400a0ef4f14e4003e115550efecd63106ff63bc6b3c3f"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.RelativeEntropyConvexity.log",
+          "bytes": 1978,
+          "sha256": "d60b8e81606e2c6d600bf9957090569b7cc9233942b15b9ffde5aabb5c4e3e56"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.RelativeEntropyDataProcessing.log",
+          "bytes": 3263,
+          "sha256": "b80574e565f17727f100f88f9f62e321c9acaf1b6a37ea109373cf352be13132"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.RelativeEntropyUnitaryInvariance.log",
+          "bytes": 1553,
+          "sha256": "100279e987f7a0f6d97ffa74bcc49be3da3e37647d1b1afa2ae6c80b004978a0"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.ResolventIntegral.log",
+          "bytes": 1538,
+          "sha256": "a3838b7272d59db23854c3879773b518fec7ed6de5a9462ffa283d893999811d"
+        },
+        {
+          "path": "build-QICLean.Entropy.VonNeumann.Entropy.log",
+          "bytes": 1530,
+          "sha256": "a28f91e3768d52e4506f544a48a25cba8fa462433bad90102cd4a14b5fe479e9"
+        },
+        {
+          "path": "build-QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef.log",
+          "bytes": 3270,
+          "sha256": "0611708e8a38871bd5711f93200acc25c8bb1841f789ca1c01cef6ed1e39b1fe"
+        },
+        {
+          "path": "build-QICLean.Init.Irreducible.log",
+          "bytes": 97,
+          "sha256": "06d79d41d5fe1d993db01b0f2cdacac31688e73bcf391958be12766d6d35cc71"
+        },
+        {
+          "path": "build-QICLean.Spectral.Eigenvalue.HermitianExtremalEigenvalues.log",
+          "bytes": 798,
+          "sha256": "99b52dfd82747e86e14103657639eda8b865e99a79e0ae2bd3475be6360f5843"
+        },
+        {
+          "path": "failed-command.json",
+          "bytes": 268,
+          "sha256": "fd81c1f4ddfa43a1dedbef8b8d8db8fd45000264d764ffa3ffb8e9749c4feaf1"
+        },
+        {
+          "path": "failure.json",
+          "bytes": 267,
+          "sha256": "1aac86c2f53900083e6c62c3b65052669946a4bd6b5e9c565934d254e01d93fc"
+        },
+        {
+          "path": "progress.json",
+          "bytes": 53287,
+          "sha256": "77168ba37c7abcee689e341353ddea9cac6d262691daa7d34128716a1df8ab5a"
+        }
+      ]
+    },
+    {
+      "file": "source-pr-16837063896.zip",
+      "artifact_id": 16837063896,
+      "run_id": 49449846042,
+      "job_id": 152220293576,
+      "head_commit": "5ccb9d22e8b8ab7267c179aca99be3444edbbc1f",
+      "bytes": 64178,
+      "sha256": "4922aeeaa10314c4964bebfd073dc9fe8c8c632a2839aeaac54c80a9f852f76f",
+      "github_digest": "sha256:4922aeeaa10314c4964bebfd073dc9fe8c8c632a2839aeaac54c80a9f852f76f",
+      "downloaded_zip_digest_matches_github": true,
+      "url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49449846042/artifacts/16837063896",
+      "members": [
+        {
+          "path": "build-EntropyFluctuation.AmbientCovariance.log",
+          "bytes": 578,
+          "sha256": "86741275f5e8838c95ae9bcb4192d4e192d7eb786cec618b07fbabfefe3e75e6"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalCutField.log",
+          "bytes": 3245,
+          "sha256": "f824983a9dcd8f56d7de5e943c75a55506b6bf693df23e9a132dafedc4e1caa0"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalCutGeometry.log",
+          "bytes": 581,
+          "sha256": "8409b4d497fd74e807e65e97b1a08a495ab972f3bc9cb0c2c868f152aec87833"
+        },
+        {
+          "path": "build-EntropyFluctuation.ApproximateValuation.log",
+          "bytes": 112,
+          "sha256": "56a6e4057c54ee7e4343a37bed1d53606d320fafe9fea64ed08bfbca12241250"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalCutLattice.log",
+          "bytes": 580,
+          "sha256": "8f1ccf660364aea628007ddec057a5bb65f319372edc62053a151a87545bb2ac"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalCutStability.log",
+          "bytes": 3249,
+          "sha256": "c2b013e77f6b0cba73992de19129d084bf387ba79cd4d7a5677e508704a6b350"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalGaussian.log",
+          "bytes": 3245,
+          "sha256": "16165d5ec744062c1ea25291e30f5c0392ee1892624db34081bbc83f84fe2334"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalNetwork.log",
+          "bytes": 3244,
+          "sha256": "1611c241f42028126a00a73763c35b637e42a519be8731d960ccbe6322494c4e"
+        },
+        {
+          "path": "build-EntropyFluctuation.CanonicalTensorFactors.log",
+          "bytes": 114,
+          "sha256": "04977464dfe98e79a0279503869ad8258a0a387e8fd38b7b85a8a39fe9a3d7ef"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalBounds.log",
+          "bytes": 108,
+          "sha256": "51333d8cc18224facf6db5c97fc91436419c89a88cf1472ea88ec8abe3a0dba9"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalDefinitions.log",
+          "bytes": 113,
+          "sha256": "2fe698c4f56823856295ca8b16e0d80e722b71e7fac908ec0c87e12aa95ff870"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalInformation.log",
+          "bytes": 3250,
+          "sha256": "9cbe515f2decd9a3b260c9b5ea6d4bfcdeef9f3fdda89f06c93c9e072a7ae883"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalTraceMass.log",
+          "bytes": 3248,
+          "sha256": "4ad46df57cb42ccec493509e841aea29adba69e46e19f10f9e0c93f02eefdf19"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalTracePairing.log",
+          "bytes": 114,
+          "sha256": "89bd068629c05ea024373c23e4cb7cf4cd8de67eaad8ce3aeb9193b2505ba5ea"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalVectorDefinitions.log",
+          "bytes": 119,
+          "sha256": "79559ebf0131b30e70b30037357129480905441702f96c83e6b21a0e23dedc52"
+        },
+        {
+          "path": "build-EntropyFluctuation.CovarianceTail.log",
+          "bytes": 105,
+          "sha256": "a4e81b3bc9cadc62f4973a998eaa11597436d4c9d6fd2a276995ea59b6e2618e"
+        },
+        {
+          "path": "build-EntropyFluctuation.ConditionalVectors.log",
+          "bytes": 3246,
+          "sha256": "b70a77f0480968263c9344c1c78b6006c6907299652209599bbe13fb4c31b07a"
+        },
+        {
+          "path": "build-EntropyFluctuation.EigenvalueBounds.log",
+          "bytes": 107,
+          "sha256": "0dbf48f6dac50cb98c4dcd862e71488fb7254f50115129bb919d531a09eedc0f"
+        },
+        {
+          "path": "build-EntropyFluctuation.FiniteCoupling.log",
+          "bytes": 105,
+          "sha256": "993f1853b22d1b5f8304936cd1f926bbfe644545d5634c40e63ee788736cb252"
+        },
+        {
+          "path": "build-EntropyFluctuation.GaussianCoupling.log",
+          "bytes": 107,
+          "sha256": "0ae521847a405d7f1497c48c60094de7dee8454721cf2dbfdbb15569e5d9d504"
+        },
+        {
+          "path": "build-EntropyFluctuation.HilbertSchmidt.log",
+          "bytes": 105,
+          "sha256": "5284f88562a30a2dec6e2a5896f08c9b41f053b7bdbfebb8c07fb66bd7cd7452"
+        },
+        {
+          "path": "build-EntropyFluctuation.IdealMinCut.log",
+          "bytes": 103,
+          "sha256": "5b6c6c64d6b7916e3367ecd761db4f99ea53f0a711705d3ffb36135766adf470"
+        },
+        {
+          "path": "build-EntropyFluctuation.ImaginaryCovariance.log",
+          "bytes": 110,
+          "sha256": "4114c6e3e68ddaa8bc94cc8f707eb749b06e8bada9305722c4700c07b29994fe"
+        },
+        {
+          "path": "build-EntropyFluctuation.InformationGeometry.log",
+          "bytes": 110,
+          "sha256": "6e4f0b41b5f33fc65714ad3ae170c9e245cfd14b89f0eeab92af63b19285d183"
+        },
+        {
+          "path": "build-EntropyFluctuation.InformationWidth.log",
+          "bytes": 107,
+          "sha256": "96dd1d8268d865faa67407c11f49ea087a25295614ecc0fb3b05e1c47da8f41f"
+        },
+        {
+          "path": "build-EntropyFluctuation.LatticeStability.log",
+          "bytes": 107,
+          "sha256": "ac5f3d221b961b35d01bd24207d294de49c5580fa69039ef57f71535d664eb4f"
+        },
+        {
+          "path": "build-EntropyFluctuation.MarginalGeometry.log",
+          "bytes": 107,
+          "sha256": "433b45d8cd898d34908f4acd6a03a7c358915a69003bc4ce38a898ec382ac10f"
+        },
+        {
+          "path": "build-EntropyFluctuation.Popoviciu.log",
+          "bytes": 100,
+          "sha256": "3cb1f909839e624e80c8da733c66186b787008e1e00bde4cb58f0b95adf40358"
+        },
+        {
+          "path": "build-EntropyFluctuation.MatrixSpectrum.log",
+          "bytes": 105,
+          "sha256": "0a9ed65cda635d127ee2a54d29071e12ed11a1d2f023b48f56f4325312318320"
+        },
+        {
+          "path": "build-EntropyFluctuation.ReindexGeometry.log",
+          "bytes": 576,
+          "sha256": "76c5e0d4d8ab01b1bdfcaa4156d3c35bbb2b8d72afc399f3c05b98888171b2ee"
+        },
+        {
+          "path": "build-EntropyFluctuation.ScalarMoments.log",
+          "bytes": 104,
+          "sha256": "24bc81370b72d0b9e7b36dc1ce905d89541aa50f93d52d4913304c5f6804f79e"
+        },
+        {
+          "path": "build-EntropyFluctuation.ScalarMonotonicity.log",
+          "bytes": 109,
+          "sha256": "fe32c98d9f2568bde0ee1807081c1ff7319fb3f191a0fb46cbaf4449540c9599"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpScalar.log",
+          "bytes": 102,
+          "sha256": "14e9c9d1455d259c3ce54159b6214fe07b3810ad765c979d878c1b0df08f06da"
+        },
+        {
+          "path": "build-EntropyFluctuation.Sharpness.log",
+          "bytes": 100,
+          "sha256": "475567f053c967816585db69c861a2b11c86ce35a55dbf26fcacec4465f831ec"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessActiveConstraints.log",
+          "bytes": 1541,
+          "sha256": "06917dc120fcfd78e5c9e1942e8408291ebd0ae830a9d7c33b090249359da478"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessAmplitudeConstraints.log",
+          "bytes": 1544,
+          "sha256": "f7656d2a2a91e7250bf02b123958a77f16ee65a9abd3560edd1932cc63e331e8"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessAnalytic.log",
+          "bytes": 108,
+          "sha256": "25abda72ef2342e35200a1f2bba4a8227fab16e05567b2d724274058707b7662"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessConditionalFamily.log",
+          "bytes": 1541,
+          "sha256": "91eb0025d8205a720cf6861d8732843c8b762a8189de8d407fef83bd05a9a66a"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessConditionalSingular.log",
+          "bytes": 3256,
+          "sha256": "da5b16bea26fc83696517d2df93d0d5f4f192744e1401b0247dfcda8dd11c633"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessConditionalStrictness.log",
+          "bytes": 3258,
+          "sha256": "49a28e45e24f5314a6c2e51ae2d01357c0bda86d2c1e49fc2fe040930c9372fb"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessDiagonal.log",
+          "bytes": 108,
+          "sha256": "70cf22e6d8ee77916681e2a19b1d07e4fed70f8505527d88989b9fbfd30fdc9d"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessEntropyDilation.log",
+          "bytes": 585,
+          "sha256": "7927ceaa2974f08847c3ccb9606252b8c0df176d6d0a1889d36f87039a106e34"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessEntropySquare.log",
+          "bytes": 113,
+          "sha256": "8a1b2dac5bca1c2e221f68e2795f2c9c3536d9a6b2a373c414ca99c4a19b6563"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessEntropyGradient.log",
+          "bytes": 1539,
+          "sha256": "3d17cf0164e5fffc5874a57d13ac1d918e545ff7649880fbc1ff5ae96fec1736"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessLimits.log",
+          "bytes": 2827,
+          "sha256": "ea9705fb47ad45893c27870731d53eb699a872ace8b4a51f5ec39036c2fb2066"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessStrictness.log",
+          "bytes": 110,
+          "sha256": "9064ac352ed7265ffdbdb030a87c012081e7467beaed6096baa26e49475f700f"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessSubsystems.log",
+          "bytes": 110,
+          "sha256": "63a04549656f394030fcb0426da9ec058a729fc81f307c62d70887dd4857ce93"
+        },
+        {
+          "path": "build-EntropyFluctuation.SharpnessTraceGradient.log",
+          "bytes": 113,
+          "sha256": "b398342f8b13eecb23d4bf0064a16329729ecd17c82d0bd9e6b806baf3f52538"
+        },
+        {
+          "path": "build-EntropyFluctuation.SubsystemGeometry.log",
+          "bytes": 578,
+          "sha256": "4ee55bc8db00ce444656763804aa0b63888f22cf46ed417a95c6b3219ad280e6"
+        },
+        {
+          "path": "build-EntropyFluctuation.SubsystemObservables.log",
+          "bytes": 581,
+          "sha256": "ff9ff35db92252f0d6acce0a69d86d150429ac7e716c553d3695c437e6730edf"
+        },
+        {
+          "path": "build-EntropyFluctuation.TensorIndex.log",
+          "bytes": 100,
+          "sha256": "eb0ff2908ed0fa25ae6cdd33e3917761ab5bbaddfd716e7c97598934f8ba9091"
+        },
+        {
+          "path": "build-EntropyFluctuation.TensorSubsystems.log",
+          "bytes": 107,
+          "sha256": "582e36bce5434a70dbca28486250dd668d36fe2f59fcfc52569ebaf003ee1b91"
+        },
+        {
+          "path": "build-EntropyFluctuation.TensorVectorTransport.log",
+          "bytes": 582,
+          "sha256": "b33fbdf9bfbaea33d47c76ff0a1bcd40e6dd404e14d7a0be7214774dd40c71f0"
+        },
+        {
+          "path": "build-EntropyFluctuation.TripleGeometry.log",
+          "bytes": 575,
+          "sha256": "6c33cd0f73d5f5481e65eb74ae40b315cb05390f5a7d851d07dab4ff3c76d720"
+        },
+        {
+          "path": "build-EntropyFluctuation.TripleStability.log",
+          "bytes": 3243,
+          "sha256": "0f37473892687d90ce863f8729aad903fd7c4f981a1edd093fab215cf65db613"
+        },
+        {
+          "path": "build-QICLean.Algebra.Combinatorics.FinSum.log",
+          "bytes": 281,
+          "sha256": "71c727a1b81452fbabded7f476a7084269e6db21b3c788398d8ba5e961f7e29d"
+        },
+        {
+          "path": "build-QICLean.Algebra.Hermitian.OrthogonalProjection.log",
+          "bytes": 371,
+          "sha256": "82690814b204e977b896ef4d53efa1e4f274e0dede017e6164a51fcca61c5f89"
+        },
+        {
+          "path": "build-QICLean.Algebra.Matrix.KroneckerEmbed.log",
+          "bytes": 283,
+          "sha256": "5b16000326b6ca466d2dcdd3110be3bbfc77d084ba0da240787282b134adab32"
+        },
+        {
+          "path": "build-QICLean.Algebra.Matrix.MatrixAux.log",
+          "bytes": 104,
+          "sha256": "7124ed225b1bd9499e07fdc41368fefed9b86bec0b0dbc7dbee5abfbfbcb7443"
+        },
+        {
+          "path": "build-QICLean.Algebra.Matrix.MatrixReindex.log",
+          "bytes": 516,
+          "sha256": "d2ee8bf0f32cd6d33173b3f8e07b882927ef4671d081476eeb4bca1b3c89c933"
+        },
+        {
+          "path": "build-QICLean.Algebra.Matrix.MatrixTracePairing.log",
+          "bytes": 761,
+          "sha256": "811dfe34b3c817e170ab338f76651ec340bd23209b75bcae2038abe36aa19080"
+        },
+        {
+          "path": "build-QICLean.Algebra.PartialTrace.log",
+          "bytes": 988,
+          "sha256": "34ae07b8e2a9b7e9cea133c8421e66a9bde533aff231fb1908ef2da35e3f7aa5"
+        },
+        {
+          "path": "build-QICLean.Algebra.Unitary.MatrixIsometryEntries.log",
+          "bytes": 299,
+          "sha256": "961bbdf222ce44ce1bff4c3a9a3ce6072d0de9de68d88f2c25634e4aa1120147"
+        },
+        {
+          "path": "build-QICLean.Algebra.Unitary.MatrixUnitaryBetween.log",
+          "bytes": 297,
+          "sha256": "753db2784b34a3b29a1dffe07ef4c42ed5313d58b917b9335c2da7d015ab47b2"
+        },
+        {
+          "path": "build-QICLean.Analysis.Calculus.LiebScalarIntegral.log",
+          "bytes": 116,
+          "sha256": "68017a82ab6238133b42c6d1d540eef66f1e498ac99121236c3f49a937c5bfad"
+        },
+        {
+          "path": "build-QICLean.Analysis.Convexity.LiebIntegrandConcave.log",
+          "bytes": 119,
+          "sha256": "b62a160b90034430511e8d483fd76fda9f4f08490a14d3ff08906625c82074c6"
+        },
+        {
+          "path": "build-QICLean.Analysis.Convexity.LiebOperatorConcave.log",
+          "bytes": 588,
+          "sha256": "4dd8fca0033d96a65a0a521fd87ad75c823bb0f0c728a1440da25898d8cbe3ed"
+        },
+        {
+          "path": "build-QICLean.Analysis.Convexity.LiebOperatorIntegral.log",
+          "bytes": 589,
+          "sha256": "fd2559609c708eeb272793e3b36e32c7e4e49aba560cf5f5d329ac03f09b75b2"
+        },
+        {
+          "path": "build-QICLean.Analysis.Convexity.OperatorConvexity.log",
+          "bytes": 369,
+          "sha256": "e0df15c20d6a04a239e7afe9527d23bed7f0f4ec03a50f7a60fdd1ce8bd06d9d"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.CfcConjugation.log",
+          "bytes": 592,
+          "sha256": "bc1931e04d1f2ab315a79d7afe054eb235b4c819c287e8f202c1eca9d71eb0ff"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.CfcKronecker.log",
+          "bytes": 1080,
+          "sha256": "736bb64eeb14f2cf91178f8b3524a6136a87220c7bbc88490939b5664dbe2938"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.MatrixSqrt.log",
+          "bytes": 1078,
+          "sha256": "f1bee82abd01d9aebdba8d8567141895d4c5fe6ef83e81acbf6f397ebc84527b"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.SpectralQuadraticForm.log",
+          "bytes": 382,
+          "sha256": "0f75b3cc072b0a909ef23f63540c93c15880dfaa0d03fb0f4f21818350acf0fa"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.MatrixPowers.log",
+          "bytes": 1880,
+          "sha256": "3517e63c37efed9141d3509b90b008a4ac4a38e2916097f8433a246ca40572da"
+        },
+        {
+          "path": "build-QICLean.Analysis.FunctionalCalculus.TraceCFC.log",
+          "bytes": 116,
+          "sha256": "f659556a3319f201abb637f65adcc98e8cbe96fe591fdad9604639d704022b79"
+        },
+        {
+          "path": "build-QICLean.Analysis.Order.DensityMatrix.log",
+          "bytes": 108,
+          "sha256": "799ed2106e537404c1a118d69deb59503c3049da30ef13087233c197e8b21b39"
+        },
+        {
+          "path": "build-QICLean.Analysis.Order.LowEnergyPerturbation.log",
+          "bytes": 786,
+          "sha256": "13f8bcabbe993330ac1cf277e0f11f26f7d0b7bf8b36457af379fecfcddad746"
+        },
+        {
+          "path": "build-QICLean.Analysis.Order.PosSemidefCommute.log",
+          "bytes": 846,
+          "sha256": "cfa1dd78adfdc3b6886775f6c3b97a8f7d2c805c671cc177a5b57735ec18f3f8"
+        },
+        {
+          "path": "build-QICLean.Analysis.Order.SuperoperatorResolvent.log",
+          "bytes": 117,
+          "sha256": "036f2a0226f7a01bbe6cb247229b91eec13935fe46a510546ecdc8aeebe54718"
+        },
+        {
+          "path": "build-QICLean.Analysis.Projection.PosSemidefSupport.log",
+          "bytes": 370,
+          "sha256": "1ff3604b534532089d742097f6f137e30b4ec2916bd1dee030addb9752d7b6f4"
+        },
+        {
+          "path": "build-QICLean.Analysis.Resolvent.FunctionalCalculus.log",
+          "bytes": 1077,
+          "sha256": "97bbbc7df9450e6c4e1b486838398bde5f029bca19618d0d98d72b771a9932b8"
+        },
+        {
+          "path": "build-QICLean.Analysis.Real.ComplexSqrt.log",
+          "bytes": 276,
+          "sha256": "4ea29ac8d6d02938888216b840246adf70aca4dbe4960235587d11d71966197f"
+        },
+        {
+          "path": "build-QICLean.Analysis.Subspace.ViableSubspace.log",
+          "bytes": 479,
+          "sha256": "351b74ecabbfec6e5410c4e4fce2c7b12c9d7280cfa1af2e11f91d3aed9e55f2"
+        },
+        {
+          "path": "build-QICLean.Analysis.Support.MarginalSupport.log",
+          "bytes": 1291,
+          "sha256": "73403f2d8f2d3ec6550a651891ea861aab3a5ca98b1d076f3f6da16cebf11b6e"
+        },
+        {
+          "path": "build-QICLean.Channel.Basic.log",
+          "bytes": 808,
+          "sha256": "98eddde3cb796cabbcbcc0b878d83903d6fda6e9bda7538499fc372a239d8411"
+        },
+        {
+          "path": "build-QICLean.Channel.Convexity.IntegralJensen.log",
+          "bytes": 1317,
+          "sha256": "c04a6165d3d3c0254d770c0ae99e22cb871b6692ddcf555aaa90986eecde8061"
+        },
+        {
+          "path": "build-QICLean.Channel.Convexity.LiebConcavity.log",
+          "bytes": 1749,
+          "sha256": "672c252bbbbed755ccc7952ed8742525afe7b128c18e30034027ebdfdfd80498"
+        },
+        {
+          "path": "build-QICLean.Channel.Convexity.OperatorJensenAux.log",
+          "bytes": 1320,
+          "sha256": "6181eab6eb404206050806222b38d2613587afc06d9bfc92e6682d739931ae30"
+        },
+        {
+          "path": "build-QICLean.Channel.KrausMap.KrausCPTP.log",
+          "bytes": 1530,
+          "sha256": "d79b8aa0b2b0866664a0988fea3bc94b17b3e6cbaa87deaf6478a97e8e64368b"
+        },
+        {
+          "path": "build-QICLean.Channel.KrausMap.KrausRepresentation.log",
+          "bytes": 831,
+          "sha256": "2e4f4de7daea7df2c3ac55112251ee4bd3da9d99a2acee23b93bf5b60b0707b4"
+        },
+        {
+          "path": "build-QICLean.Channel.Schwarz.AndoLieb.log",
+          "bytes": 1742,
+          "sha256": "a09061043b91bfa63808ffde6ce8e381cc7d601f2360c0c4f84edfc394d2b73d"
+        },
+        {
+          "path": "build-QICLean.Channel.Twirl.ComplementaryWeylTwirl.log",
+          "bytes": 1538,
+          "sha256": "20fdbaf0a4f2e6d5110147b1dd6dcfec6049c862f176a0f8b12a0dd925a031b7"
+        },
+        {
+          "path": "build-QICLean.Channel.Twirl.WeylTwirl.log",
+          "bytes": 332,
+          "sha256": "ce12a45e365f6b4de16865652b84d7a311fac0bcf8644354b2fc8507ac1de931"
+        },
+        {
+          "path": "build-QICLean.Entropy.Classical.ProbabilityEntropy.log",
+          "bytes": 116,
+          "sha256": "8c3d3f85234aa4d09689e98823282d1607a03656cb75993e9f6745446c882463"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.KleinInequality.log",
+          "bytes": 1536,
+          "sha256": "b7e60902c6af344cd15092de0c27f999ff796e44aa3a9a4d256ad6cd8debed0a"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.LiebTraceExponential.log",
+          "bytes": 3254,
+          "sha256": "e2d67a19c0a759928bfd15a7f9bdf28752f2fbe1ee3cfc910fa648d959907f39"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.RelativeEntropyConvexity.log",
+          "bytes": 1978,
+          "sha256": "dc50dbd37fdf08278bd75de192648289647968505ed9c9b00b28da32e7c581fd"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.RelativeEntropyDataProcessing.log",
+          "bytes": 3263,
+          "sha256": "302a236aa8d7c5bae2bfb30727299980c21f1d8c19e2a58584f67456ad3a512e"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.RelativeEntropyUnitaryInvariance.log",
+          "bytes": 1553,
+          "sha256": "e37063eab97443f4092115d640019b55334b035de1d02a0cc6614b0e56287dfa"
+        },
+        {
+          "path": "build-QICLean.Entropy.Relative.ResolventIntegral.log",
+          "bytes": 1538,
+          "sha256": "e800732b34181d5d16b3e19148bd88f052f452965c1f91858454649367532896"
+        },
+        {
+          "path": "build-QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef.log",
+          "bytes": 3270,
+          "sha256": "a816f7c34094b7b225d3a61da9a397cdb86bfa525f58d3cd1090fed870fc420c"
+        },
+        {
+          "path": "build-QICLean.Entropy.VonNeumann.Entropy.log",
+          "bytes": 1530,
+          "sha256": "234e0e9bd6c3e06c791ea236da6ba2e3498f360b899443f8e79d1062a2cc866c"
+        },
+        {
+          "path": "build-QICLean.Init.Irreducible.log",
+          "bytes": 97,
+          "sha256": "d87d20c5dfab5379c84e61aca9e9988c914f8b4ce477ce68bd94ff75472f8229"
+        },
+        {
+          "path": "build-QICLean.Spectral.Eigenvalue.HermitianExtremalEigenvalues.log",
+          "bytes": 798,
+          "sha256": "99b52dfd82747e86e14103657639eda8b865e99a79e0ae2bd3475be6360f5843"
+        },
+        {
+          "path": "failed-command.json",
+          "bytes": 268,
+          "sha256": "111a36fca248001be7506b56c99cf27fab96206044ba78eee1970ec841d14f04"
+        },
+        {
+          "path": "failure.json",
+          "bytes": 267,
+          "sha256": "e037516b331b8fd4677fb18f90872939ae38abcf55d276b26e23508f2fcbd9ce"
+        },
+        {
+          "path": "progress.json",
+          "bytes": 53286,
+          "sha256": "7fb24381c33fa49c9f07fd01ece6b8360b2a3af75464a2ef4c013d25069ccd78"
+        }
+      ]
+    }
+  ]
+}

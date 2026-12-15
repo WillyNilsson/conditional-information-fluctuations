@@ -28,8 +28,8 @@
   {
     "path": "formal/EntropyFluctuation/SharpnessLimits.lean",
     "historical_sha256": "5d2af05461cd14a0e3ac4422795191ded935a162e69c9b233fb31339baf7087a",
-    "reason": "The first hosted Lean 4.35 runs reject the redundant all-goals combinator in reciprocal_parameters. Replace field_simp <;> ring with field_simp; ring inside the existing all_goals block. The theorem type, hypotheses, proof steps and strict warning/linter settings are unchanged. Hosted revalidation remains required.",
-    "normalized_sha256": "ae0d1451fd473e1da4a2766cdbfff0819e7bd73ac29669f0cce70d369958eb26"
+    "reason": "Lean 4.35 flags the redundant <;> after field_simp. The first hosted correction to a plain semicolon failed because field_simp already closes three conjunction goals. Keep unfold and field_simp inside the existing all_goals block, then apply all_goals ring separately to the remaining goals. The theorem type, hypotheses, arithmetic proof tactics and strict warning/linter settings are unchanged. Hosted revalidation remains required.",
+    "normalized_sha256": "1086a0851168ca65f2682a6cec829b7b631574eee50d2a2622f5924a586b43b2"
   },
   {
     "path": "formal/EntropyFluctuation/TensorIndex.lean",
