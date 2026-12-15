@@ -1,6 +1,10 @@
-import EntropyFluctuation.SharpnessEntropyGradient
-import EntropyFluctuation.SharpnessSubsystems
-import EntropyFluctuation.InformationGeometry
+module
+
+public import EntropyFluctuation.SharpnessEntropyGradient
+public import EntropyFluctuation.SharpnessSubsystems
+public import EntropyFluctuation.InformationGeometry
+
+@[expose] public section
 
 namespace EntropyFluctuation.EntropyGradient
 open Matrix Finset Filter ConditionalTraceMass
@@ -163,3 +167,5 @@ theorem active_entropy_constraint_faithful (e : ∀ s, n ≃ a s × b s)
 end Family
 end
 end EntropyFluctuation.EntropyGradient
+
+end -- Palomar public export section

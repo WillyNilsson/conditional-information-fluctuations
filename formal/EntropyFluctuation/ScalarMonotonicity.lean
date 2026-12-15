@@ -1,4 +1,8 @@
-import EntropyFluctuation.ScalarMoments
+module
+
+public import EntropyFluctuation.ScalarMoments
+
+@[expose] public section
 
 namespace EntropyFluctuation.Scalar
 noncomputable section
@@ -23,3 +27,5 @@ theorem exponentialCoefficient_monotone (t : ℝ) (ht : 0 ≤ t) :
 
 end
 end EntropyFluctuation.Scalar
+
+end -- Palomar public export section

@@ -1,6 +1,10 @@
-import EntropyFluctuation.SharpnessSubsystems
-import EntropyFluctuation.InformationWidth
-import QICLean.Analysis.FunctionalCalculus.CfcConjugation
+module
+
+public import EntropyFluctuation.SharpnessSubsystems
+public import EntropyFluctuation.InformationWidth
+public import QICLean.Analysis.FunctionalCalculus.CfcConjugation
+
+@[expose] public section
 
 /-! State-weighted geometry for arbitrary actual subsystem factorizations.
 The reduction and embedding maps here are the entrywise tensor maps, with
@@ -148,3 +152,5 @@ theorem subsystem_self_covariance_real (e : n ≃ a × b) {ρ : Matrix n n ℂ}
 
 end
 end EntropyFluctuation.EntropyGradient
+
+end -- Palomar public export section

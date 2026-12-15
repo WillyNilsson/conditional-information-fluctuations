@@ -1,12 +1,17 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 QICLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: QICLean contributors
 -/
-import QICLean.Entropy.Relative.KleinInequality
-import QICLean.Entropy.Relative.ResolventIntegral
-import QICLean.Entropy.Relative.RelativeEntropyDataProcessing
-import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+public import QICLean.Entropy.Relative.KleinInequality
+public import QICLean.Entropy.Relative.ResolventIntegral
+public import QICLean.Entropy.Relative.RelativeEntropyDataProcessing
+public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+
+@[expose] public section
 
 /-!
 # Lieb's concavity theorem for the trace exponential
@@ -211,3 +216,5 @@ theorem concaveOn_re_trace_exp_add_log {H : Matrix n n ℂ} (hH : H.IsHermitian)
   rw [heq₁, heq₂] at hlinH
   simp only [smul_eq_mul] at hjoint ⊢
   linarith
+
+end -- Palomar public export section

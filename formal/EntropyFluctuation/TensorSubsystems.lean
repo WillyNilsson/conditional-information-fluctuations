@@ -1,5 +1,9 @@
-import EntropyFluctuation.SharpnessSubsystems
-import EntropyFluctuation.TensorIndex
+module
+
+public import EntropyFluctuation.SharpnessSubsystems
+public import EntropyFluctuation.TensorIndex
+
+@[expose] public section
 
 /-! Exact finite-sum naturality and composition of actual subsystem
 reductions and embeddings. These lemmas carry the canonical tensor index
@@ -70,3 +74,5 @@ theorem embed_reindex [DecidableEq b] (u : m ≃ n) (e : n ≃ a × b) (M : Matr
 end Reindex
 end
 end EntropyFluctuation.TensorSubsystems
+
+end -- Palomar public export section

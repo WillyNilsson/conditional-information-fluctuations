@@ -1,4 +1,8 @@
-import EntropyFluctuation.SharpScalar
+module
+
+public import EntropyFluctuation.SharpScalar
+
+@[expose] public section
 
 /-! Positive exponential moments with a subnormalized exponential law.
 The pointwise comparison is adapted from InformationUnification/SharpScalar.lean
@@ -102,3 +106,5 @@ theorem sharp_positive_exponential_moment_bound {I : Type*} [Fintype I]
 
 end
 end EntropyFluctuation.Scalar
+
+end -- Palomar public export section

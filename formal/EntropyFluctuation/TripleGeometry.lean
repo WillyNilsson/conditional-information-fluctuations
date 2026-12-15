@@ -1,5 +1,9 @@
-import EntropyFluctuation.TensorVectorTransport
-import EntropyFluctuation.MarginalGeometry
+module
+
+public import EntropyFluctuation.TensorVectorTransport
+public import EntropyFluctuation.MarginalGeometry
+
+@[expose] public section
 
 /-! Concrete tripartite information geometry on arbitrary finite basis types,
 transported exactly to the Fin-indexed quantum theorem. -/
@@ -139,3 +143,5 @@ theorem fin_triple_vector_defect {ρ : Matrix (A × B × C) (A × B × C) ℂ}
 
 end
 end EntropyFluctuation.EntropyGradient
+
+end -- Palomar public export section

@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-14T22:58:58.084120+00:00",
+  "candidate_head": "d68f0db7a382e71784a2552609096bf97a731ee9",
+  "candidate_files": {
+    "formal/comparator.json": {
+      "sha256": "627a08bee5baf0b9b0e22d72acb73c3c932d25f789436cfdc3d441bdf726a303",
+      "bytes": 1136
+    },
+    "formal/ConditionalFluctuationsChallenge.lean": {
+      "sha256": "c955a6a6fcbd67600f63f9e50e6b0ac248c83c730b262dcb724cb6f5a21f1dfb",
+      "bytes": 4752
+    },
+    "formal/ConditionalFluctuationsSolution.lean": {
+      "sha256": "81eb6da3f44f6f192565dd927bd12f821f450c21603cc2669edc8d39c4d2064b",
+      "bytes": 7247
+    },
+    "formal/formalization.yaml": {
+      "sha256": "30ff2e737235052c05eadb68fd1a174bf0920ccfa5b59a6f73d02f1f68df99f2",
+      "bytes": 4545
+    },
+    "formal/verify_palomar_port.py": {
+      "sha256": "d86184d254f552820a4ab812d8a4ec318cf1a28f381a9ac99c459dee49cdb1b7",
+      "bytes": 14560
+    }
+  },
+  "source_scope": "Read-only file snapshot during active compatibility iteration; this does not assert that the whole checkout was frozen."
+}

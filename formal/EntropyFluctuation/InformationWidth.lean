@@ -1,7 +1,11 @@
-import EntropyFluctuation.InformationGeometry
-import EntropyFluctuation.EigenvalueBounds
-import EntropyFluctuation.Popoviciu
-import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Order
+module
+
+public import EntropyFluctuation.InformationGeometry
+public import EntropyFluctuation.EigenvalueBounds
+public import EntropyFluctuation.Popoviciu
+public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Order
+
+@[expose] public section
 
 /-! Spectral width controls the norm of the actual centered information vector. -/
 namespace EntropyFluctuation.Quantum
@@ -72,3 +76,5 @@ theorem selfInformationVector_norm_le_condition [Nonempty n] {œÅ : Matrix n n ‚Ñ
 
 end
 end EntropyFluctuation.Quantum
+
+end -- Palomar public export section

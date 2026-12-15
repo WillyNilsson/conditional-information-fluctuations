@@ -1,5 +1,9 @@
-import Mathlib.Logic.Equiv.Prod
-import Mathlib.Data.Fintype.Pi
+module
+
+public import Mathlib.Logic.Equiv.Prod
+public import Mathlib.Data.Fintype.Pi
+
+@[expose] public section
 
 /-! Canonical tensor-basis factorizations for arbitrary finite subsystems.
 All coherence equalities are proved for the actual dependent-product basis;
@@ -30,9 +34,9 @@ def nestedSplit (p q : Sites → Prop) (hpq : ∀ i, p i → q i) :
   right_inv z := by
     apply Prod.ext
     · funext i
-      simp only [dif_pos i.2]
+      simp only [dite_eq_left i.2]
     · funext i
-      simp only [dif_neg i.2.2]
+      simp only [dite_eq_right i.2.2]
 
 /-- The complement of a smaller subsystem splits into the intervening
 region and the complement of the larger subsystem. -/
@@ -49,9 +53,9 @@ def outsideSplit (p q : Sites → Prop) (hpq : ∀ i, p i → q i) :
   right_inv z := by
     apply Prod.ext
     · funext i
-      simp only [dif_pos i.2.1]
+      simp only [dite_eq_left i.2.1]
     · funext i
-      simp only [dif_neg i.2]
+      simp only [dite_eq_right i.2]
 
 /-- Canonical nested tensor decompositions agree exactly, including their
 complement coordinates. This is the finite-index identity underlying
@@ -81,8 +85,8 @@ def cutXSplit (p q : Sites → Prop) :
   left_inv z := by funext i; dsimp; split <;> rfl
   right_inv z := by
     apply Prod.ext
-    · funext i; simp only [dif_neg i.2.2]
-    · funext i; simp only [dif_pos i.2.2]
+    · funext i; simp only [dite_eq_right i.2.2]
+    · funext i; simp only [dite_eq_left i.2.2]
 
 /-- The second cut splits into its intersection and its exclusive region. -/
 def cutYSplit (p q : Sites → Prop) :
@@ -92,8 +96,8 @@ def cutYSplit (p q : Sites → Prop) :
   left_inv z := by funext i; dsimp; split <;> rfl
   right_inv z := by
     apply Prod.ext
-    · funext i; simp only [dif_pos i.2.1]
-    · funext i; simp only [dif_neg i.2.2]
+    · funext i; simp only [dite_eq_left i.2.1]
+    · funext i; simp only [dite_eq_right i.2.2]
 
 /-- The union has its actual three-region tensor-product basis. -/
 def unionSplit (p q : Sites → Prop) :
@@ -113,10 +117,10 @@ def unionSplit (p q : Sites → Prop) :
     · rfl
   right_inv z := by
     apply Prod.ext
-    · funext i; simp only [dif_pos i.2.1, dif_neg i.2.2]
+    · funext i; simp only [dite_eq_left i.2.1, dite_eq_right i.2.2]
     · apply Prod.ext
-      · funext i; simp only [dif_pos i.2.1, dif_pos i.2.2]
-      · funext i; simp only [dif_neg i.2.2]
+      · funext i; simp only [dite_eq_left i.2.1, dite_eq_left i.2.2]
+      · funext i; simp only [dite_eq_right i.2.2]
 
 /-- The complement of X consists of the Y-exclusive region and the outside. -/
 def complementXSplit (p q : Sites → Prop) :
@@ -129,10 +133,10 @@ def complementXSplit (p q : Sites → Prop) :
   left_inv z := by funext i; dsimp; split <;> rfl
   right_inv z := by
     apply Prod.ext
-    · funext i; simp only [dif_pos i.2.1]
+    · funext i; simp only [dite_eq_left i.2.1]
     · funext i
       have hq : ¬q i.1 := fun h => i.2 (Or.inr h)
-      simp only [dif_neg hq]
+      simp only [dite_eq_right hq]
 
 /-- The complement of Y consists of the X-exclusive region and the outside. -/
 def complementYSplit (p q : Sites → Prop) :
@@ -145,10 +149,10 @@ def complementYSplit (p q : Sites → Prop) :
   left_inv z := by funext i; dsimp; split <;> rfl
   right_inv z := by
     apply Prod.ext
-    · funext i; simp only [dif_pos i.2.1]
+    · funext i; simp only [dite_eq_left i.2.1]
     · funext i
       have hp : ¬p i.1 := fun h => i.2 (Or.inl h)
-      simp only [dif_neg hp]
+      simp only [dite_eq_right hp]
 
 /-- The complement of the intersection consists of the two exclusive
 regions and the outside. -/
@@ -170,13 +174,13 @@ def complementISplit (p q : Sites → Prop) :
     · split <;> rfl
   right_inv z := by
     apply Prod.ext
-    · funext i; simp only [dif_pos i.2.1]
+    · funext i; simp only [dite_eq_left i.2.1]
     · apply Prod.ext
-      · funext i; simp only [dif_neg i.2.2, dif_pos i.2.1]
+      · funext i; simp only [dite_eq_right i.2.2, dite_eq_left i.2.1]
       · funext i
         have hp : ¬p i.1 := fun h => i.2 (Or.inl h)
         have hq : ¬q i.1 := fun h => i.2 (Or.inr h)
-        simp only [dif_neg hp, dif_neg hq]
+        simp only [dite_eq_right hp, dite_eq_right hq]
 
 /-- The canonical four-region basis of a pair of cuts in the full system. -/
 def fourRegions (p q : Sites → Prop) :
@@ -191,15 +195,15 @@ def fourRegions (p q : Sites → Prop) :
   left_inv z := by funext i; dsimp; split <;> split <;> rfl
   right_inv z := by
     apply Prod.ext
-    · funext i; simp only [dif_pos i.2.1, dif_neg i.2.2]
+    · funext i; simp only [dite_eq_left i.2.1, dite_eq_right i.2.2]
     · apply Prod.ext
-      · funext i; simp only [dif_pos i.2.1, dif_pos i.2.2]
+      · funext i; simp only [dite_eq_left i.2.1, dite_eq_left i.2.2]
       · apply Prod.ext
-        · funext i; simp only [dif_neg i.2.2, dif_pos i.2.1]
+        · funext i; simp only [dite_eq_right i.2.2, dite_eq_left i.2.1]
         · funext i
           have hp : ¬p i.1 := fun h => i.2 (Or.inl h)
           have hq : ¬q i.1 := fun h => i.2 (Or.inr h)
-          simp only [dif_neg hp, dif_neg hq]
+          simp only [dite_eq_right hp, dite_eq_right hq]
 
 /-- Swapping the first two factors in a right-associated triple. -/
 def swapFirstTwo (A B C : Type*) : A × B × C ≃ B × A × C where
@@ -250,3 +254,5 @@ theorem union_coherence (p q : Sites → Prop) :
 
 end
 end EntropyFluctuation.TensorIndex
+
+end -- Palomar public export section

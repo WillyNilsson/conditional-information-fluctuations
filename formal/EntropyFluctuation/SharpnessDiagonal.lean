@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.Analysis.CStarAlgebra.Matrix
-import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
+module
+
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
+
+@[expose] public section
 
 namespace EntropyFluctuation.Sharpness
 open Matrix Finset
@@ -80,3 +84,5 @@ theorem log_real_diagonal (d : n → ℝ) :
 
 end
 end EntropyFluctuation.Sharpness
+
+end -- Palomar public export section

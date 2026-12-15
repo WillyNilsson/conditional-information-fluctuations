@@ -1,5 +1,9 @@
-import EntropyFluctuation.SharpnessConditionalFamily
-import QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef
+module
+
+public import EntropyFluctuation.SharpnessConditionalFamily
+public import QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef
+
+@[expose] public section
 
 /-!
 # Singular strong-subadditivity saturation and actual information vectors
@@ -60,3 +64,5 @@ theorem conditional_moments_zero_posSemidef {ρ : MatABC dA dB dC}
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

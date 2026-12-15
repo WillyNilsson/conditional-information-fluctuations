@@ -1,14 +1,19 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: TNLean contributors
 -/
-import QICLean.Analysis.FunctionalCalculus.TraceCFC
-import Mathlib.Analysis.Convex.Jensen
-import Mathlib.Analysis.Matrix.PosDef
-import Mathlib.Analysis.Convex.SpecificFunctions.Basic
-import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
-import QICLean.Analysis.Projection.PosSemidefSupport
+public import QICLean.Analysis.FunctionalCalculus.TraceCFC
+public import Mathlib.Analysis.Convex.Jensen
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
+public import QICLean.Analysis.Projection.PosSemidefSupport
+
+@[expose] public section
 
 /-!
 # Spectral formulas for vector quadratic forms
@@ -346,3 +351,5 @@ end Matrix.PosSemidef
 end
 
 end LogJensen
+
+end -- Palomar public export section

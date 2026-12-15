@@ -1,5 +1,9 @@
-import EntropyFluctuation.MatrixSpectrum
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import EntropyFluctuation.MatrixSpectrum
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-! Concrete information vectors in finite-dimensional Hilbert--Schmidt space. -/
 namespace EntropyFluctuation.Quantum
@@ -61,3 +65,5 @@ theorem hsVector_eq_zero_iff (M : Matrix n n ℂ) : hsVector M = 0 ↔ M = 0 := 
 
 end
 end EntropyFluctuation.Quantum
+
+end -- Palomar public export section

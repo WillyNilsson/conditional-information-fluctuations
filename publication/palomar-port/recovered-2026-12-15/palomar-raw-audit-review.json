@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "reviewed_at_utc": "2026-12-15T00:02:01.224689+00:00",
+  "scope": "Read-only code review of the new raw private-body audit and verifier guards. No compilation or new proof replay performed by this review.",
+  "reviewer": "/root/number_field_audit",
+  "source_hashes": {
+    "formal/ConditionalFluctuationsRawAudit.lean": "b5f55cd4e271e518837e73323a7a5c1c5f2c79a5058bcd85e2513fd5ad227a43",
+    "formal/ConditionalFluctuationsAudit.lean": "3b8e87ee7b7f380787970575064cfeee96a77a42114e78cc0d92b616e49fb6f8",
+    "formal/verify_palomar_port.py": "67f9991e45d06048e9dbc83b877a8ed1eab6c86bf38d4495818f6617430335d9",
+    "formal/comparator.json": "c16643bdaa0368cb6f45b6338b14133036175e14852ec93e8f6aa8926e326255",
+    "formal/verify_evidence.py": "00a9fe333782ef1b5076086809e8054360bda374a53fd1527da15bd618f26f1a"
+  },
+  "decision": "The raw-body traversal and current fixed-definition guard are suitable supplemental checks for this exact proof closure, subject to completed compilation, audit output, fresh replay and official full Palomar workflow. Correct the stale-pass failure path before freezing authoritative receipts.",
+  "positive_findings": [
+    "importModules loads ConditionalFluctuationsPort explicitly at OLeanLevel.private; env.checked.get.find? accesses raw stored declarations rather than the exported axiom summary.",
+    "Root names come from every EntropyFluctuation/QICLean module plus Solution and Port. A direct Challenge import in the proof closure fails.",
+    "All Expr constructors are handled, including projection parent names and literal Nat/String types. Types plus def/theorem/opaque values are traversed. Inductive mutual members, constructors, recursor rules and rule RHS are included.",
+    "One global graph visited set eliminates per-root incomplete-cache cycle omissions. Missing constants and free/metavariable expressions fail rather than being skipped.",
+    "Unsafe and partial declarations are traversed and counted, not ignored. The tool does not claim to prohibit them; permitted axiom union is enforced.",
+    "Python requires one raw summary and one successful sentinel, checks the exact module-set equality against the exhaustive source closure, checks root cardinality and all six selected plus61 historical declaration roots, and prohibits nonstandard reachable axioms.",
+    "definition_names=[] disallows fillable matrix/marginal/coefficient holes. The currently selected six names are the intended conditional-information bounds and sharpness theorems.",
+    "The metadata-based collectAxioms audit is explicitly labeled exported/metadata scope and separate from the raw private-body walk.",
+    "Frozen input hashes, clean dependency revisions, object hashes before/after replay and subprocess zero statuses guard the final success record."
+  ],
+  "findings": [
+    {
+      "id": "PORT-AUDIT-1",
+      "severity": "medium_receipt_hygiene",
+      "path": "formal/verify_palomar_port.py",
+      "finding": "main calls structure() before deleting verification.json. If a later verify invocation fails structural validation, a previous passing verification.json remains while failure.json is written. The process fails correctly, but a consumer inspecting only the old pass file may misread current status.",
+      "recommendation": "For mode=verify, archive/clear current status markers before structure(); also invalidate a current pass in the verify exception path. Preserve old attempts separately.",
+      "status": "Sent to conditional_port; no edits by reviewer."
+    },
+    {
+      "id": "PORT-AUDIT-2",
+      "severity": "minor_documentation",
+      "path": "publication/palomar-port/README.md",
+      "finding": "The inventory still says116 regular files; adding ConditionalFluctuationsRawAudit makes117 while the113-module proof closure excludes the independent Challenge/audit programs.",
+      "recommendation": "Regenerate structure-check and update README before source freeze.",
+      "status": "Sent to conditional_port."
+    }
+  ],
+  "scope_limits": [
+    "Static imports parser is deliberately limited to the currently used ASCII Lean header syntax. Unknown/missing authored imports are cross-checked against complete source inventory and raw module-set equality; it is not a general Lean parser or adversarial parser proof.",
+    "The verifier checks six selected theorem names by count, not a hardcoded exact identity list. The current comparator contains the intended exact six names; final source/hash review remains required if that list changes.",
+    "The local build invokes ordinary Lake targets and may reuse matching incremental outputs. Clean hosted checkout plus exact cache/dependency policy supplies the strongest source-to-object provenance; do not describe an arbitrary incremental local run as a forced full rebuild.",
+    "The raw scanner trusts Lean runtime, private ConstantInfo representation and its own unverified executable. It supplements Lean fresh replay and the mandatory official Comparator/con-ron/NanoDa workflow; it does not replace them.",
+    "The old Lean4.33.1 certXiv evidence cannot certify this4.35.0 source edition.",
+    "No claim that a private-body audit result already passed: the owner compilation/run was still in progress at review."
+  ]
+}

@@ -1,6 +1,10 @@
-import EntropyFluctuation.CanonicalTensorFactors
-import EntropyFluctuation.SubsystemObservables
-import EntropyFluctuation.TripleGeometry
+module
+
+public import EntropyFluctuation.CanonicalTensorFactors
+public import EntropyFluctuation.SubsystemObservables
+public import EntropyFluctuation.TripleGeometry
+
+@[expose] public section
 
 /-! One canonical information-vector field for all subsystems of one actual
 finite tensor-product state. Pairwise identities are proved from coordinate
@@ -219,3 +223,5 @@ theorem real_covariance_trace (p q : Sites → Prop)
 
 end
 end EntropyFluctuation.CanonicalCuts
+
+end -- Palomar public export section

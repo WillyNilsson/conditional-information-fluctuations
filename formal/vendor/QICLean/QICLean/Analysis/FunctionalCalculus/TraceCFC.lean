@@ -1,12 +1,17 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: TNLean contributors
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
-import Mathlib.Analysis.CStarAlgebra.Matrix
-import Mathlib.MeasureTheory.SpecificCodomains.Pi
+public import QICLean.Init.Irreducible
+public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+public import Mathlib.MeasureTheory.SpecificCodomains.Pi
+
+@[expose] public section
 
 /-!
 # Trace of the continuous functional calculus on a Hermitian matrix
@@ -216,3 +221,5 @@ end Matrix.IsHermitian
 end
 
 end MatrixCFCIntegral
+
+end -- Palomar public export section

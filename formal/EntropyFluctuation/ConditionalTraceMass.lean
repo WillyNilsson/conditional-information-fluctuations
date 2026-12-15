@@ -1,6 +1,10 @@
-import EntropyFluctuation.ConditionalTracePairing
-import QICLean.Entropy.Relative.LiebTraceExponential
-import QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef
+module
+
+public import EntropyFluctuation.ConditionalTracePairing
+public import QICLean.Entropy.Relative.LiebTraceExponential
+public import QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef
+
+@[expose] public section
 
 /-!
 # Subnormalization of the exponential conditional reference
@@ -100,3 +104,5 @@ theorem conditionalReference_trace_le_one {ρ : MatABC dA dB dC}
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

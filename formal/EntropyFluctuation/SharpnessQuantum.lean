@@ -1,7 +1,11 @@
-import EntropyFluctuation.SharpnessSpectrum
-import EntropyFluctuation.SharpnessMoments
-import EntropyFluctuation.ConditionalBounds
-import EntropyFluctuation.EigenvalueBounds
+module
+
+public import EntropyFluctuation.SharpnessSpectrum
+public import EntropyFluctuation.SharpnessMoments
+public import EntropyFluctuation.ConditionalBounds
+public import EntropyFluctuation.EigenvalueBounds
+
+@[expose] public section
 
 namespace EntropyFluctuation.Sharpness
 open Matrix Finset ConditionalTraceMass
@@ -152,3 +156,5 @@ theorem exists_quantum_positiveMoment_violation (b t c : ℝ) (hb : 0 < b)
 
 end
 end EntropyFluctuation.Sharpness
+
+end -- Palomar public export section

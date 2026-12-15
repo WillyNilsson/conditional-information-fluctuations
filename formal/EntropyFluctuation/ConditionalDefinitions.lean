@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.Analysis.CStarAlgebra.Matrix
-import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
+module
+
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
+
+@[expose] public section
 
 /-! Actual tripartite marginals and tensor embeddings. These entrywise
 conventions are definitionally identical to the QICLean partial traces used
@@ -244,3 +248,5 @@ theorem conditionalLog_hermitian (ρ : MatABC dA dB dC) :
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

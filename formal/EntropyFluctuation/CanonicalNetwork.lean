@@ -1,5 +1,9 @@
-import EntropyFluctuation.CanonicalCutField
-import EntropyFluctuation.ImaginaryCovariance
+module
+
+public import EntropyFluctuation.CanonicalCutField
+public import EntropyFluctuation.ImaginaryCovariance
+
+@[expose] public section
 
 /-! End-to-end physical cut-lattice rigidity. The vectors and entropies are
 constructed from one density matrix on an actual finite product basis, and
@@ -95,3 +99,5 @@ theorem physical_imaginary_covariance (cuts : LatticeHom L (Finset Sites))
 
 end
 end EntropyFluctuation.CanonicalCuts
+
+end -- Palomar public export section

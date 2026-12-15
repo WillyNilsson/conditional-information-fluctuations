@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-14T22:13:12Z",
+  "sources": [
+    {
+      "id": "contributing",
+      "repository": "PalomarRegistry/PalomarPolicy",
+      "commit": "948d98a183daabdf3936c9524d3900ebe896d790",
+      "path": "CONTRIBUTING.md",
+      "git_blob_sha": "d37a810c7f111d2131674198ed1de9e428151bec",
+      "url": "https://github.com/PalomarRegistry/PalomarPolicy/blob/948d98a183daabdf3936c9524d3900ebe896d790/CONTRIBUTING.md"
+    },
+    {
+      "id": "specification",
+      "repository": "PalomarRegistry/PalomarPolicy",
+      "commit": "948d98a183daabdf3936c9524d3900ebe896d790",
+      "path": "docs/specification.md",
+      "git_blob_sha": "046ca076ebe3431b811aaa27d55e465312d1cd59",
+      "url": "https://github.com/PalomarRegistry/PalomarPolicy/blob/948d98a183daabdf3936c9524d3900ebe896d790/docs/specification.md"
+    },
+    {
+      "id": "toolchains",
+      "repository": "PalomarRegistry/PalomarSubmission",
+      "commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+      "path": "toolchains.json",
+      "git_blob_sha": "9022506963e460170c7f90c3547e85e0891753c0",
+      "url": "https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/toolchains.json"
+    },
+    {
+      "id": "pipeline-readme",
+      "repository": "PalomarRegistry/PalomarSubmission",
+      "commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+      "path": "README.md",
+      "git_blob_sha": "f5694e3feaa5aa31a5a68bda4c3c1378fb4a9969",
+      "url": "https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/README.md"
+    },
+    {
+      "id": "submission-workflow",
+      "repository": "PalomarRegistry/PalomarSubmission",
+      "commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+      "path": ".github/workflows/submission.yml",
+      "git_blob_sha": "8469b00e587212798a271640439a41ca333253f1",
+      "url": "https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/.github/workflows/submission.yml"
+    },
+    {
+      "id": "mathlib-toolchain",
+      "repository": "leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "path": "lean-toolchain",
+      "git_blob_sha": "a6aff065db2882c535684f8c5bcd4f16e9a23915",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/lean-toolchain"
+    },
+    {
+      "id": "metadata-readme",
+      "repository": "mathlib-initiative/formalization.yaml",
+      "commit": "99c678e569c7c4c0772db297c5ddd5e4c9b6322e",
+      "path": "README.md",
+      "git_blob_sha": "5c82959790c20ddd585aba462bfd1c3fae26f009",
+      "url": "https://github.com/mathlib-initiative/formalization.yaml/blob/99c678e569c7c4c0772db297c5ddd5e4c9b6322e/README.md"
+    },
+    {
+      "id": "verso-toolchains",
+      "repository": "PalomarRegistry/PalomarSubmission",
+      "commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+      "path": "verso-toolchains.json",
+      "git_blob_sha": "690e563310fd146848b1d00541637b0bc375186e",
+      "url": "https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/verso-toolchains.json"
+    },
+    {
+      "id": "checker-revisions",
+      "repository": "PalomarRegistry/PalomarSubmission",
+      "commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+      "path": "checker-revisions.json",
+      "git_blob_sha": "122d843a987b46b50374a657f1b035d4697582a6",
+      "url": "https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/checker-revisions.json"
+    },
+    {
+      "id": "allowed-challenge-repositories",
+      "repository": "PalomarRegistry/PalomarSubmission",
+      "commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+      "path": "allowed-challenge-repositories.json",
+      "git_blob_sha": "2efc59dfdbb4331b624a71cd43fda07bdf72ca63",
+      "url": "https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/allowed-challenge-repositories.json"
+    },
+    {
+      "id": "formalization-profile",
+      "repository": "PalomarRegistry/PalomarSubmission",
+      "commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+      "path": "formalization-profile.json",
+      "git_blob_sha": "bd6ce3024a9606c2d14350621ba58434257d5b03",
+      "url": "https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/formalization-profile.json"
+    },
+    {
+      "id": "verification-profile",
+      "repository": "PalomarRegistry/PalomarSubmission",
+      "commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+      "path": "verification-profile.json",
+      "git_blob_sha": "20121dc0578f15d6808efab333377ba2c8421bba",
+      "url": "https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/verification-profile.json"
+    }
+  ]
+}
+

@@ -1,5 +1,9 @@
-import EntropyFluctuation.ConditionalInformation
-import EntropyFluctuation.ScalarMonotonicity
+module
+
+public import EntropyFluctuation.ConditionalInformation
+public import EntropyFluctuation.ScalarMonotonicity
+
+@[expose] public section
 
 /-! The optimal coefficients also apply when the spectral width is bounded
 by a prescribed resource budget, as stated in the manuscript. -/
@@ -37,3 +41,5 @@ theorem conditional_petz_moment_of_width_le {ρ : MatABC dA dB dC}
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

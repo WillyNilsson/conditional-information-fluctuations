@@ -1,0 +1,7 @@
+{
+  "at_utc": "2026-12-14T22:13:25.190703+00:00",
+  "owned_runtime": "/tmp/conditional-palomar-72283e91a400",
+  "reason": "After completed download and SIGKILL, reclaim only own reproducible archives and C source outputs; proof and IR objects retained.",
+  "removed_count": 6211,
+  "removed_bytes": 425457384
+}

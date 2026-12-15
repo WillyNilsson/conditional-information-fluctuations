@@ -1,5 +1,9 @@
-import EntropyFluctuation.HilbertSchmidt
-import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
+module
+
+public import EntropyFluctuation.HilbertSchmidt
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
+
+@[expose] public section
 
 /-! Concrete covariance geometry of matrix observables. -/
 namespace EntropyFluctuation.Quantum
@@ -84,3 +88,5 @@ theorem self_information_covariance_real {ρ L : Matrix n n ℂ}
 
 end
 end EntropyFluctuation.Quantum
+
+end -- Palomar public export section

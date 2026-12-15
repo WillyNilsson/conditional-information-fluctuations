@@ -1,5 +1,9 @@
-import EntropyFluctuation.Sharpness
-import EntropyFluctuation.SharpnessAnalytic
+module
+
+public import EntropyFluctuation.Sharpness
+public import EntropyFluctuation.SharpnessAnalytic
+
+@[expose] public section
 
 namespace EntropyFluctuation.Sharpness
 open Filter
@@ -191,3 +195,5 @@ theorem variance_ratio_limit_exp (b : ℝ) (hb : 0 < b) :
 
 end
 end EntropyFluctuation.Sharpness
+
+end -- Palomar public export section

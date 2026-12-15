@@ -1,8 +1,13 @@
-import EntropyFluctuation.CovarianceTail
-import EntropyFluctuation.FiniteCoupling
-import Mathlib.Probability.Distributions.Gaussian.Multivariate
-import Mathlib.MeasureTheory.Measure.Real
-import Mathlib.Tactic.FunProp
+module
+
+public import EntropyFluctuation.CovarianceTail
+public import EntropyFluctuation.FiniteCoupling
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.Distributions.Gaussian.Fernique
+public import Mathlib.MeasureTheory.Measure.Real
+public import Mathlib.Tactic.FunProp
+
+@[expose] public section
 
 /-! An actual finite-dimensional isonormal Gaussian coupling, with its
 Chernoff estimate, finite union bound, and shifted minimum-event comparison.
@@ -64,7 +69,12 @@ theorem family_law_in_subspace {κ : Type*} [Fintype κ]
 /-- Its moment-generating function is the actual Gaussian MGF. -/
 theorem isonormal_mgf (v : E) (t : ℝ) :
     mgf (isonormal v) (stdGaussian E) t = Real.exp (‖v‖ ^ 2 * t ^ 2 / 2) := by
-  rw [mgf_gaussianReal (isonormal_law v)]
+  have hLaw : HasLaw (isonormal v) (gaussianReal 0 (‖v‖ ^ 2).toNNReal)
+      (stdGaussian E) := {
+    aemeasurable := by unfold isonormal; fun_prop
+    map_eq := isonormal_law v
+  }
+  rw [mgf_gaussianReal hLaw]
   simp only [zero_mul, zero_add, Real.coe_toNNReal _ (sq_nonneg _)]
 
 /-- Exponential integrability needed for the Chernoff argument. -/
@@ -218,3 +228,5 @@ end Lattice
 
 end
 end EntropyFluctuation.GaussianCoupling
+
+end -- Palomar public export section

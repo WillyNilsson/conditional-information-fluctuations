@@ -1,0 +1,11 @@
+[
+  {
+    "path": "formal/ConditionalFluctuationsSolution.lean",
+    "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+    "alias_replacements": {
+      "if_pos": 1,
+      "if_neg": 1
+    },
+    "normalized_sha256": null
+  }
+]

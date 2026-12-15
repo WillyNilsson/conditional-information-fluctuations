@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "observed_utc": "2026-12-14T22:25:41Z",
+  "repository": "WillyNilsson/conditional-information-fluctuations",
+  "base_commit": "48c7d9b547d6457355599e21167b38c0153d98e4",
+  "candidate_commit": null,
+  "identity_basis": "Uncommitted working-source review: exact file hashes are authoritative; base commit alone does not identify this adapter.",
+  "files": [
+    {
+      "path": "formal/verify_palomar_port.py",
+      "bytes": 14273,
+      "sha256": "f2bbd2a7d80772e881ecc3826bec222145124f6500df97d0feffae8492f7a8f2"
+    },
+    {
+      "path": "formal/ConditionalFluctuationsAudit.lean",
+      "bytes": 1922,
+      "sha256": "aa60331a75c6b272eb992b1bacab87a53a95ee97dae7e5dbf9a19c9a8c72584f"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "bytes": 3283,
+      "sha256": "6291c32f0d9584a6eabbed90fa97f17ec278b12450bbe002bda6ac18febc7c64"
+    },
+    {
+      "path": ".github/workflows/palomar-port.yml",
+      "bytes": 901,
+      "sha256": "920cdfd24589647ed26caf6dbc0dc33739ad070f829dfc35b1643197a9e924e9"
+    },
+    {
+      "path": "formal/formalization.yaml",
+      "bytes": 4545,
+      "sha256": "30ff2e737235052c05eadb68fd1a174bf0920ccfa5b59a6f73d02f1f68df99f2"
+    },
+    {
+      "path": "formal/comparator.json",
+      "bytes": 1136,
+      "sha256": "627a08bee5baf0b9b0e22d72acb73c3c932d25f789436cfdc3d441bdf726a303"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1129,
+      "sha256": "b5f227a4a07df63bfe50e04d72a680a8ceffb18040759e4a302c1e2c73fa7602"
+    },
+    {
+      "path": "formal/vendor/QICLean/PALOMAR_PORT_NOTES.md",
+      "bytes": 1387,
+      "sha256": "cc5b0ba6a57ff02c5eff011130d280a7b2b1b1045e0b4dc7262955c5b054a086"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 231,
+      "sha256": "35d6a4a8c6e6eaa3f74d8c0e4a1cd244bee8db0f789b04398de990ebf8af2932"
+    },
+    {
+      "path": "formal/lakefile.toml",
+      "bytes": 563,
+      "sha256": "4a907931c7bcf1614f1f356eead75e9ceb54b0ab4779837c164a8df968593750"
+    },
+    {
+      "path": "formal/lake-manifest.json",
+      "bytes": 3763,
+      "sha256": "7ef5cb0f79fd686f5d34ca2f679da573d3db05fc68cb552e565a1715138d7835"
+    },
+    {
+      "path": "formal/lean-toolchain",
+      "bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "path": "formal/vendor/QICLean/lakefile.toml",
+      "bytes": 321,
+      "sha256": "eeb5395e0ebdb80aa5688427d9aa26f57441b692cc56f1dc920c03c2fa715216"
+    },
+    {
+      "path": "formal/vendor/QICLean/lean-toolchain",
+      "bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "path": "formal/vendor/QICLean/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "formal/vendor/QICLean/upstream-sources.json",
+      "bytes": 14301,
+      "sha256": "9f66a1c385b9d54699eddea87022c529fe330c87aa7709298030a3f259eb55f3"
+    },
+    {
+      "path": "formal/vendor/QICLean/compatibility.patch",
+      "bytes": 41426,
+      "sha256": "8879a1c72a2aa02979595ef7a720cbf0994bbe46d6a84139ce5011fc407ce628"
+    },
+    {
+      "path": "formal/vendor/QICLean/PORT_NOTES.md",
+      "bytes": 6825,
+      "sha256": "c915b79d20affb736e40cc6cdd37c8afdc358cdb2974d8fb9ad9322a71af6e19"
+    },
+    {
+      "path": "formal/CLAIMS.json",
+      "bytes": 9078,
+      "sha256": "bc2f43dd37a5b5aa5468550a019260c5e3dc23b5fe030dfe22b795f0745b801a"
+    },
+    {
+      "path": "formal/ConditionalFluctuationsPort.lean",
+      "bytes": 109,
+      "sha256": "a1ce2d5adeb6e441e62ff3418cb23fb0644c272227ea89248aed9060908599fd"
+    },
+    {
+      "path": "formal/verify_evidence.py",
+      "bytes": 16001,
+      "sha256": "00a9fe333782ef1b5076086809e8054360bda374a53fd1527da15bd618f26f1a"
+    },
+    {
+      "path": "publication/palomar-port/source-baseline.json",
+      "bytes": 37689,
+      "sha256": "02c4417bf2dc43adea0522966fa6780bac206f8ac227314d2e5754a0fa58da5b"
+    },
+    {
+      "path": "publication/palomar-port/compatibility-changes.json",
+      "bytes": 9477,
+      "sha256": "417b355044ef43a27bb7b21c94cb40417f7b1fd1e1e94999ebfe8d6a26846160"
+    },
+    {
+      "path": "publication/palomar-port/README.md",
+      "bytes": 7008,
+      "sha256": "03aa6bd85786858bef026f716e675de3a62c4a0325db7f88130eb1a2c32d93cb"
+    },
+    {
+      "path": "publication/palomar-port/semantic-review.json",
+      "bytes": 2687,
+      "sha256": "682bd5c0992d467148a31e18d7c7f67525681cb26140ee329cbf7d926a114e2d"
+    },
+    {
+      "path": "certxiv.json",
+      "bytes": 25,
+      "sha256": "f6c5585ac6fae801a180ec76adb7fa03c821639813c83736fbbd20f088789dc0"
+    },
+    {
+      "path": "publication/venue-prep-2026-12-14/hexagon/paper.tex",
+      "bytes": 41265,
+      "sha256": "f46a0dfa15736524ad0b4274c19d7ea7c7bc058c75411c8b7c4d281e59a94488"
+    }
+  ]
+}

@@ -1,5 +1,9 @@
-import EntropyFluctuation.ConditionalDefinitions
-import EntropyFluctuation.HilbertSchmidt
+module
+
+public import EntropyFluctuation.ConditionalDefinitions
+public import EntropyFluctuation.HilbertSchmidt
+
+@[expose] public section
 
 /-! Actual finite-dimensional subsystem reductions, specified by a basis
 factorization. These definitions cover arbitrary finite tensor subsystems. -/
@@ -100,3 +104,5 @@ theorem trace_embed_reduce (e : n ≃ a × b) (X : Matrix n n ℂ) (M : Matrix a
 
 end
 end EntropyFluctuation.EntropyGradient
+
+end -- Palomar public export section

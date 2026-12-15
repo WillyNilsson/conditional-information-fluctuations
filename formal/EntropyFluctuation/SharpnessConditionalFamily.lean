@@ -1,5 +1,9 @@
-import EntropyFluctuation.SharpnessAmplitudeConstraints
-import EntropyFluctuation.TripleGeometry
+module
+
+public import EntropyFluctuation.SharpnessAmplitudeConstraints
+public import EntropyFluctuation.TripleGeometry
+
+@[expose] public section
 
 /-!
 # The four actual subsystem factors in conditional information
@@ -138,3 +142,5 @@ theorem conditional_vector_exact_of_validity
 
 end
 end EntropyFluctuation.ConditionalSaturation
+
+end -- Palomar public export section

@@ -1,0 +1,680 @@
+{
+  "source_commit": "48c7d9b547d6457355599e21167b38c0153d98e4",
+  "source_tree": "1e65f62071c264288d1cd2745c77039a4db772da",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "files": [
+    {
+      "path": "formal/AuditAll.lean",
+      "git_blob": "f746552ebe1d507ca226b1ad587619d45c22c086",
+      "sha256": "776193316c4066b5fe98669d1329c3121dbf8b3f73c9d4607c2326557c7fd41b",
+      "module_migration_sha256": "af514e640d70f5b9a5d9e660f138deb362bdb44cf3144afdd598eac5d4005da5"
+    },
+    {
+      "path": "formal/EntropyFluctuation.lean",
+      "git_blob": "0e04adc27e1e1687fe03adbdcba3cdb31a2ce6e8",
+      "sha256": "f791ded39511a0c6443fc30823c0892bcf8037689ab9d360cdc62d2ae9288609",
+      "module_migration_sha256": "f24454c9f0323996ed8cfe797a896218820c8d437be1e9f89bebafab9ae67643"
+    },
+    {
+      "path": "formal/EntropyFluctuation/AmbientCovariance.lean",
+      "git_blob": "5fc2dac7736d994f01f2ac71795844041940a046",
+      "sha256": "2d2aa4c17d48da86a898444e00fd6117555f35a103f83d0341a811bc3f21a905",
+      "module_migration_sha256": "53d7d740805b5100cdcbdffb5d17ca8a3e85deb97c36843e19b1ad511a685d25"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ApproximateValuation.lean",
+      "git_blob": "2e6cbee6f7c72f9c3d863e766e4f53492bee4648",
+      "sha256": "5cb3f8224e025f57d77da39298e0380c26fc50c734ae54962b54cf464bc39d39",
+      "module_migration_sha256": "5e90dfceb4cbbb8c54ebdcfd49d8cc3edbedea636f1494a27272046bfcd69eb8"
+    },
+    {
+      "path": "formal/EntropyFluctuation/CanonicalCutField.lean",
+      "git_blob": "5a26ab58278c1374db3e794919e139f1063064c2",
+      "sha256": "a85e64ecd1fc0fef04e6424e00c729f591bf2610109a096525be9ab351c73fad",
+      "module_migration_sha256": "c008b106ea1b87a2e4432f5eab5c6b17f88b6c4d3363198796db8c9195c09347"
+    },
+    {
+      "path": "formal/EntropyFluctuation/CanonicalCutGeometry.lean",
+      "git_blob": "117a3232c7389a0a4e011394163c00d9f61c7911",
+      "sha256": "5abaa03b96bc1daff4691d3bc069c67e2cc6d4b785925c70c9665b4c9cbcb6fa",
+      "module_migration_sha256": "479fc5aca0a7fa30fb1f4936c533bf5533b84508c8bfc97e5296585d0c1cc989"
+    },
+    {
+      "path": "formal/EntropyFluctuation/CanonicalCutLattice.lean",
+      "git_blob": "c7877fb1c9c554de7ed8a4c36157f2d2133b5995",
+      "sha256": "b9d8eb5bfd1f2fc109c10b3b7a4be3551685cb67e83ba74babb9b77e5b3e560f",
+      "module_migration_sha256": "468bb345b862f2b07c36580efb16d318a18c52dfaabf0f5ad900fe713dc32e23"
+    },
+    {
+      "path": "formal/EntropyFluctuation/CanonicalCutStability.lean",
+      "git_blob": "7ed2d705818cd323e279d532e20582f2f4eca15b",
+      "sha256": "748a8620c4b18abcf441c739b57e34f0d1a2a219d0dc6fad77a8f197aeba2414",
+      "module_migration_sha256": "8a5b567a50b9c22e591dbcbd75122cf150015e7282d92f04dee8c80fbe82a108"
+    },
+    {
+      "path": "formal/EntropyFluctuation/CanonicalGaussian.lean",
+      "git_blob": "705216c81a673b1fb68d29b622029058742c6da1",
+      "sha256": "dd9c6d568f4d3a21d51aace38ed9230bec0e0d7fd6b1514a8495f1c992f38071",
+      "module_migration_sha256": "0403bc652468d7e52f8d9666fbe8a7ed4dfad2a569d3579db0d3bde2db062328"
+    },
+    {
+      "path": "formal/EntropyFluctuation/CanonicalNetwork.lean",
+      "git_blob": "1c2c3e25878aa6099cc913bcb264da21aed9f903",
+      "sha256": "b5db79d207081e33cb7b2cf252d4bfeec9d0443b964242de1cf09671d7de02dc",
+      "module_migration_sha256": "ed6a2164dd1b23b5fcb97c7975649b841b9869a084b2332fd7d44978ee0b8f9b"
+    },
+    {
+      "path": "formal/EntropyFluctuation/CanonicalTensorFactors.lean",
+      "git_blob": "66f237baa568b68b0103e97c124693e530db6194",
+      "sha256": "cbc935b24ae8662802d96c72605f9b98c928d57b235f4bf3ed403eede8332992",
+      "module_migration_sha256": "c2a957c3040bd938952612fcdec9e4e269de35bdab71168647706735e204e9c0"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ConditionalBounds.lean",
+      "git_blob": "b686afd45a1b087757ef7b487ab0cb3d1be7e3ef",
+      "sha256": "4736217ec49898469e8223a5dfe4d0250e1dac5d73b1b8f1979b3aff3c01a382",
+      "module_migration_sha256": "f5877bfd5de6fbaac243583812670671bb3fb5c4a78dd3b8dc6f181b6393d962"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ConditionalDefinitions.lean",
+      "git_blob": "8c9a2fa7f3a97ff9c3cf6e3e9c6cc5f1306d705b",
+      "sha256": "57b66a1c470501a3cfd3ab8930d0307b8898076cdb85e9d85cc36c28785a8fda",
+      "module_migration_sha256": "31dba6909ee106a972a62c971789fb6a3086e0971e9953fc8e0c1af87b6f65c4"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ConditionalInformation.lean",
+      "git_blob": "255f50a2a615b813d813da0832dd97badd955d74",
+      "sha256": "429434f1cc8e78a7182db68561cc61cddbd20109b4b9a60b73b8ab36b2dfe9bf",
+      "module_migration_sha256": "05cb22311d154e8360cff2549534b90027cb142803e9ca3c82e660d9ac4b0622"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ConditionalTraceMass.lean",
+      "git_blob": "cc6920bae7daf61770537f93f97f4bc844375aec",
+      "sha256": "df3785197f576df30c17ad7943fe539431ec29cf005dbf9b2e1e9f403ca96538",
+      "module_migration_sha256": "53e636bcdf8bb2a9a3bf8d0c1ccc2c2f653a9ea226c3cd9628121d1f8b765222"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ConditionalTracePairing.lean",
+      "git_blob": "60d7be4df4c1aa1aa57505e8c32e03ebc71d9eec",
+      "sha256": "3b5dc5fe4e0928eba02e483fae96716a25f967b72800e4dee5a621da7489338e",
+      "module_migration_sha256": "d4d649fbc25bdb63173a19203350e810adf457bb56305ec58dddfe0e63baf119"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ConditionalVectorDefinitions.lean",
+      "git_blob": "a6f52e00d97bc63c03904ea2ee31611cdee972f7",
+      "sha256": "2b3bbf6dc78ee452fb1b70504ce2dee6c910249087923b57d392cc092cd3f751",
+      "module_migration_sha256": "3b3de4ec1c2b0ca68b41b2c90f9570e93cad5d1dabc9c71fa5d1ad383804ecb0"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ConditionalVectors.lean",
+      "git_blob": "632b018bc214f31df2b575edfa71eebfaede2e85",
+      "sha256": "1fc662873d8bd2860c9b6098d6e79561cf70cd9668ae5a446cafaa7474d016b7",
+      "module_migration_sha256": "c262deb92fcc24ff922a4042bb2ae82e05fb3648878b44357f678740d6761809"
+    },
+    {
+      "path": "formal/EntropyFluctuation/CovarianceTail.lean",
+      "git_blob": "c9070cdb5e67995cd9ec5c6176ac6d98b2a1a86d",
+      "sha256": "20a3ddee0533532d2fd5fdd5beac5a841441d29a085dcf61a00e3c7d0e704a53",
+      "module_migration_sha256": "842699a3f7306486b6e44c95643d27169ae8410e209671a5d50bb24ff7734b5d"
+    },
+    {
+      "path": "formal/EntropyFluctuation/EigenvalueBounds.lean",
+      "git_blob": "53f911fcc7770272b7393b0a578ff36ef0b2ca67",
+      "sha256": "7197ce477767043896ffefc75cfbad6410edd0a0fdbcc557f951fe69870dcb4b",
+      "module_migration_sha256": "63366c2c5a5e5a8556b51ca499d9d43672c111c9593e0c6bbe905b75beb915a4"
+    },
+    {
+      "path": "formal/EntropyFluctuation/FiniteCoupling.lean",
+      "git_blob": "6a406afcd51e4c55ee665f83c6ae5fce3d4b1f07",
+      "sha256": "501721d46243790c0bd64eb6b7444c9d6e001da06200f54ae6b1354d37820867",
+      "module_migration_sha256": "990a5db7676b6a2272acf75dba2f98361174ead524e5cfbe0def08748fe922c4"
+    },
+    {
+      "path": "formal/EntropyFluctuation/GaussianCoupling.lean",
+      "git_blob": "7c8e5810db312eb9d9f4eaf7444d2e034a5c13ac",
+      "sha256": "b47ec9b93c34eb27810f6e36c6ae0047b3426c222a8fea772c36f4fd193d8c80",
+      "module_migration_sha256": "156a6dc88994dbe9e753d6da46e45179b02bc248744f3812ceedc8a8931ac75f"
+    },
+    {
+      "path": "formal/EntropyFluctuation/HilbertSchmidt.lean",
+      "git_blob": "293b2b348c573dd6cbf34edc2e14647cc15074a2",
+      "sha256": "9a0ba4262b37dbaf152f97144c64395d9f5d1890b952c652e8162b25f5ee4cd3",
+      "module_migration_sha256": "fc9d16a5e07806ea517e6f4b4c6a8b1f3d8e2afb84a532bac9a7e70de5e4ba00"
+    },
+    {
+      "path": "formal/EntropyFluctuation/IdealMinCut.lean",
+      "git_blob": "8b648cbddde28722d0fdc674fe046b8af0abddfe",
+      "sha256": "c9206bcd4d7117d1dae3849e95c2268c1f263fc9bdca0f8e53db3e9dd752dea7",
+      "module_migration_sha256": "c57b3acbacb0de8f90fed179ec306a347d85081efa521cd9041fb238a67de274"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ImaginaryCovariance.lean",
+      "git_blob": "3f79eef0e52ed0ed6293e490d3944a11201a2582",
+      "sha256": "b833374aee66d031eb36cafed78cbe9126e12551ce4a10a5127022fc267d92ea",
+      "module_migration_sha256": "660f969960dd1c52fb7af7c15156cedb3e20a5d83bc5da1de41be03db9cc727b"
+    },
+    {
+      "path": "formal/EntropyFluctuation/InformationGeometry.lean",
+      "git_blob": "cdc12720a2c26b20a420048edee9f00104bd91eb",
+      "sha256": "7ab4f5d01a0501ba94d51db9a2aeff4d51e9f2fdfcdba3257bc979398bb06f94",
+      "module_migration_sha256": "27152fba201eeae2a0146c0da5e73f5bc43432f7d348bd091bd2f635f39a6fde"
+    },
+    {
+      "path": "formal/EntropyFluctuation/InformationWidth.lean",
+      "git_blob": "9bf6886a141205cee2dd638f97cf9eaa490ddc2d",
+      "sha256": "3f35430d46677d2b06cad686f121b257080c84a86ae5ed986a35d101e9bbcb90",
+      "module_migration_sha256": "e563684b833e561d0fc37f1101e7d83a503dcc920fddab10ee18e5c50c9e8da4"
+    },
+    {
+      "path": "formal/EntropyFluctuation/LatticeStability.lean",
+      "git_blob": "948e8a817f36ebecf69a50c7712d993e375b7ee0",
+      "sha256": "451c69b02b58dddf3dfd31cc8751d477843611d13b67147d74dfc7a483a27e87",
+      "module_migration_sha256": "ed41b15bd61a4ce564e13f0db9c8a0126b7e32ee9b78b27d3681f0c9e47f75ae"
+    },
+    {
+      "path": "formal/EntropyFluctuation/MarginalGeometry.lean",
+      "git_blob": "333738c5afd8874b915d523e2e99112924d4caa9",
+      "sha256": "cb1d326e71adab49ba82d4faa7820c73f9975005f36cb1605b69e3d73e6bf18c",
+      "module_migration_sha256": "c6e59c3879ce0be5dcba371c7b73b2087cdc5e88b2c64b6e1e9542a8db3df862"
+    },
+    {
+      "path": "formal/EntropyFluctuation/MatrixSpectrum.lean",
+      "git_blob": "2085c624391017d9292618837dbf3d9392b1e14d",
+      "sha256": "b3e42e4823bc6a07914e00ac6c145fbbade452e1be444ca13b23b0d8a115960a",
+      "module_migration_sha256": "9fc10e208e733a5aa4f13b9eb0c48ac6879f618abd812eb45d4e77fcbe671d39"
+    },
+    {
+      "path": "formal/EntropyFluctuation/Popoviciu.lean",
+      "git_blob": "3de943ee3354a2be9b983ba20e35141401f55b61",
+      "sha256": "b5b528a567021c4ab3cd2349a5c5ec7cbe172dff6f3f13b295d2e410b0e422f8",
+      "module_migration_sha256": "18e279067e246cac0b4efebb3aef89e1e37bde84b7adc328cf917567a199eb36"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ReindexGeometry.lean",
+      "git_blob": "aa78b388449dda2dcd641b33d9369be266ad77b3",
+      "sha256": "bdf1ffa3012338970f4588f3873fcd5e8666a3c0586cbf1af325c3542bee5a8a",
+      "module_migration_sha256": "2ecb61ffef4a449ea6747cfa5ee84042ae3d29786a266ae7e46520b2e3d375d9"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ScalarMoments.lean",
+      "git_blob": "b7b45fff0a1c94e1aef15119e9347a29db5095ff",
+      "sha256": "dfe617c2690a24da98f8c8252f198aeeed337fdb8b65a4dc76440b63d6acf028",
+      "module_migration_sha256": "b64154e176755880695f5db81fff0f79b6eddadd5d913ef0cea7904a45c6e1dd"
+    },
+    {
+      "path": "formal/EntropyFluctuation/ScalarMonotonicity.lean",
+      "git_blob": "e35c37f0ae01793e2fe744b8f5654d6b71a2f3cf",
+      "sha256": "02ed10400281fed6c0c346386f7d0f174fca0a45335387e0a400c342c3bb73f0",
+      "module_migration_sha256": "09f0455886ea4e768ec5bc729198de1a7b92c101c6b9ec4acf2c7e9d1113d69d"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpScalar.lean",
+      "git_blob": "e4cec7741c0ff70ca676511276fdb5308421fae0",
+      "sha256": "442830da8812bd6a021b4f2b79815a7bae57f8fac7f14033e1bb52eb91fd4c0e",
+      "module_migration_sha256": "f1899ae9f59593825972c2d308e16db0c66e413cc4f91b79e071558d4c8b3a59"
+    },
+    {
+      "path": "formal/EntropyFluctuation/Sharpness.lean",
+      "git_blob": "92eb720740db4e936ac5eb8e12b55bad6ec1cc32",
+      "sha256": "1ccdd2f1b2fce137df6649770c93953c3b6a95544b9d2591d685d74b3d44d356",
+      "module_migration_sha256": "12525463d90c778dbe0d8e34ea1fff419bdfe8d737715b58645c9c97980a3e14"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessActiveConstraints.lean",
+      "git_blob": "bd3948a442569285372f9e773de8525050a945c6",
+      "sha256": "36e16ef9fe95839f63b4edd3c722be333db0c1c455704ff04f19657d66ff0a0d",
+      "module_migration_sha256": "503b9cd770f21b63c553354cdadfc172002defc0bf6d10bab8165028da04052d"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessAmplitudeConstraints.lean",
+      "git_blob": "64f1a68f18401d11f9e9ec7749cb69127d8e8a44",
+      "sha256": "c99b9a3189388d4c0b16c83abdbc5536418b7cd837468758399734fc08c23ec9",
+      "module_migration_sha256": "472cc147bb5de09adec7821057cbf8d465ceb28d931b74aefa33769aac79b321"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessAnalytic.lean",
+      "git_blob": "e0ebe1ad8bbbc8aaa79a882b05c1011d78c95165",
+      "sha256": "e7f05257deafc786c6cb8fffd0fb4f6940934293e45baae4e88753f053002fa3",
+      "module_migration_sha256": "7e5ef09163979b1586ec67f0b979348c19d72550e4c9d1d4181b329b976f92f4"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessConditionalFamily.lean",
+      "git_blob": "71b5ba0213df8d82801f96e76daa393e8b4ab10f",
+      "sha256": "1d9a9668d7aa2c87e9c4d6197aee3663a653a33911919225af64f6b4ebec9822",
+      "module_migration_sha256": "058421238a5d7d1d191f11d5439cfacd236f1169470f5c2559f505b57334a9cc"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessConditionalSingular.lean",
+      "git_blob": "78257c9e8e840c1c0ef38b63a41bb4e99e2b30f1",
+      "sha256": "bcdf769dc9f7dfe20a986cc84dcc55fd31116c9d2b2d7bc51ed6a2905beb4a26",
+      "module_migration_sha256": "25368f428d1ad4ea95109ef2b9894faacf0fefb5e7f57eca62458a237e2da598"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessConditionalStrictness.lean",
+      "git_blob": "a3dec0dbccbba44d6c1223114774ead3ad8d1a15",
+      "sha256": "01bb037dd843a6f460810e4f80d0d352bf9659c8920367eb8652931028ee1c17",
+      "module_migration_sha256": "24a3c27d336f2b34d1d90db46308ac2616044fe8d9ff769e603bc939975408e8"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessDiagonal.lean",
+      "git_blob": "2cf51700bb6bb49ce64d4cfe736eb3f2a99c9cff",
+      "sha256": "72a615c4b9f51d0fdac38c138f86994826dcff6a792982ec4f6e581560557eb2",
+      "module_migration_sha256": "7dead999dcda11219a35ce930463888a03eaf31f215144839d1104b59bef5457"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessEntropyDilation.lean",
+      "git_blob": "29fa72bb31627cbd0bba3b96258f46068abc2681",
+      "sha256": "b7563029b11a7ea18b17932b3b9cf79dcf9b6d9e0a00ce65ad391f21b552a9c7",
+      "module_migration_sha256": "e4d103468f7b00b2e7269248844adb49188777d9b08e91e9cd346a756334c74f"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessEntropyGradient.lean",
+      "git_blob": "2a7d4ed93925a25537db920fb99981f7aef7408a",
+      "sha256": "caacb0bc7ddeefa8f998d7da07b567e71b0a2ad4c619edce19f91df6c54779da",
+      "module_migration_sha256": "bf13c979638d6edc32b8cfe6adea23642c7562ecda87b72df05284ad35fd85cf"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessEntropySquare.lean",
+      "git_blob": "f1635a7479529ad0212bb99957debeecd23288bf",
+      "sha256": "ccaca13d76e8f384518747ced05727ff8ede7f38d754696af97fa970a3d4adf4",
+      "module_migration_sha256": "c1f0b45aa7eddc2c2891c83def83d58dac6bae1dd6b25627ce89fd87d28f079b"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessLimits.lean",
+      "git_blob": "55cee07ea2060fcdaf35473a1ed03338d7086349",
+      "sha256": "5d2af05461cd14a0e3ac4422795191ded935a162e69c9b233fb31339baf7087a",
+      "module_migration_sha256": "023899e4494830cc4535e603402742f616a5f71df077365eb337948cf98b228c"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessMatrix.lean",
+      "git_blob": "fffce9cdb988e70a5234589cab3b8fdfc01c775a",
+      "sha256": "c350858c2811032152a2593f6f9c7f565eff1cd2fe5729678abdd58b163d82c5",
+      "module_migration_sha256": "4bcd8ab75d2d4367af6d1e31ff5255c330e1d2081ead73e42b75c41b498b8eac"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessMoments.lean",
+      "git_blob": "6cb631ff5049e29bbad66793b29629b1ab35c316",
+      "sha256": "dd0a097802778705a94acd4e950da735313bfa16953fd117341f20135124df18",
+      "module_migration_sha256": "bea8149dcd7fa9ffd73ebf5db49ee942638a23a35dbf57e6057cf076f2d9c3d8"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessQuantum.lean",
+      "git_blob": "3a0bda2289e806bf8c9d80c72690d2a3ead3329f",
+      "sha256": "75ff5d2fc772952bd0121fd2cdc12463b06696ed3e5c07bb8a82ee1279e0032f",
+      "module_migration_sha256": "612d3229edeee594dc96813990efa140ce8a85c912e1bf8256559ece0e0f6479"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessSpectrum.lean",
+      "git_blob": "76b0bfe36d9402c6c28757d0efa04662433975e8",
+      "sha256": "b8b82c078fe943aedbdb25bff554f46f0639870e4e8f766acd877c4b4ede09e0",
+      "module_migration_sha256": "cb4d58ed5d198c047f805c61ccbeebbe0ac4a7f9f641a3d3b1c1574691a60092"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessStrictness.lean",
+      "git_blob": "8d25ab42ebd1f2449e72654b7a09c7d15baaaf24",
+      "sha256": "77dd91b5e2a6bfe59359884dada41933fd894725c78235c0145d1d79a53209a3",
+      "module_migration_sha256": "19dee57a4cdc48e7f6e1d1e0b80ee4a5afc08150f1c4cb1a88e0866ec1bc0899"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessSubsystems.lean",
+      "git_blob": "8c8e2fd7a0a780eef64022a231875cbb07b3caab",
+      "sha256": "2861bec5486d2daba5fe88823e8685a26fb7df87570aa1128a0c1937ace16d42",
+      "module_migration_sha256": "e32c5a16ddd51f7aa1cca8478e23f47d57422e105bf80fece563ebcb6eb4ef2c"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SharpnessTraceGradient.lean",
+      "git_blob": "6c99043bd85d251d1d01001aa668dc1445d948c2",
+      "sha256": "cf924794a68776a5cbb5d2bb4975b9feb9e31e314d103abd837b74a5abdbe7d3",
+      "module_migration_sha256": "e96bc95482a35d95d866938f3f92b47a7c7f2c0e91781b782999a5fab876a0a3"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SubsystemGeometry.lean",
+      "git_blob": "5dd96945c2cb4082abd56ebbc7e99c60098d1d4f",
+      "sha256": "fb8e3b220e4f6f01cb267cfe6095cb95670e9c25656e9837042bc836c0432bda",
+      "module_migration_sha256": "e03ff57dafde487eff7c7cf866ce5f6e4793511dc158fec9a982705ed38858e9"
+    },
+    {
+      "path": "formal/EntropyFluctuation/SubsystemObservables.lean",
+      "git_blob": "8202fa3a5cd6714a5bcae3fd6d7616dc61d5f308",
+      "sha256": "06edabcdaf0eb7740ca5a7098cf6c0ee082310f9c7562024b771e29e2d81716c",
+      "module_migration_sha256": "d870d2f021d0e63247a29817d955b4c127859a75cfe1e26a9f36776171d3da75"
+    },
+    {
+      "path": "formal/EntropyFluctuation/TensorIndex.lean",
+      "git_blob": "d82a008ca44c8a535fe09b28317fc64d96c87c2f",
+      "sha256": "96f66b83197e0b9d7e5cfada3a37d125e3aa13a889f9b0f25a8326ef79780b8a",
+      "module_migration_sha256": "1288f73daacc7dc224b54b808976e5a25d8fb86ba236b35afebe020f433474fd"
+    },
+    {
+      "path": "formal/EntropyFluctuation/TensorSubsystems.lean",
+      "git_blob": "953b1caafc45cf129ffc265d48c82581207490b0",
+      "sha256": "284230d74c77a6ad1f6b47ce4135d16655132d64c0ee93c6f0cbf8906bf02142",
+      "module_migration_sha256": "5b222f86434227f8df1d1f3ded8497fb9dd8adf609d5702bfa2418ea83d76563"
+    },
+    {
+      "path": "formal/EntropyFluctuation/TensorVectorTransport.lean",
+      "git_blob": "7bc95a07dcfbc3ab601fee263ec7418fb3cdc5d4",
+      "sha256": "768c7d468d0c65d559c71a2f13d10e8a0197cee961a84bfb3069a47c8c65344b",
+      "module_migration_sha256": "fcf3e6c4a7a50d0d475db737592771d67b8c0dafff6f9665fd63e54150297064"
+    },
+    {
+      "path": "formal/EntropyFluctuation/TripleGeometry.lean",
+      "git_blob": "55a4b3b1ab3a72c4e4c863837dedb201f2d986af",
+      "sha256": "5d328523604dacbbe276522b65ccbcbc8790ee680860746ce687a925ebece508",
+      "module_migration_sha256": "8207b34671fe5e9c3758dfd248109e4319aaa71c6d2296def22f00e14c1428ac"
+    },
+    {
+      "path": "formal/EntropyFluctuation/TripleStability.lean",
+      "git_blob": "65aa5e768913645bbb18a815c73d2826180eb033",
+      "sha256": "4d69eb0f311d6a7e94816c68cea31e84a4ec5c9a5801c687ecac9638f992f195",
+      "module_migration_sha256": "7df7f208a374e9b20875ebf91976f1fe0a3ca45f2372f380108e0fe3f7a5855e"
+    },
+    {
+      "path": "formal/EntropyFluctuation/WidthCorollaries.lean",
+      "git_blob": "5a79d76318b5fcdc525bf05705f6e86128d36357",
+      "sha256": "e012ed14f8e56c6fefabb781f9dabd03d98bb4fa97cd88cf110f74db276ae336",
+      "module_migration_sha256": "3e793d79fa8c1f53d2471455da24a4efd75579d19f2deba37271f1b1372e8cdc"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean.lean",
+      "git_blob": "3a72ced3f42211302a13f0582cb88cdb6e451749",
+      "sha256": "de0667d3c6a9956b5f85b8f5c93fb250c3afd5ccb5ea06ef93df284032102a11",
+      "module_migration_sha256": "52f39fa4fa3af5c47dd243233e3052808b231db7c0ec4a723e2373c07da1b3e2"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Combinatorics/FinSum.lean",
+      "git_blob": "e24e84cde85e75827efd6bbf909b8c5eb4cf3fe3",
+      "sha256": "ae68d654cb3acf4f7fb5691416721bf56b2fbfcb55e594ca4b77793da105f812",
+      "module_migration_sha256": "567e5855ddac7b910ece89edcaa4f0d652b84ebbe4ddf2d1c6e23f3343f1cea8"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Hermitian/OrthogonalProjection.lean",
+      "git_blob": "c1b07b42beeb97cea59e8b60ff0d591579dbf84c",
+      "sha256": "e9da62e73794d5abf24339af1b549041a3413ad654b05fad3d831ef45d8c285b",
+      "module_migration_sha256": "f98d3b730f72347ef0d7143937897971a8678da2a88535bf81f40a1e6fbd7c94"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Matrix/KroneckerEmbed.lean",
+      "git_blob": "573f4d182a83f4b8d440273f13943fb5bd449947",
+      "sha256": "4f44ece417348ceeb433f2afda4d9163a60c85eaf15472aa0cd650df5df84d2f",
+      "module_migration_sha256": "e4c3e9b84d95b9d32d41213d211d69529da8138bbf0c1caff6202defd3550483"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Matrix/MatrixAux.lean",
+      "git_blob": "d1bc04cde5bc236d0e13f19c281d2492b3faa85a",
+      "sha256": "01f9a51ac21723a921709d6ee4435a16bdb09711351e539e6a83dcfb379cec61",
+      "module_migration_sha256": "7827df31472ac60f98a062005ea413b0e1f699411d5821c12d5e4631d2f283e0"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Matrix/MatrixReindex.lean",
+      "git_blob": "1931690804e4e4a6ede4fe578a5cd8757b457ea5",
+      "sha256": "db35a5dd1d3e7d5509da2ec2883ec39d86a0e0588dbef6b10ef6c34722cd9ddc",
+      "module_migration_sha256": "033a21b0c2735196e7fd9899d2f167e445315f6885e488f298c2ef0d0bd63d61"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Matrix/MatrixTracePairing.lean",
+      "git_blob": "e88d72d6d276202e5c88f1796d4c5d2b87e28594",
+      "sha256": "aefa8ae2956f2626c54d947735fbcea2be3b43eaa6df6df800f4d2f79ce70bf9",
+      "module_migration_sha256": "f8719024d31665ef677b1dedd2d2622266509bfacf1fb95c89f661d37e2e466b"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/PartialTrace.lean",
+      "git_blob": "299fed12738aa3633f38a474d203f89e9cb7ba60",
+      "sha256": "e618ddb44df5463f4c32be9e3081ea5dd94c508f631a6bbf5d657c50426b5773",
+      "module_migration_sha256": "921adfb3ee04f7e7051f4f21b4bf086de27814a5b3f46a891c24067ab0b12247"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Unitary/MatrixIsometryEntries.lean",
+      "git_blob": "bed7267f6d025e209a9cf939568e721bcd20826b",
+      "sha256": "cd9981b0954e3d51e19eab1dbbd685f02f5880e92e00fa9222e3cf8e7283f80c",
+      "module_migration_sha256": "be080ff06c563ca5239f73a91eac5c48f5da6f6ea837e4ca62abd2deba6e7304"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Unitary/MatrixUnitaryBetween.lean",
+      "git_blob": "0f5c0431bbbcec7ef941fd611a95d933a8f8d40e",
+      "sha256": "d5a399432b9e061c8cc5a056768ff16bb2229abad111cacce78e1e9109461a8d",
+      "module_migration_sha256": "e389708e891faf714d370f8bc602266abaa24aab906615dc0765d7470f6b99cc"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Calculus/LiebScalarIntegral.lean",
+      "git_blob": "be575efdf597838210e62d8eabaa13303219e500",
+      "sha256": "80f581078ba5542b18e62cefe3be25d22e6db3c048ecdf3a91d36c2f3b1aeab9",
+      "module_migration_sha256": "f370b5bc4faec4e1ccf3f0db2e37500d52fe59f67fe888636524a2a43dddea9b"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Convexity/LiebIntegrandConcave.lean",
+      "git_blob": "4933e14b6d8085ae29bc406d5018c6150893089a",
+      "sha256": "68b09b5f750b512d651ad53c1232f39dc7ac2636c527fe466ece2eb533702c0e",
+      "module_migration_sha256": "b010b882eeddddd368123790b8d784853e3e3a2b2c7027ff885b003a0b61c214"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Convexity/LiebOperatorConcave.lean",
+      "git_blob": "e93b57092958e5d65f5e38de8ba5b832730833dd",
+      "sha256": "e82833122011462886cb387eb15ae1e9f27f610b6ac9622608b9666ca477aa0e",
+      "module_migration_sha256": "e82b39065788cebbe1df0c79e951e0793e5ddc947e611886808f17618dd0df5e"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Convexity/LiebOperatorIntegral.lean",
+      "git_blob": "03387ec98172a494a074da34a4847890455788e0",
+      "sha256": "c0e0fd067a244cc44361e05f39512a28cfb5342fb2d6cf888e12e70e82693424",
+      "module_migration_sha256": "cc1a777f83da76030f767c34c264025a40e79311b5d9d4c5a8ffb5ba7a8042d2"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Convexity/OperatorConvexity.lean",
+      "git_blob": "daf2bd6efe2aee92b1c0881c6471f5d215c194ab",
+      "sha256": "682d6e9cccaefb069b19e3e4ca445810aba14ad51c5c57ae6aeb8ec1127d7ac4",
+      "module_migration_sha256": "6f8c773930597bfe993e5a2e06a2ba85c55c16a878763882ea3f7242bc940a6d"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/CfcConjugation.lean",
+      "git_blob": "c241d28c6c2987ea814fe1fb0727ac824eb4f9c5",
+      "sha256": "aed55695278e8ed13d6fd8d76bdccc2e0a182c1ba3a2b18652b03233b482eb55",
+      "module_migration_sha256": "811e2c259d75a4f8ff9e23b1bdf41b44113519664cbd2c8045037103c54a7b9a"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/CfcKronecker.lean",
+      "git_blob": "a858a1c985b1883c121d80806b7f9bcab86d3a2a",
+      "sha256": "3cbd114882f20f7f60dc4ff2bdc83ef43e1646f316c4e189c84126135c8281fb",
+      "module_migration_sha256": "9159bd7cfc7fd1afcf6720d54fd806359ac1e53c58305d8227f083958d092df3"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/MatrixPowers.lean",
+      "git_blob": "c66ee3287708c9c8af5cd71e3544ec87ec56557d",
+      "sha256": "0b9df4b02c1b2aba81568f6233f2e4943f3fcdf7dfe533ec5eb5defec449a88d",
+      "module_migration_sha256": "1c71a1c76047604bf9e024b3e00b78c34dd6b27f0021216a4c81342fda46e134"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/MatrixSqrt.lean",
+      "git_blob": "dcc11e21d9da302c9929ae84263c39ced02571dc",
+      "sha256": "e54d6fa0c984fc3d2b505bea5ac4e00cacfdae517eaff1a04933209d8d85b662",
+      "module_migration_sha256": "97ccdcdce354481d4188e99db26e35a0b198849071f488c2e1598b2c4ec940bc"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/SpectralQuadraticForm.lean",
+      "git_blob": "d391cb56dcf1a1be05114a38ea5b94a848a76b8d",
+      "sha256": "5cc928869ab7b0b6fc15fa3d9bdf91665142723b51ee0924675f504b4e414c8a",
+      "module_migration_sha256": "845f39ddd60f48fa300e62218c37d500559ce68cc66cdbb7d3bb9487c08d2b20"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/TraceCFC.lean",
+      "git_blob": "1a18236bac69b1f1bede75b2c5663240558589e4",
+      "sha256": "72bdee856f4acfb3266205d47c07514dad8f4e4daddc13e7b85b6c0e0cfc1446",
+      "module_migration_sha256": "726c52706d3bb3309ec57357112c1d9c59a6f94f06a5b36e684da275d33634ba"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/DensityMatrix.lean",
+      "git_blob": "ed45b1c5a506de576d73ee7a1df1d2dee5eadd41",
+      "sha256": "2f1ac977e2252f043fe0681d48af0d3042ad0874191e31d2ecce68e3aae3c2f5",
+      "module_migration_sha256": "86fb9896fe00d4a579cd0e2a1c6eb1084cc7f90bcd84566e3877e0488a69d12a"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/LowEnergyPerturbation.lean",
+      "git_blob": "c4318d63b83b777bdacae6eae571847c90bd326b",
+      "sha256": "575de9b6bb5ec4a000542b313cadc394e2797f04b592866f0c17651f96831f10",
+      "module_migration_sha256": "0ad478a76d4d4145b37eb55e41270aa4336b20824fd6a4f56dc6d587cb4619cb"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/PosSemidefCommute.lean",
+      "git_blob": "b32a55a253385b53518321b6b83acf2b375b2209",
+      "sha256": "ab45ab224b2d3087295aad58d860571b5b31f03d6376fa65d7259271d46f625c",
+      "module_migration_sha256": "73ba635b760694cfe84503136e36660788de33233ee8d31e9e593263c46b47ea"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/SuperoperatorResolvent.lean",
+      "git_blob": "22157e7d2569c2575607a1abc2a71e6d5dd04f7d",
+      "sha256": "6bef1966d74d900dd3352ddaf5e029dbab551912aa5fbe98ad9ddec7f2a3eceb",
+      "module_migration_sha256": "471732eabebcdfe9eebfa693bf260afe259e3164e5031a03eb36e6948d5b600d"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Projection/PosSemidefSupport.lean",
+      "git_blob": "4fb7c58a7b32cbcf59b63f0717a07ea17dec4518",
+      "sha256": "a7ba801a302712935b597eb356c92273f9e847d4dc0630c4be509cf148ac3ff5",
+      "module_migration_sha256": "2ea8a964f7adae37ccfdd9050e33186c4ae80d9c192b21f7086f97a07f2318a2"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Real/ComplexSqrt.lean",
+      "git_blob": "274d29b130ec17c4bea39efa56a92c898ced507b",
+      "sha256": "5d1a5d4d6c05a1fa3b5078264aa07bef7a634e357ec685201d4175ca7bc5ac36",
+      "module_migration_sha256": "801f6fa19e308cef317e259a51d839ab35516b0e36ec37df1b4a034a52ece111"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Resolvent/FunctionalCalculus.lean",
+      "git_blob": "96cd15f2f5575a78efc6f4cef36ec5684cdb1d99",
+      "sha256": "08ec2cfce5a951bb5740d5d349c5195363ed69d2df9e7927af0672e9661ff7d6",
+      "module_migration_sha256": "61887c9d67e413e83fe0fe215c5e62f6613150a46d7dea640ad1a0f14ef65bcc"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Subspace/ViableSubspace.lean",
+      "git_blob": "c8e62fd414079166ed9ba34bf5f949b5feb56838",
+      "sha256": "1013edf3c6ff45191d3674399885b6b1d4cbb7e34f00aab2157bc1acea33b26c",
+      "module_migration_sha256": "9e912a6e89617aaaff2e47f22f319182a7c71480e0eb76859c46b0a9ce9f4afa"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Support/MarginalSupport.lean",
+      "git_blob": "6e7b23272182ce0498a34574c8edaac102f07010",
+      "sha256": "7d0bcef9f5ae00f10bc6ad4ce42d2b5beaaa7a3215c007bf1f378a68fcfdfb90",
+      "module_migration_sha256": "f0b99d843743a706078b113d74d643deb14be3eefcde7a68de6f10b8a4db252d"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Basic.lean",
+      "git_blob": "4f20a945b38f4d6fba5c895e023ea6443292dd90",
+      "sha256": "1d388c27c199ae02b9bcc50d11e0dc8a100ac970d775385d4e319a1ee0d56428",
+      "module_migration_sha256": "7925e5eba8612072651c2ad0c678670a10590f82efba4093b9942a3948d1dadd"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Convexity/IntegralJensen.lean",
+      "git_blob": "b42c2fd558730ebab37161319e1edf70b85bb11d",
+      "sha256": "2ec1105c0ea71b8266b6428d28110f256647165ca9c4db8243fef258c89ac607",
+      "module_migration_sha256": "3a1f0cf4be2fe2d549ee64d6b80ab7f7f8219e1f0036102b8f54ee3f8f08c297"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Convexity/LiebConcavity.lean",
+      "git_blob": "cf63d0e749e911b9dc310a0e89c3aefb7d057ee6",
+      "sha256": "38499047820ffb93b66af9af4013dd9267f5c10c77ce020a478fbdbf9f99c507",
+      "module_migration_sha256": "967d62f02b70457b2083abad74dec6a7133b78d87d6506619cf4e8a658dc9353"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Convexity/OperatorJensenAux.lean",
+      "git_blob": "ef6102d169bd986f0aecff015be616094b820563",
+      "sha256": "7ca07cb97110edbaccba8510b368ffb8772c76d2e4d560f48deec659afef87d0",
+      "module_migration_sha256": "528155b596c1bb28070d7fe88d7cc877e256129840c6483b76bf9562e9e7f9da"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/KrausMap/KrausCPTP.lean",
+      "git_blob": "d5f1da3fbce4fa6a8d595a5f196c582c0d4c15dc",
+      "sha256": "e82c155737f7ad1a86365d24bf443434525c78a02343439cf95a3cc3f53730cc",
+      "module_migration_sha256": "aa17af49deae429ae9f46dd2f3cfb49b312a67fcc6dd049140ed7a805891bf2d"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/KrausMap/KrausRepresentation.lean",
+      "git_blob": "c252ad373892505a5133d6983781ce83c2330b6a",
+      "sha256": "df9a2ee95d9dc1c745b49e4f01b4b845f0bf55a060f03860099ea07fcd2e3ce5",
+      "module_migration_sha256": "18439fc8834137f927cf574e20afb7832d910187c179987359814ece9118c970"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Schwarz/AndoLieb.lean",
+      "git_blob": "49bdc74e813b7f6e5cf92fae09086eb68b2ee891",
+      "sha256": "98d3b87e0c1398cc50bffcee5de33c08deca1797785c4d8735bdd21821949e27",
+      "module_migration_sha256": "94ff3fef7c465c2f704d1b33e628de6ac0c66751dc52c65d9dcea76579144ea7"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Twirl/ComplementaryWeylTwirl.lean",
+      "git_blob": "5ce5930187028ab82882e72bfbe34e0282b8a5b9",
+      "sha256": "3b724d2a9ba73f68f3088f6b38c54b0c327095c992cb71ab3a0eaba65d977bea",
+      "module_migration_sha256": "d4cda43d00056e267c5973cfbcffcc639fbb4f5256ef30094e72a870a15750ac"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Twirl/WeylTwirl.lean",
+      "git_blob": "e8535390b465a697def02bf5961354353138ae88",
+      "sha256": "2e395aa3d30f7149bfd06e593d19c4abf73a87e9b4e4ccfab9c0b38c69a20504",
+      "module_migration_sha256": "c7c6f208f0d6959272d40115697cb3f7180fe8576c5fa5d11621e831b8645bc1"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Classical/ProbabilityEntropy.lean",
+      "git_blob": "08454a12d3cb5e1add6a37541b3fce782c59844e",
+      "sha256": "f2e913a02e48f5e68e89785a9979ffaf37000c81aa88571fbe23f6c6a7fe9fad",
+      "module_migration_sha256": "edb7db3bd2ec41d2d9780059255db696dae68658edb296ede226b203ad2a64e3"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/KleinInequality.lean",
+      "git_blob": "1d60d5843b705bfa763247dc1989cfbe6a756ee9",
+      "sha256": "1d2103592560fda7cd9cb834e3a8a17bf6d96bcd9b2704d9ea31e347b7515b1d",
+      "module_migration_sha256": "bc691325c3b1e74ba5233156546d3e225d91c857c3a60255ab241adeae8ded74"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/LiebTraceExponential.lean",
+      "git_blob": "cb975cb7c2ba09071eaa866351fb80ea8f3beed9",
+      "sha256": "b7fdb6111a8d8af44f97c7b0a66ae6ad6079b2393ead0b35b66190c603ac7017",
+      "module_migration_sha256": "1e6312b4e709d34ce5439e383cc18cb82565f092f35937889e7ca7ff0c8acd95"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyConvexity.lean",
+      "git_blob": "d89235009f577ed82b5bc16679de5a90393d2399",
+      "sha256": "2543a75b94265bb18b299198a7dc6ada419941f9a3096786cc0d99f9c8be952d",
+      "module_migration_sha256": "36ca60a3599c0225e29ac0c1a59395b199687a9e5fb48d193c0c771f18a9f1fc"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyDataProcessing.lean",
+      "git_blob": "26451a85e4c70760d86923dd998d09065517997e",
+      "sha256": "3fd662414d00691c0a9fe9e4cdc9d8f22d0a55f971ca25d9f183d4f1dac29130",
+      "module_migration_sha256": "bb95276142304bb9d27f2f9d14ff31e9c876a21a7c9735f67cb671f3591918f8"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyUnitaryInvariance.lean",
+      "git_blob": "ef38d0fff336b7d372d6ab1e9d0004257ff1d6ae",
+      "sha256": "716f1e9bfba36ba88b00f94bd138790fdcc6670997467779d6c684aaa7aa4e28",
+      "module_migration_sha256": "b5ba289abe67b9c973bc877833402f3f18f29da7b63d507509d53e338227c43c"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/ResolventIntegral.lean",
+      "git_blob": "a59afe606cd3025bcf33c41ddfc6a1a3ff4c5b33",
+      "sha256": "84f9647b9086173c6a0a5c8540330bed3ae0233b08b9fe63e31f1f4a7701677f",
+      "module_migration_sha256": "566df0b73c203092b63520176c05bb479b00266518b5fbe24b530a456e625097"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/StrongSubadditivity/StrongSubadditivityPosDef.lean",
+      "git_blob": "fc0aea9544d04478b24af6ebe3f3bed63c96eee6",
+      "sha256": "428e876a70b30c373f04bdc2213c595230b0657b2ec5523ac08c15e0ee3075ed",
+      "module_migration_sha256": "d2a7dd2c864ff2be196a289e1b8b88825125b8027c1d667987eaffb39036aa53"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/VonNeumann/Entropy.lean",
+      "git_blob": "23a2a1ea987ed651ac6209e67295ef55fd39f4bb",
+      "sha256": "4ea31d6fe3015fd0af17f39cb86c538ebd53b5ce231a63b9a8f631fe551e5e4b",
+      "module_migration_sha256": "36a209fc4dcf48305a1f2d35138de7a4f8dd530e8892a2e7830beac5db3eee31"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Init/Irreducible.lean",
+      "git_blob": "390a5e3de7e010a65974d49a81e6a0a176efbc17",
+      "sha256": "3baa018e5a77c7b5d2d15a462263d249f3440ac0141def2fa3384111955055e8",
+      "module_migration_sha256": "0b292e9893ef55c62271b300bc3ffc12880d242088bea56da1b2ee64a8bc253b"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Spectral/Eigenvalue/HermitianExtremalEigenvalues.lean",
+      "git_blob": "865a823009c88a9fd25f87f0bed96397af85d430",
+      "sha256": "2511ecb37728cf62e40218816a0c9535e1a750836175fbc6800602e05ffe9af6",
+      "module_migration_sha256": "8fdd3285cf7ac880ef5a57431c38a106bfaa4f72d14a6f786cd304c3b34dd215"
+    }
+  ]
+}

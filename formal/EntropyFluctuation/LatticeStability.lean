@@ -1,10 +1,14 @@
-import Mathlib.Order.Birkhoff
-import Mathlib.Analysis.Normed.Group.Basic
-import Mathlib.Analysis.Normed.Field.Basic
-import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Order.Birkhoff
+public import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Analysis.Normed.Field.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! Quantitative valuation stability on actual lower sets of a finite poset,
 with transport through Mathlib's proved finite Birkhoff representation.
@@ -423,3 +427,5 @@ theorem cut_lattice_approximation {H : Type*} [Fintype H]
 end Distributive
 end
 end EntropyFluctuation.LatticeStability
+
+end -- Palomar public export section

@@ -1,6 +1,10 @@
-import EntropyFluctuation.SubsystemGeometry
-import EntropyFluctuation.ReindexGeometry
-import EntropyFluctuation.TensorSubsystems
+module
+
+public import EntropyFluctuation.SubsystemGeometry
+public import EntropyFluctuation.ReindexGeometry
+public import EntropyFluctuation.TensorSubsystems
+
+@[expose] public section
 
 /-! Concrete centered subsystem observables and their functorial tensor
 identities. These are exact matrix identities used to assemble all cuts of
@@ -82,3 +86,5 @@ theorem embedded_four_norm (e : n ≃ a × b) {ρ : Matrix n n ℂ}
 
 end
 end EntropyFluctuation.TensorSubsystems
+
+end -- Palomar public export section

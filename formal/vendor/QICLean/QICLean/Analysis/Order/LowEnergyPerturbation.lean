@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 QICLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,9 +9,11 @@ Authors: QICLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import Mathlib.Algebra.Order.Chebyshev
-import QICLean.Analysis.Subspace.ViableSubspace
-import QICLean.Algebra.Matrix.KroneckerEmbed
+public import Mathlib.Algebra.Order.Chebyshev
+public import QICLean.Analysis.Subspace.ViableSubspace
+public import QICLean.Algebra.Matrix.KroneckerEmbed
+
+@[expose] public section
 
 /-!
 # Closeness of low-energy subspaces under a perturbation on the low spectrum
@@ -423,8 +428,8 @@ theorem commute_starProjection_spectralSpanLE
     rw [b.repr_apply_of_eigen a hH x j,
       b.repr_apply_of_eigen a hH (P x) j, hcoord]
     by_cases hj : e < a j
-    · simp only [if_pos hj]
-    · simp only [if_neg hj, mul_zero]
+    · simp only [ite_eq_left hj]
+    · simp only [ite_eq_right hj, mul_zero]
   have hR : G.starProjection = 1 - P := by
     apply ContinuousLinearMap.ext
     intro x
@@ -565,3 +570,5 @@ theorem spectralSpanLE_mono_cutoff
   exact ⟨j, hj.trans hcd, rfl⟩
 
 end Submodule
+
+end -- Palomar public export section

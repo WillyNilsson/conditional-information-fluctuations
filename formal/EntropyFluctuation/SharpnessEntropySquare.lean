@@ -1,9 +1,13 @@
-import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
-import Mathlib.Analysis.Calculus.Deriv.Slope
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+public import Mathlib.Analysis.Calculus.Deriv.Slope
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 # The entropy of a squared singular value is continuously differentiable
@@ -164,3 +168,5 @@ theorem slope_eq_log_square (x : ℝ) : slope x = -2*(x*(Real.log (x^2)+1)) := b
 
 end
 end EntropyFluctuation.EntropySquare
+
+end -- Palomar public export section

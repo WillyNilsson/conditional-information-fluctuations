@@ -1,5 +1,9 @@
-import EntropyFluctuation.SharpnessLimits
-import EntropyFluctuation.ScalarMoments
+module
+
+public import EntropyFluctuation.SharpnessLimits
+public import EntropyFluctuation.ScalarMoments
+
+@[expose] public section
 
 namespace EntropyFluctuation.Sharpness
 open Filter Finset
@@ -184,3 +188,5 @@ theorem exists_positiveMoment_violation (r t c : ℝ) (hr : 1 < r)
 
 end
 end EntropyFluctuation.Sharpness
+
+end -- Palomar public export section

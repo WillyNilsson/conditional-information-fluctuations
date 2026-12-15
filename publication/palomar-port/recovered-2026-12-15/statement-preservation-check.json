@@ -1,0 +1,141 @@
+{
+  "checked_at_utc": "2026-12-15T00:13:59.607633+00:00",
+  "status": "passed",
+  "scope": "Lexical statement/body correspondence only; no elaboration, Comparator or kernel result inferred",
+  "historical_source_commit": "48c7d9b547d6457355599e21167b38c0153d98e4",
+  "changed_historical_file_count": 21,
+  "signature_checks": [
+    {
+      "path": "formal/EntropyFluctuation/CovarianceTail.lean",
+      "theorem_or_lemma_signature_count": 21,
+      "normalized_signatures_sha256": "fa57605fc12dd1e92b4842cae5ea4b70cddaef3a67911e31c65c87e21101a7a9",
+      "unchanged": true
+    },
+    {
+      "path": "formal/EntropyFluctuation/GaussianCoupling.lean",
+      "theorem_or_lemma_signature_count": 12,
+      "normalized_signatures_sha256": "1b7cf15cd3137aaf274f07eb52effd96c2459eeb5b9a14699c88459cc3019a12",
+      "unchanged": true
+    },
+    {
+      "path": "formal/EntropyFluctuation/IdealMinCut.lean",
+      "theorem_or_lemma_signature_count": 10,
+      "normalized_signatures_sha256": "abd91c2a47776473170ada3d79c8252ee3612e4b1388368adf793d32a1f5edf2",
+      "unchanged": true
+    },
+    {
+      "path": "formal/EntropyFluctuation/TensorIndex.lean",
+      "theorem_or_lemma_signature_count": 5,
+      "normalized_signatures_sha256": "4ef0b1f32e29bf6513e6077227de238a6a2d4172c0e0a917995ea14cd5825908",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Combinatorics/FinSum.lean",
+      "theorem_or_lemma_signature_count": 17,
+      "normalized_signatures_sha256": "575b78f4139e3844cc0742fa2205c62d8e8c31e1fecaa62c344b12e54c9580b8",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Hermitian/OrthogonalProjection.lean",
+      "theorem_or_lemma_signature_count": 13,
+      "normalized_signatures_sha256": "8aa7e5070ab7742385eb4faaa305d5f5f07a1af42933d5e3d8b0c68764e8778b",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Matrix/MatrixTracePairing.lean",
+      "theorem_or_lemma_signature_count": 26,
+      "normalized_signatures_sha256": "a71af40e065555bae8d77229fcf0e3c0dd61ae450323d74e9eb83c3f982a53b4",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Unitary/MatrixUnitaryBetween.lean",
+      "theorem_or_lemma_signature_count": 47,
+      "normalized_signatures_sha256": "631b41844fc92a40a9ea5cfc1de1d6c4bfcb6972d502bf754833fafec451b538",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/CfcKronecker.lean",
+      "theorem_or_lemma_signature_count": 5,
+      "normalized_signatures_sha256": "226301b00cc872973487a9bb1c40c14493b9a51909858c5d628858a047d04643",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/MatrixSqrt.lean",
+      "theorem_or_lemma_signature_count": 46,
+      "normalized_signatures_sha256": "145e6d816a93e0bd099142a0f505b9011d180240984e2030e6d5c1e784c8c5c3",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/DensityMatrix.lean",
+      "theorem_or_lemma_signature_count": 14,
+      "normalized_signatures_sha256": "d87e1a633ce6189c30e7b10d502c5a0bdaea80156292230af0b5df5598df7ed6",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/LowEnergyPerturbation.lean",
+      "theorem_or_lemma_signature_count": 15,
+      "normalized_signatures_sha256": "2461480f2dde822b2e0bb08ddef03de97c453422a3b00acdcbb890126bcd377e",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/PosSemidefCommute.lean",
+      "theorem_or_lemma_signature_count": 12,
+      "normalized_signatures_sha256": "8ca1490521ba1ea061337377107cc4b6ee8af0822e47000e3cba0043572dcbb3",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Subspace/ViableSubspace.lean",
+      "theorem_or_lemma_signature_count": 16,
+      "normalized_signatures_sha256": "1cceddd8d221d5b93340a6283ce88b75d0b92089bb1469461723ce0705c787c1",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Convexity/LiebConcavity.lean",
+      "theorem_or_lemma_signature_count": 19,
+      "normalized_signatures_sha256": "2e85261b842c203a2b140a3dd7b23471a5d5a83bf9095692f60bd3ff284ba53d",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/KrausMap/KrausCPTP.lean",
+      "theorem_or_lemma_signature_count": 43,
+      "normalized_signatures_sha256": "625c7550c5a272867af82681d66ee57fb79931b8c7252f0a540b3b4d689a6b29",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Twirl/ComplementaryWeylTwirl.lean",
+      "theorem_or_lemma_signature_count": 14,
+      "normalized_signatures_sha256": "5e1e84dad2924590867f299db461897073c9225bfb4e96fa1ad294d1c1cbe898",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Twirl/WeylTwirl.lean",
+      "theorem_or_lemma_signature_count": 15,
+      "normalized_signatures_sha256": "c2e5af9359354f09dd5e6768c7f6230215a2687bb7f752c58250d9c8106d61c9",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyConvexity.lean",
+      "theorem_or_lemma_signature_count": 22,
+      "normalized_signatures_sha256": "b30beacf16a28ba31c996ff9f9809635a6bd312d2a14a1810753945cff2f3842",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyDataProcessing.lean",
+      "theorem_or_lemma_signature_count": 16,
+      "normalized_signatures_sha256": "bd530507a6f1442f366cfa919b159949f308c1c466369d9a60c4b990b230924a",
+      "unchanged": true
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/StrongSubadditivity/StrongSubadditivityPosDef.lean",
+      "theorem_or_lemma_signature_count": 15,
+      "normalized_signatures_sha256": "ad55aeb8681fc4ec0eb5f3e0ffa1565d41c278d1fcf8c0515c05b09ca20d2678",
+      "unchanged": true
+    }
+  ],
+  "permitted_helper_rename": "The unchanged PosSemidefCommute compatibility theorem norm_map_star_mul_le is retained as private legacy_norm_map_star_mul_le because canonical Mathlib now owns the public name.",
+  "fixed_definition_block_exactly_equal": true,
+  "fixed_definition_count": 14,
+  "fixed_definition_block_sha256": "2b2812ea10d5c56b4e415ed4637ac270c80c50677259a965d7d41aaa698f1b4f",
+  "challenge_sha256": "c955a6a6fcbd67600f63f9e50e6b0ac248c83c730b262dcb724cb6f5a21f1dfb",
+  "solution_sha256": "81eb6da3f44f6f192565dd927bd12f821f450c21603cc2669edc8d39c4d2064b"
+}

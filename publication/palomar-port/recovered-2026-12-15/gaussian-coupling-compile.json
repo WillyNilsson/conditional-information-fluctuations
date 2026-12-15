@@ -1,0 +1,19 @@
+{
+  "boundary": "Strict direct compiler check of repaired module, using copied predecessor objects and unchanged pinned dependency cache; no full replay or Palomar claim",
+  "command": [
+    "/workspace/library-files/runtime-cache-ec5bde2533fa/lean4.35.0/bin/lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DmaxSynthPendingDepth=3",
+    "-DwarningAsError=true",
+    "--root",
+    "/workspace/scratch/f1a1d7838d14/conditional-port-review/formal",
+    "-o",
+    "/workspace/scratch/f1a1d7838d14/conditional-port-review/formal/.lake/build/lib/lean/EntropyFluctuation/GaussianCoupling.olean",
+    "/workspace/scratch/f1a1d7838d14/conditional-port-review/formal/EntropyFluctuation/GaussianCoupling.lean"
+  ],
+  "exit_code": 0,
+  "seconds": 8.874,
+  "source_sha256": "1bb8083c69e67408aec0a41e4d9b6e38975e355835af6e121f03b3f15e1baa61",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

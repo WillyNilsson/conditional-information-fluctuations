@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "observed_utc": "2026-12-15T00:14:37.885398+00:00",
+  "reviewer": "/root/number_field_audit",
+  "scope": "Read-only final code and receipt review; no Lean compilation, raw audit execution or fresh replay.",
+  "verifier_sha256": "5b9e74b7047dd2a522086635bab0d3ea4dcf2dde562d8d167bfa92450378d03b",
+  "fixture_matches_current_verifier": true,
+  "findings": [
+    {
+      "id": "PORT-AUDIT-1",
+      "status": "resolved-in-current-source",
+      "observation": "For verify mode the complete old attempt directory is archived before structure(); the exception path removes current verification.json and writes a failed record. The supplied receipt-hygiene fixture is passed, matches this source hash, and records the old pass/log preserved with no current pass. This review read the code and fixture; it did not rerun the fixture."
+    },
+    {
+      "id": "PORT-AUDIT-2",
+      "status": "resolved-in-current-documentation",
+      "observation": "Publication README now states 117 regular Lean files and 113 proof modules, with 87 authenticated compilation successes and all complete audit/replay/official gates still pending."
+    }
+  ],
+  "decision": "Both reported findings are resolved at this source; all original review limitations and required full source-edition gates remain.",
+  "evidence": [
+    "formal/verify_palomar_port.py",
+    "publication/palomar-port/README.md",
+    "publication/palomar-port/structure-check.json",
+    "publication/palomar-port/recovered-2026-12-15/verifier-stale-pass-regression.json"
+  ]
+}

@@ -1,20 +1,25 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2025 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: TNLean contributors
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Data.Matrix.Basic
-import Mathlib.Data.Matrix.Block
-import Mathlib.LinearAlgebra.Matrix.PosDef
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.Matrix.PosDef
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.Analysis.CStarAlgebra.Matrix
-import Mathlib.Analysis.MeanInequalities
-import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
-import Mathlib.LinearAlgebra.Matrix.Transvection
-import Mathlib.Topology.Instances.Matrix
+public import QICLean.Init.Irreducible
+public import Mathlib.Data.Matrix.Basic
+public import Mathlib.Data.Matrix.Block
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+public import Mathlib.Analysis.MeanInequalities
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
+public import Mathlib.LinearAlgebra.Matrix.Transvection
+public import Mathlib.Topology.Instances.Matrix
+
+@[expose] public section
 
 /-!
 # Auxiliary matrix lemmas
@@ -934,3 +939,5 @@ theorem Matrix.commute_sub_smul_one {n : Type*} [Fintype n] [DecidableEq n]
     Commute (X - (x : ℂ) • 1) (Y - (y : ℂ) • 1) :=
   (hXY.sub_left ((Commute.one_left Y).smul_left (x : ℂ))).sub_right
     ((Commute.one_right _).smul_right (y : ℂ))
+
+end -- Palomar public export section

@@ -1,0 +1,61 @@
+{
+  "recorded_at_utc": "2026-12-14T22:19:49.012673+00:00",
+  "lean": "leanprover/lean4:v4.35.0",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "statement_file_sha256": "c955a6a6fcbd67600f63f9e50e6b0ac248c83c730b262dcb724cb6f5a21f1dfb",
+  "attempts": [
+    {
+      "phase": "initial ordinary Lake Challenge build",
+      "command": [
+        "lake",
+        "build",
+        "ConditionalFluctuationsChallenge"
+      ],
+      "exit_code": 137,
+      "output": "Built ImportGraph.Lean.Syntax (471ms); then process killed",
+      "scope": "incomplete dependency build; no mathematical result"
+    },
+    {
+      "phase": "first direct Challenge elaboration",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "ConditionalFluctuationsChallenge.lean"
+      ],
+      "exit_code": 1,
+      "log": "challenge-first.log",
+      "scope": "incomplete cache: missing ImportGraph.Widget.Copy object",
+      "log_sha256": "af79f06a6253d07b1523b19d5fcd616516db8c37eca03159ae1225e0b6eb2ea8"
+    },
+    {
+      "phase": "second direct Challenge elaboration",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "ConditionalFluctuationsChallenge.lean"
+      ],
+      "exit_code": 137,
+      "log": "challenge-second.log",
+      "scope": "runtime killed; empty compiler log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "phase": "third direct Challenge elaboration",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "ConditionalFluctuationsChallenge.lean"
+      ],
+      "exit_code": 0,
+      "log": "challenge-third.log",
+      "scope": "Challenge statement/definitions elaborated; six intentional proof holes; does not certify Solution",
+      "log_sha256": "3ff15f78f972164f8805a821c1a0864b1f4b9609a9918ba4b1b9f356ec663bfe"
+    }
+  ]
+}

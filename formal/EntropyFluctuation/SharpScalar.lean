@@ -1,10 +1,14 @@
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.FunProp
+module
+
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FunProp
+
+@[expose] public section
 
 /-! Sharp finite likelihood-law comparison, including the zero endpoint.
 
@@ -221,3 +225,5 @@ theorem zero_endpoint {I : Type*} [Fintype I] (w U : I → ℝ)
 
 end
 end EntropyFluctuation.Scalar
+
+end -- Palomar public export section

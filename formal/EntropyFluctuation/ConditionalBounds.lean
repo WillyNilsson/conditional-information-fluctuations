@@ -1,6 +1,10 @@
-import EntropyFluctuation.ConditionalDefinitions
-import EntropyFluctuation.MatrixSpectrum
-import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Order
+module
+
+public import EntropyFluctuation.ConditionalDefinitions
+public import EntropyFluctuation.MatrixSpectrum
+public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Order
+
+@[expose] public section
 
 /-! The factor-two conditional-information endpoint, for actual marginals.
 All dimension factors cancel before the scalar comparison is applied. -/
@@ -98,3 +102,5 @@ theorem conditional_second_moment_with_mass {ρ : MatABC dA dB dC}
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

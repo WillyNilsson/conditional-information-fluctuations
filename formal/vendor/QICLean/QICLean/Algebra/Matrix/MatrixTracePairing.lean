@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,24 +9,26 @@ Authors: TNLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import Mathlib.Data.Complex.Basic
-import Mathlib.Data.Matrix.Basis
-import Mathlib.LinearAlgebra.BilinearForm.Properties
-import Mathlib.LinearAlgebra.Dimension.Finite
-import Mathlib.LinearAlgebra.Eigenspace.Charpoly
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import Mathlib.LinearAlgebra.Matrix.StdBasis
-import Mathlib.LinearAlgebra.Matrix.Trace
-import QICLean.Algebra.Matrix.MatrixReindex
-import Mathlib.LinearAlgebra.Matrix.Vec
-import Mathlib.LinearAlgebra.Pi
-import Mathlib.LinearAlgebra.Span.Basic
-import Mathlib.LinearAlgebra.Trace
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Matrix.Hermitian
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.Algebra.NonUnitalHom
+public import Mathlib.Data.Complex.Basic
+public import Mathlib.Data.Matrix.Basis
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+public import Mathlib.LinearAlgebra.Dimension.Finite
+public import Mathlib.LinearAlgebra.Eigenspace.Charpoly
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import Mathlib.LinearAlgebra.Matrix.StdBasis
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import QICLean.Algebra.Matrix.MatrixReindex
+public import Mathlib.LinearAlgebra.Matrix.Vec
+public import Mathlib.LinearAlgebra.Pi
+public import Mathlib.LinearAlgebra.Span.Basic
+public import Mathlib.LinearAlgebra.Trace
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Matrix.Hermitian
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.Algebra.NonUnitalHom
+
+@[expose] public section
 
 
 
@@ -268,7 +273,7 @@ theorem exists_identity_traceless_basis {d : ℕ} [NeZero d] :
     have h := congrArg (fun f : Matrix (Fin d) (Fin d) ℂ →ₗ[ℂ] ℂ ↦
       f (b (es.symm a))) hcoord
     simp only [LinearMap.smul_apply, smul_eq_mul, Module.Basis.coord_apply,
-      Module.Basis.repr_self, Finsupp.single_apply, if_neg hne] at h
+      Module.Basis.repr_self, Finsupp.single_apply, ite_eq_right hne] at h
     simpa [b', tr, traceLinearMap_apply] using h
 
 /-- Projection of a finite matrix onto the traceless hyperplane along the identity. -/
@@ -693,3 +698,5 @@ theorem Matrix.trace_vecMulVec_mul {β : Type*} [Fintype β]
   rw [Finset.mul_sum]
   refine Finset.sum_congr rfl fun i _ => ?_
   ring
+
+end -- Palomar public export section

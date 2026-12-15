@@ -1,8 +1,12 @@
-import Mathlib.Analysis.Normed.Group.Basic
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
+module
+
+public import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-! Stability of vector-valued valuations on a finite Boolean lattice.
 This verifies an actual uniform approximation statement for arbitrary
@@ -85,3 +89,5 @@ theorem exact_singletonModel (f : Finset α → E)
   simpa only [mul_zero, norm_le_zero_iff, sub_eq_zero] using h
 
 end NetworkInformation
+
+end -- Palomar public export section

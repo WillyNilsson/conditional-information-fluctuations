@@ -1,0 +1,966 @@
+{
+  "schema": 1,
+  "frozen_at_utc": "2026-12-15T00:17:24.180246+00:00",
+  "status": "draft_source_frozen_validation_incomplete",
+  "repository": "WillyNilsson/conditional-information-fluctuations",
+  "public_historical_base": "48c7d9b547d6457355599e21167b38c0153d98e4",
+  "recovered_local_base": "d68f0db7a382e71784a2552609096bf97a731ee9",
+  "proposed_branch": "supervisor/2026-12-15-conditional-palomar-port",
+  "local_branch": "supervisor/2026-12-15-conditional-port-continuation",
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "current_compiler_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "input_file_count": 142,
+  "inputs": {
+    ".github/workflows/palomar-port.yml": "577e740bc53c2c954b07974c735065d194143a638690f2492155abf979262368",
+    ".github/workflows/verify.yml": "4e9a2a85b6509a91a2606e78686cd2b06269036019403e057855dbf28d5171a1",
+    ".gitignore": "35d6a4a8c6e6eaa3f74d8c0e4a1cd244bee8db0f789b04398de990ebf8af2932",
+    "LICENSE": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+    "NOTICE.md": "b5f227a4a07df63bfe50e04d72a680a8ceffb18040759e4a302c1e2c73fa7602",
+    "formal/AuditAll.lean": "af514e640d70f5b9a5d9e660f138deb362bdb44cf3144afdd598eac5d4005da5",
+    "formal/CLAIMS.json": "bc2f43dd37a5b5aa5468550a019260c5e3dc23b5fe030dfe22b795f0745b801a",
+    "formal/ConditionalFluctuationsAudit.lean": "3b8e87ee7b7f380787970575064cfeee96a77a42114e78cc0d92b616e49fb6f8",
+    "formal/ConditionalFluctuationsChallenge.lean": "c955a6a6fcbd67600f63f9e50e6b0ac248c83c730b262dcb724cb6f5a21f1dfb",
+    "formal/ConditionalFluctuationsPort.lean": "a1ce2d5adeb6e441e62ff3418cb23fb0644c272227ea89248aed9060908599fd",
+    "formal/ConditionalFluctuationsRawAudit.lean": "b5f55cd4e271e518837e73323a7a5c1c5f2c79a5058bcd85e2513fd5ad227a43",
+    "formal/ConditionalFluctuationsSolution.lean": "81eb6da3f44f6f192565dd927bd12f821f450c21603cc2669edc8d39c4d2064b",
+    "formal/EntropyFluctuation/AmbientCovariance.lean": "53d7d740805b5100cdcbdffb5d17ca8a3e85deb97c36843e19b1ad511a685d25",
+    "formal/EntropyFluctuation/ApproximateValuation.lean": "5e90dfceb4cbbb8c54ebdcfd49d8cc3edbedea636f1494a27272046bfcd69eb8",
+    "formal/EntropyFluctuation/CanonicalCutField.lean": "c008b106ea1b87a2e4432f5eab5c6b17f88b6c4d3363198796db8c9195c09347",
+    "formal/EntropyFluctuation/CanonicalCutGeometry.lean": "479fc5aca0a7fa30fb1f4936c533bf5533b84508c8bfc97e5296585d0c1cc989",
+    "formal/EntropyFluctuation/CanonicalCutLattice.lean": "468bb345b862f2b07c36580efb16d318a18c52dfaabf0f5ad900fe713dc32e23",
+    "formal/EntropyFluctuation/CanonicalCutStability.lean": "8a5b567a50b9c22e591dbcbd75122cf150015e7282d92f04dee8c80fbe82a108",
+    "formal/EntropyFluctuation/CanonicalGaussian.lean": "0403bc652468d7e52f8d9666fbe8a7ed4dfad2a569d3579db0d3bde2db062328",
+    "formal/EntropyFluctuation/CanonicalNetwork.lean": "ed6a2164dd1b23b5fcb97c7975649b841b9869a084b2332fd7d44978ee0b8f9b",
+    "formal/EntropyFluctuation/CanonicalTensorFactors.lean": "c2a957c3040bd938952612fcdec9e4e269de35bdab71168647706735e204e9c0",
+    "formal/EntropyFluctuation/ConditionalBounds.lean": "f5877bfd5de6fbaac243583812670671bb3fb5c4a78dd3b8dc6f181b6393d962",
+    "formal/EntropyFluctuation/ConditionalDefinitions.lean": "31dba6909ee106a972a62c971789fb6a3086e0971e9953fc8e0c1af87b6f65c4",
+    "formal/EntropyFluctuation/ConditionalInformation.lean": "05cb22311d154e8360cff2549534b90027cb142803e9ca3c82e660d9ac4b0622",
+    "formal/EntropyFluctuation/ConditionalTraceMass.lean": "53e636bcdf8bb2a9a3bf8d0c1ccc2c2f653a9ea226c3cd9628121d1f8b765222",
+    "formal/EntropyFluctuation/ConditionalTracePairing.lean": "d4d649fbc25bdb63173a19203350e810adf457bb56305ec58dddfe0e63baf119",
+    "formal/EntropyFluctuation/ConditionalVectorDefinitions.lean": "3b3de4ec1c2b0ca68b41b2c90f9570e93cad5d1dabc9c71fa5d1ad383804ecb0",
+    "formal/EntropyFluctuation/ConditionalVectors.lean": "c262deb92fcc24ff922a4042bb2ae82e05fb3648878b44357f678740d6761809",
+    "formal/EntropyFluctuation/CovarianceTail.lean": "d87e5968f295acfd12630d382c7f0de5def1b1dd8734122e59d762df000f9bd4",
+    "formal/EntropyFluctuation/EigenvalueBounds.lean": "63366c2c5a5e5a8556b51ca499d9d43672c111c9593e0c6bbe905b75beb915a4",
+    "formal/EntropyFluctuation/FiniteCoupling.lean": "990a5db7676b6a2272acf75dba2f98361174ead524e5cfbe0def08748fe922c4",
+    "formal/EntropyFluctuation/GaussianCoupling.lean": "1bb8083c69e67408aec0a41e4d9b6e38975e355835af6e121f03b3f15e1baa61",
+    "formal/EntropyFluctuation/HilbertSchmidt.lean": "fc9d16a5e07806ea517e6f4b4c6a8b1f3d8e2afb84a532bac9a7e70de5e4ba00",
+    "formal/EntropyFluctuation/IdealMinCut.lean": "3069a2a656ce02ac6cbd3b2e20efec01b903c91220fef3add3da44fc12d724ec",
+    "formal/EntropyFluctuation/ImaginaryCovariance.lean": "660f969960dd1c52fb7af7c15156cedb3e20a5d83bc5da1de41be03db9cc727b",
+    "formal/EntropyFluctuation/InformationGeometry.lean": "27152fba201eeae2a0146c0da5e73f5bc43432f7d348bd091bd2f635f39a6fde",
+    "formal/EntropyFluctuation/InformationWidth.lean": "e563684b833e561d0fc37f1101e7d83a503dcc920fddab10ee18e5c50c9e8da4",
+    "formal/EntropyFluctuation/LatticeStability.lean": "ed41b15bd61a4ce564e13f0db9c8a0126b7e32ee9b78b27d3681f0c9e47f75ae",
+    "formal/EntropyFluctuation/MarginalGeometry.lean": "c6e59c3879ce0be5dcba371c7b73b2087cdc5e88b2c64b6e1e9542a8db3df862",
+    "formal/EntropyFluctuation/MatrixSpectrum.lean": "9fc10e208e733a5aa4f13b9eb0c48ac6879f618abd812eb45d4e77fcbe671d39",
+    "formal/EntropyFluctuation/Popoviciu.lean": "18e279067e246cac0b4efebb3aef89e1e37bde84b7adc328cf917567a199eb36",
+    "formal/EntropyFluctuation/ReindexGeometry.lean": "2ecb61ffef4a449ea6747cfa5ee84042ae3d29786a266ae7e46520b2e3d375d9",
+    "formal/EntropyFluctuation/ScalarMoments.lean": "b64154e176755880695f5db81fff0f79b6eddadd5d913ef0cea7904a45c6e1dd",
+    "formal/EntropyFluctuation/ScalarMonotonicity.lean": "09f0455886ea4e768ec5bc729198de1a7b92c101c6b9ec4acf2c7e9d1113d69d",
+    "formal/EntropyFluctuation/SharpScalar.lean": "f1899ae9f59593825972c2d308e16db0c66e413cc4f91b79e071558d4c8b3a59",
+    "formal/EntropyFluctuation/Sharpness.lean": "12525463d90c778dbe0d8e34ea1fff419bdfe8d737715b58645c9c97980a3e14",
+    "formal/EntropyFluctuation/SharpnessActiveConstraints.lean": "503b9cd770f21b63c553354cdadfc172002defc0bf6d10bab8165028da04052d",
+    "formal/EntropyFluctuation/SharpnessAmplitudeConstraints.lean": "472cc147bb5de09adec7821057cbf8d465ceb28d931b74aefa33769aac79b321",
+    "formal/EntropyFluctuation/SharpnessAnalytic.lean": "7e5ef09163979b1586ec67f0b979348c19d72550e4c9d1d4181b329b976f92f4",
+    "formal/EntropyFluctuation/SharpnessConditionalFamily.lean": "058421238a5d7d1d191f11d5439cfacd236f1169470f5c2559f505b57334a9cc",
+    "formal/EntropyFluctuation/SharpnessConditionalSingular.lean": "25368f428d1ad4ea95109ef2b9894faacf0fefb5e7f57eca62458a237e2da598",
+    "formal/EntropyFluctuation/SharpnessConditionalStrictness.lean": "24a3c27d336f2b34d1d90db46308ac2616044fe8d9ff769e603bc939975408e8",
+    "formal/EntropyFluctuation/SharpnessDiagonal.lean": "7dead999dcda11219a35ce930463888a03eaf31f215144839d1104b59bef5457",
+    "formal/EntropyFluctuation/SharpnessEntropyDilation.lean": "e4d103468f7b00b2e7269248844adb49188777d9b08e91e9cd346a756334c74f",
+    "formal/EntropyFluctuation/SharpnessEntropyGradient.lean": "bf13c979638d6edc32b8cfe6adea23642c7562ecda87b72df05284ad35fd85cf",
+    "formal/EntropyFluctuation/SharpnessEntropySquare.lean": "c1f0b45aa7eddc2c2891c83def83d58dac6bae1dd6b25627ce89fd87d28f079b",
+    "formal/EntropyFluctuation/SharpnessLimits.lean": "023899e4494830cc4535e603402742f616a5f71df077365eb337948cf98b228c",
+    "formal/EntropyFluctuation/SharpnessMatrix.lean": "4bcd8ab75d2d4367af6d1e31ff5255c330e1d2081ead73e42b75c41b498b8eac",
+    "formal/EntropyFluctuation/SharpnessMoments.lean": "bea8149dcd7fa9ffd73ebf5db49ee942638a23a35dbf57e6057cf076f2d9c3d8",
+    "formal/EntropyFluctuation/SharpnessQuantum.lean": "612d3229edeee594dc96813990efa140ce8a85c912e1bf8256559ece0e0f6479",
+    "formal/EntropyFluctuation/SharpnessSpectrum.lean": "cb4d58ed5d198c047f805c61ccbeebbe0ac4a7f9f641a3d3b1c1574691a60092",
+    "formal/EntropyFluctuation/SharpnessStrictness.lean": "19dee57a4cdc48e7f6e1d1e0b80ee4a5afc08150f1c4cb1a88e0866ec1bc0899",
+    "formal/EntropyFluctuation/SharpnessSubsystems.lean": "e32c5a16ddd51f7aa1cca8478e23f47d57422e105bf80fece563ebcb6eb4ef2c",
+    "formal/EntropyFluctuation/SharpnessTraceGradient.lean": "e96bc95482a35d95d866938f3f92b47a7c7f2c0e91781b782999a5fab876a0a3",
+    "formal/EntropyFluctuation/SubsystemGeometry.lean": "e03ff57dafde487eff7c7cf866ce5f6e4793511dc158fec9a982705ed38858e9",
+    "formal/EntropyFluctuation/SubsystemObservables.lean": "d870d2f021d0e63247a29817d955b4c127859a75cfe1e26a9f36776171d3da75",
+    "formal/EntropyFluctuation/TensorIndex.lean": "b98850140433c5cc1fc670815524083ae510134eaca03676355f0783cc9604ee",
+    "formal/EntropyFluctuation/TensorSubsystems.lean": "5b222f86434227f8df1d1f3ded8497fb9dd8adf609d5702bfa2418ea83d76563",
+    "formal/EntropyFluctuation/TensorVectorTransport.lean": "fcf3e6c4a7a50d0d475db737592771d67b8c0dafff6f9665fd63e54150297064",
+    "formal/EntropyFluctuation/TripleGeometry.lean": "8207b34671fe5e9c3758dfd248109e4319aaa71c6d2296def22f00e14c1428ac",
+    "formal/EntropyFluctuation/TripleStability.lean": "7df7f208a374e9b20875ebf91976f1fe0a3ca45f2372f380108e0fe3f7a5855e",
+    "formal/EntropyFluctuation/WidthCorollaries.lean": "3e793d79fa8c1f53d2471455da24a4efd75579d19f2deba37271f1b1372e8cdc",
+    "formal/EntropyFluctuation.lean": "f24454c9f0323996ed8cfe797a896218820c8d437be1e9f89bebafab9ae67643",
+    "formal/build_serial.py": "a3b5f0ff41c6aee303c6082fbb00a5c57e5dbc3d6003c1cead8f8e1225f6e7cd",
+    "formal/cache_roots.py": "9950d551839810bfb05d198504d0708b0a1ba2c4c87f7476b564bb2e27ed5d0c",
+    "formal/check_module.py": "c097db2a9a23a7a84b4de1f1020896b1296f88d35d3ed073fd4bdfd6adaadbe1",
+    "formal/comparator.json": "c16643bdaa0368cb6f45b6338b14133036175e14852ec93e8f6aa8926e326255",
+    "formal/formalization.yaml": "30ff2e737235052c05eadb68fd1a174bf0920ccfa5b59a6f73d02f1f68df99f2",
+    "formal/lake-manifest.json": "7ef5cb0f79fd686f5d34ca2f679da573d3db05fc68cb552e565a1715138d7835",
+    "formal/lakefile.toml": "4a907931c7bcf1614f1f356eead75e9ceb54b0ab4779837c164a8df968593750",
+    "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "formal/vendor/QICLean/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "formal/vendor/QICLean/PALOMAR_PORT_NOTES.md": "cc5b0ba6a57ff02c5eff011130d280a7b2b1b1045e0b4dc7262955c5b054a086",
+    "formal/vendor/QICLean/PORT_NOTES.md": "c915b79d20affb736e40cc6cdd37c8afdc358cdb2974d8fb9ad9322a71af6e19",
+    "formal/vendor/QICLean/QICLean/Algebra/Combinatorics/FinSum.lean": "439416c98fbdc762309707fa86c74e7f116b327fc5f54406935a1d2da1ea547b",
+    "formal/vendor/QICLean/QICLean/Algebra/Hermitian/OrthogonalProjection.lean": "9942ca6609bc4dd5205230674b646696f1d0e69b736193e5a0cb2743cf35d17f",
+    "formal/vendor/QICLean/QICLean/Algebra/Matrix/KroneckerEmbed.lean": "e4c3e9b84d95b9d32d41213d211d69529da8138bbf0c1caff6202defd3550483",
+    "formal/vendor/QICLean/QICLean/Algebra/Matrix/MatrixAux.lean": "7827df31472ac60f98a062005ea413b0e1f699411d5821c12d5e4631d2f283e0",
+    "formal/vendor/QICLean/QICLean/Algebra/Matrix/MatrixReindex.lean": "033a21b0c2735196e7fd9899d2f167e445315f6885e488f298c2ef0d0bd63d61",
+    "formal/vendor/QICLean/QICLean/Algebra/Matrix/MatrixTracePairing.lean": "b67ba59a85aaa44992132daefb74bb1485710e178f8771772018593f0d002e6b",
+    "formal/vendor/QICLean/QICLean/Algebra/PartialTrace.lean": "921adfb3ee04f7e7051f4f21b4bf086de27814a5b3f46a891c24067ab0b12247",
+    "formal/vendor/QICLean/QICLean/Algebra/Unitary/MatrixIsometryEntries.lean": "be080ff06c563ca5239f73a91eac5c48f5da6f6ea837e4ca62abd2deba6e7304",
+    "formal/vendor/QICLean/QICLean/Algebra/Unitary/MatrixUnitaryBetween.lean": "c4d7644c1da8f286a4a67826c57dbfb03a0fbf8826b303755c704e58ed4497c5",
+    "formal/vendor/QICLean/QICLean/Analysis/Calculus/LiebScalarIntegral.lean": "f370b5bc4faec4e1ccf3f0db2e37500d52fe59f67fe888636524a2a43dddea9b",
+    "formal/vendor/QICLean/QICLean/Analysis/Convexity/LiebIntegrandConcave.lean": "b010b882eeddddd368123790b8d784853e3e3a2b2c7027ff885b003a0b61c214",
+    "formal/vendor/QICLean/QICLean/Analysis/Convexity/LiebOperatorConcave.lean": "e82b39065788cebbe1df0c79e951e0793e5ddc947e611886808f17618dd0df5e",
+    "formal/vendor/QICLean/QICLean/Analysis/Convexity/LiebOperatorIntegral.lean": "cc1a777f83da76030f767c34c264025a40e79311b5d9d4c5a8ffb5ba7a8042d2",
+    "formal/vendor/QICLean/QICLean/Analysis/Convexity/OperatorConvexity.lean": "6f8c773930597bfe993e5a2e06a2ba85c55c16a878763882ea3f7242bc940a6d",
+    "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/CfcConjugation.lean": "811e2c259d75a4f8ff9e23b1bdf41b44113519664cbd2c8045037103c54a7b9a",
+    "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/CfcKronecker.lean": "b3995cc422794a33fb875ca8db3530ddec5e5cda3cb19b568ec45ed01470b0d6",
+    "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/MatrixPowers.lean": "1c71a1c76047604bf9e024b3e00b78c34dd6b27f0021216a4c81342fda46e134",
+    "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/MatrixSqrt.lean": "3cce5df630ee69cb32c42672273cf82900b48acc8d837d6e5b472da048057782",
+    "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/SpectralQuadraticForm.lean": "845f39ddd60f48fa300e62218c37d500559ce68cc66cdbb7d3bb9487c08d2b20",
+    "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/TraceCFC.lean": "726c52706d3bb3309ec57357112c1d9c59a6f94f06a5b36e684da275d33634ba",
+    "formal/vendor/QICLean/QICLean/Analysis/Order/DensityMatrix.lean": "9761b4170cac79984c5b0c380daf2b07337c6b19f001a1f9b55e46f805348437",
+    "formal/vendor/QICLean/QICLean/Analysis/Order/LowEnergyPerturbation.lean": "3531f97322216ffd12dd27b8e76042fb70dd64babbec109cef15eef1b58129a2",
+    "formal/vendor/QICLean/QICLean/Analysis/Order/PosSemidefCommute.lean": "3dc1c29cd3895c761cfec656a0e8cb89df0cf1d5a40ccc35481082c877d12b14",
+    "formal/vendor/QICLean/QICLean/Analysis/Order/SuperoperatorResolvent.lean": "471732eabebcdfe9eebfa693bf260afe259e3164e5031a03eb36e6948d5b600d",
+    "formal/vendor/QICLean/QICLean/Analysis/Projection/PosSemidefSupport.lean": "2ea8a964f7adae37ccfdd9050e33186c4ae80d9c192b21f7086f97a07f2318a2",
+    "formal/vendor/QICLean/QICLean/Analysis/Real/ComplexSqrt.lean": "801f6fa19e308cef317e259a51d839ab35516b0e36ec37df1b4a034a52ece111",
+    "formal/vendor/QICLean/QICLean/Analysis/Resolvent/FunctionalCalculus.lean": "61887c9d67e413e83fe0fe215c5e62f6613150a46d7dea640ad1a0f14ef65bcc",
+    "formal/vendor/QICLean/QICLean/Analysis/Subspace/ViableSubspace.lean": "d5ec6fd5691fc4286c1da8f1d49d954de3095c4774bbe4ff6f583d2a19a8226c",
+    "formal/vendor/QICLean/QICLean/Analysis/Support/MarginalSupport.lean": "f0b99d843743a706078b113d74d643deb14be3eefcde7a68de6f10b8a4db252d",
+    "formal/vendor/QICLean/QICLean/Channel/Basic.lean": "7925e5eba8612072651c2ad0c678670a10590f82efba4093b9942a3948d1dadd",
+    "formal/vendor/QICLean/QICLean/Channel/Convexity/IntegralJensen.lean": "3a1f0cf4be2fe2d549ee64d6b80ab7f7f8219e1f0036102b8f54ee3f8f08c297",
+    "formal/vendor/QICLean/QICLean/Channel/Convexity/LiebConcavity.lean": "1cc04b4184dafc0f2adbd033f3b37283c071f59088fcf745881514000d84b8d4",
+    "formal/vendor/QICLean/QICLean/Channel/Convexity/OperatorJensenAux.lean": "528155b596c1bb28070d7fe88d7cc877e256129840c6483b76bf9562e9e7f9da",
+    "formal/vendor/QICLean/QICLean/Channel/KrausMap/KrausCPTP.lean": "b943eb2c0159bf6bf8f7e573ff1dfb9643cd4aacd4fae93085f28cf241eaea46",
+    "formal/vendor/QICLean/QICLean/Channel/KrausMap/KrausRepresentation.lean": "18439fc8834137f927cf574e20afb7832d910187c179987359814ece9118c970",
+    "formal/vendor/QICLean/QICLean/Channel/Schwarz/AndoLieb.lean": "94ff3fef7c465c2f704d1b33e628de6ac0c66751dc52c65d9dcea76579144ea7",
+    "formal/vendor/QICLean/QICLean/Channel/Twirl/ComplementaryWeylTwirl.lean": "c3af18ad822305d4f6984728305a6de7b2dba79be469fd0311d9a99a2f3e96ac",
+    "formal/vendor/QICLean/QICLean/Channel/Twirl/WeylTwirl.lean": "b626b1a4e9b38a287fc6cbab5fec99fb7c8d2a041aaa4fe1a8bc1e7eaa02664a",
+    "formal/vendor/QICLean/QICLean/Entropy/Classical/ProbabilityEntropy.lean": "edb7db3bd2ec41d2d9780059255db696dae68658edb296ede226b203ad2a64e3",
+    "formal/vendor/QICLean/QICLean/Entropy/Relative/KleinInequality.lean": "bc691325c3b1e74ba5233156546d3e225d91c857c3a60255ab241adeae8ded74",
+    "formal/vendor/QICLean/QICLean/Entropy/Relative/LiebTraceExponential.lean": "1e6312b4e709d34ce5439e383cc18cb82565f092f35937889e7ca7ff0c8acd95",
+    "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyConvexity.lean": "fae33ebf853bea724f3dc63b82590742eb974e01bc618925ceafa8014c67a912",
+    "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyDataProcessing.lean": "1002c31e4864d0cbb7990c742828dc209f9a5479c7a28f0c8a771b267c390f5e",
+    "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyUnitaryInvariance.lean": "b5ba289abe67b9c973bc877833402f3f18f29da7b63d507509d53e338227c43c",
+    "formal/vendor/QICLean/QICLean/Entropy/Relative/ResolventIntegral.lean": "566df0b73c203092b63520176c05bb479b00266518b5fbe24b530a456e625097",
+    "formal/vendor/QICLean/QICLean/Entropy/StrongSubadditivity/StrongSubadditivityPosDef.lean": "aa59729ce0adfc4fbd18be85ecb4d26d2163f1813aa59180051f367d87fde95b",
+    "formal/vendor/QICLean/QICLean/Entropy/VonNeumann/Entropy.lean": "36a209fc4dcf48305a1f2d35138de7a4f8dd530e8892a2e7830beac5db3eee31",
+    "formal/vendor/QICLean/QICLean/Init/Irreducible.lean": "0b292e9893ef55c62271b300bc3ffc12880d242088bea56da1b2ee64a8bc253b",
+    "formal/vendor/QICLean/QICLean/Spectral/Eigenvalue/HermitianExtremalEigenvalues.lean": "8fdd3285cf7ac880ef5a57431c38a106bfaa4f72d14a6f786cd304c3b34dd215",
+    "formal/vendor/QICLean/QICLean.lean": "52f39fa4fa3af5c47dd243233e3052808b231db7c0ec4a723e2373c07da1b3e2",
+    "formal/vendor/QICLean/compatibility.patch": "8879a1c72a2aa02979595ef7a720cbf0994bbe46d6a84139ce5011fc407ce628",
+    "formal/vendor/QICLean/lakefile.toml": "eeb5395e0ebdb80aa5688427d9aa26f57441b692cc56f1dc920c03c2fa715216",
+    "formal/vendor/QICLean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "formal/vendor/QICLean/upstream-sources.json": "9f66a1c385b9d54699eddea87022c529fe330c87aa7709298030a3f259eb55f3",
+    "formal/verify_evidence.py": "00a9fe333782ef1b5076086809e8054360bda374a53fd1527da15bd618f26f1a",
+    "formal/verify_palomar_port.py": "5b9e74b7047dd2a522086635bab0d3ea4dcf2dde562d8d167bfa92450378d03b",
+    "publication/palomar-port/compatibility-changes.json": "dc24e616b03da75409b75412d9b6fdee04f828de190999219caaf9b62c1d3716",
+    "publication/palomar-port/source-baseline.json": "02c4417bf2dc43adea0522966fa6780bac206f8ac227314d2e5754a0fa58da5b"
+  },
+  "dependencies": {
+    "mathlib": {
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "tracked_clean": true
+    },
+    "plausible": {
+      "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "url": "https://github.com/leanprover-community/plausible",
+      "tracked_clean": true
+    },
+    "LeanSearchClient": {
+      "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "tracked_clean": true
+    },
+    "importGraph": {
+      "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "tracked_clean": true
+    },
+    "proofwidgets": {
+      "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "tracked_clean": true
+    },
+    "aesop": {
+      "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+      "url": "https://github.com/leanprover-community/aesop",
+      "tracked_clean": true
+    },
+    "Qq": {
+      "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "url": "https://github.com/leanprover-community/quote4",
+      "tracked_clean": true
+    },
+    "batteries": {
+      "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "url": "https://github.com/leanprover-community/batteries",
+      "tracked_clean": true
+    },
+    "Cli": {
+      "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "tracked_clean": true
+    }
+  },
+  "regular_lean_files": 117,
+  "historical_lean_files": 112,
+  "proof_closure_modules": 113,
+  "compilation_coverage": {
+    "successful_modules": 87,
+    "reused_modules": 86,
+    "freshly_compiled_new_module": "EntropyFluctuation.GaussianCoupling",
+    "current_sources_and_recursive_closures_match_partial_receipt": true,
+    "current_main_objects_and_original_log_hashes_match": true,
+    "partial_receipt_archive": "continuation-validation-attempts.tar.gz",
+    "partial_receipt_member": "evidence-round4/progress.json",
+    "partial_receipt_sha256": "f6a3c79381137e801ecafa35fbcbd88bc6afd2e37810c8f9bf8af7165a64df78",
+    "records": [
+      {
+        "module": "EntropyFluctuation.ConditionalDefinitions",
+        "source_sha256": "31dba6909ee106a972a62c971789fb6a3086e0971e9953fc8e0c1af87b6f65c4",
+        "object_sha256": "027ec734efeeee1d2b73931e5956de24d463d71e3528d58ae8e187fafd08ad5d",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ConditionalDefinitions.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.SharpScalar",
+        "source_sha256": "f1899ae9f59593825972c2d308e16db0c66e413cc4f91b79e071558d4c8b3a59",
+        "object_sha256": "ba95d95f76140eab02c264ac64ec9dc4428d16ac1c6c353ef5fc85092cb72cf7",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.SharpScalar.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ScalarMoments",
+        "source_sha256": "b64154e176755880695f5db81fff0f79b6eddadd5d913ef0cea7904a45c6e1dd",
+        "object_sha256": "64b7575eedd60edb1d94c453cc4eb4bcd3339e48d23f4c6864ed4670e74f6816",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ScalarMoments.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.MatrixSpectrum",
+        "source_sha256": "9fc10e208e733a5aa4f13b9eb0c48ac6879f618abd812eb45d4e77fcbe671d39",
+        "object_sha256": "ed6c3b3b562744d971ba0933e5347a88f834d1492d4a0823bfd9789be1bd2e45",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.MatrixSpectrum.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.HilbertSchmidt",
+        "source_sha256": "fc9d16a5e07806ea517e6f4b4c6a8b1f3d8e2afb84a532bac9a7e70de5e4ba00",
+        "object_sha256": "a65c97c4cf28970764abf8ab61f336b02337aade3d44f18a5a8e19a01c73c1ff",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.HilbertSchmidt.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.SharpnessSubsystems",
+        "source_sha256": "e32c5a16ddd51f7aa1cca8478e23f47d57422e105bf80fece563ebcb6eb4ef2c",
+        "object_sha256": "7b84b8959a3c62f291a09df9ad9bdbc0a198b08d55d4364d77bc445d66a34ae7",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.SharpnessSubsystems.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.TensorIndex",
+        "source_sha256": "b98850140433c5cc1fc670815524083ae510134eaca03676355f0783cc9604ee",
+        "object_sha256": "451f71f61af8b1c5c488b9adcf2dc285094482dd5f7f6926dbf486c027a79275",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.TensorIndex.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.TensorSubsystems",
+        "source_sha256": "5b222f86434227f8df1d1f3ded8497fb9dd8adf609d5702bfa2418ea83d76563",
+        "object_sha256": "d4ab36baf281d615bec35f663ef0caf6fbd69ea02cff7abc5a83dc0495fbe017",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.TensorSubsystems.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.CanonicalTensorFactors",
+        "source_sha256": "c2a957c3040bd938952612fcdec9e4e269de35bdab71168647706735e204e9c0",
+        "object_sha256": "849761a476854e3077a130495d3b29ff3c250d98d155e8be9597385173062637",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.CanonicalTensorFactors.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.InformationGeometry",
+        "source_sha256": "27152fba201eeae2a0146c0da5e73f5bc43432f7d348bd091bd2f635f39a6fde",
+        "object_sha256": "6383e160d32ea221e03ef9132002824175d30f6b0aabc1219418080c16fe7796",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.InformationGeometry.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.EigenvalueBounds",
+        "source_sha256": "63366c2c5a5e5a8556b51ca499d9d43672c111c9593e0c6bbe905b75beb915a4",
+        "object_sha256": "bb75465d1fc1842402fa1dccdb80cd3718478a184e4f546425ca4147495ffd72",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.EigenvalueBounds.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.Popoviciu",
+        "source_sha256": "18e279067e246cac0b4efebb3aef89e1e37bde84b7adc328cf917567a199eb36",
+        "object_sha256": "1917650b19a0ed30ca0c6cbd9ac21b7a623abdac183d42ea1de5f4c27aca1629",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.Popoviciu.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.InformationWidth",
+        "source_sha256": "e563684b833e561d0fc37f1101e7d83a503dcc920fddab10ee18e5c50c9e8da4",
+        "object_sha256": "b6fe9c11b5e0c7248ca412317e77f65a314ddd747527f5dd6d2d7bf3e02bcdf5",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.InformationWidth.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Init.Irreducible",
+        "source_sha256": "0b292e9893ef55c62271b300bc3ffc12880d242088bea56da1b2ee64a8bc253b",
+        "object_sha256": "4e41b704774243d0d88a889754af47cb3131ef0fae7e10080aa27ade31a2463d",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Init.Irreducible.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Algebra.Combinatorics.FinSum",
+        "source_sha256": "439416c98fbdc762309707fa86c74e7f116b327fc5f54406935a1d2da1ea547b",
+        "object_sha256": "8fdf7d3a57d05c157764a02239dcc2b913a5f9fe464c579ab70bbbb2f428e26b",
+        "log_sha256": "472b45d8b0aeaae441e77be90cc3c8d1504b32729c5e952d7ec15c939ea0fbca",
+        "evidence": "evidence-round4/build-QICLean.Algebra.Combinatorics.FinSum.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Algebra.Matrix.MatrixReindex",
+        "source_sha256": "033a21b0c2735196e7fd9899d2f167e445315f6885e488f298c2ef0d0bd63d61",
+        "object_sha256": "d1b3c642e533ef3135066e3c6c1d326dcf66e0b2b9d6651ce176c2a1f9b8e935",
+        "log_sha256": "bd7b6d1a8768d2f5909a3f12f7bac733c5829190abd1d4eb00f9af165346d0c9",
+        "evidence": "evidence-round4/build-QICLean.Algebra.Matrix.MatrixReindex.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.FunctionalCalculus.CfcConjugation",
+        "source_sha256": "811e2c259d75a4f8ff9e23b1bdf41b44113519664cbd2c8045037103c54a7b9a",
+        "object_sha256": "7791025bdbe97d83266cf7af2868d574cf337aa7dd12a2bdb2d21c3ff53ffd54",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.FunctionalCalculus.CfcConjugation.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.SubsystemGeometry",
+        "source_sha256": "e03ff57dafde487eff7c7cf866ce5f6e4793511dc158fec9a982705ed38858e9",
+        "object_sha256": "24202b267a16338be597a8302a2797cdb31a40f6b5b7da1e26870c9528a1baaa",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.SubsystemGeometry.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ReindexGeometry",
+        "source_sha256": "2ecb61ffef4a449ea6747cfa5ee84042ae3d29786a266ae7e46520b2e3d375d9",
+        "object_sha256": "97f66938dfdbd715a1cadf21adf3eff656738f0f6bbb19ce9d6188e87e4dcf0e",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ReindexGeometry.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.SubsystemObservables",
+        "source_sha256": "d870d2f021d0e63247a29817d955b4c127859a75cfe1e26a9f36776171d3da75",
+        "object_sha256": "f30bc2545e27723a737fc6dabe2836ee158852131e01e288c76a632afad3ad30",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.SubsystemObservables.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.TensorVectorTransport",
+        "source_sha256": "fcf3e6c4a7a50d0d475db737592771d67b8c0dafff6f9665fd63e54150297064",
+        "object_sha256": "1d0e285076d3f955dacd5915ef421768d8dde83202d62deb678fef5aa475c659",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.TensorVectorTransport.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ConditionalBounds",
+        "source_sha256": "f5877bfd5de6fbaac243583812670671bb3fb5c4a78dd3b8dc6f181b6393d962",
+        "object_sha256": "56357fc0f8a21e7b7703f987878b4434d8572446219f6adb8c261a09f06dcf9a",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ConditionalBounds.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ConditionalTracePairing",
+        "source_sha256": "d4d649fbc25bdb63173a19203350e810adf457bb56305ec58dddfe0e63baf119",
+        "object_sha256": "dca0a0c344945bfad292d663e440b5b6e5d53a2debd3f6944871168d2b86b366",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ConditionalTracePairing.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ConditionalVectorDefinitions",
+        "source_sha256": "3b3de4ec1c2b0ca68b41b2c90f9570e93cad5d1dabc9c71fa5d1ad383804ecb0",
+        "object_sha256": "b1204d2b59dc22d5ea3d1ab90269503cad3d4d9970a007cf011b81f8827a352b",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ConditionalVectorDefinitions.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.MarginalGeometry",
+        "source_sha256": "c6e59c3879ce0be5dcba371c7b73b2087cdc5e88b2c64b6e1e9542a8db3df862",
+        "object_sha256": "25738d60a2be2e128c73385c67322c758c6fdd557b8e4066c7e7bfa7ca42f45d",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.MarginalGeometry.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.TripleGeometry",
+        "source_sha256": "8207b34671fe5e9c3758dfd248109e4319aaa71c6d2296def22f00e14c1428ac",
+        "object_sha256": "ea05028bea949f180fad5c31467c334838ea44dec2632159b338b44b93358ca9",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.TripleGeometry.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.CanonicalCutGeometry",
+        "source_sha256": "479fc5aca0a7fa30fb1f4936c533bf5533b84508c8bfc97e5296585d0c1cc989",
+        "object_sha256": "ade54c73b35664bd313e8702fc83550b58b33c217a5de3462f50d31d525cb18f",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.CanonicalCutGeometry.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.AmbientCovariance",
+        "source_sha256": "53d7d740805b5100cdcbdffb5d17ca8a3e85deb97c36843e19b1ad511a685d25",
+        "object_sha256": "9cdc998604f18c8426b444393f5118bb95f8a062d655df7c197ceeb387f3a3b6",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.AmbientCovariance.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ApproximateValuation",
+        "source_sha256": "5e90dfceb4cbbb8c54ebdcfd49d8cc3edbedea636f1494a27272046bfcd69eb8",
+        "object_sha256": "be65ed7f08ed4153b5822b5d96d20a56f905893514ec78e10ee9eb9c66bda031",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ApproximateValuation.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.CanonicalCutLattice",
+        "source_sha256": "468bb345b862f2b07c36580efb16d318a18c52dfaabf0f5ad900fe713dc32e23",
+        "object_sha256": "38a90964869891e6f64ec59dd62cd6871c59801f38f88b98127d6ee4e923abd8",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.CanonicalCutLattice.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Entropy.Classical.ProbabilityEntropy",
+        "source_sha256": "edb7db3bd2ec41d2d9780059255db696dae68658edb296ede226b203ad2a64e3",
+        "object_sha256": "3f0bcf122e61767a9abb5158f8be35448d99e180989dfcf81ba1d371d7341ab1",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Entropy.Classical.ProbabilityEntropy.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Algebra.Matrix.MatrixTracePairing",
+        "source_sha256": "b67ba59a85aaa44992132daefb74bb1485710e178f8771772018593f0d002e6b",
+        "object_sha256": "91c85b3534439b34022a37a3c93d393d4266cf21472a2fcd3fa2b8113a4762ad",
+        "log_sha256": "de85ddeeabdd9b27cee4012a40d9b8cd3c4695c0ef3ddca3c42776fe76fdd832",
+        "evidence": "evidence-round4/build-QICLean.Algebra.Matrix.MatrixTracePairing.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Order.DensityMatrix",
+        "source_sha256": "9761b4170cac79984c5b0c380daf2b07337c6b19f001a1f9b55e46f805348437",
+        "object_sha256": "d03eb539ae629bf25dd8114c092e18a10c4f0ba1fd1dd3e2aff86472ae3f58a8",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Order.DensityMatrix.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Channel.Basic",
+        "source_sha256": "7925e5eba8612072651c2ad0c678670a10590f82efba4093b9942a3948d1dadd",
+        "object_sha256": "416009e9d47dfcd1a0e35525f3722c8f8fc2c194400f318c43bc3b8c7032927f",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Channel.Basic.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Algebra.Unitary.MatrixIsometryEntries",
+        "source_sha256": "be080ff06c563ca5239f73a91eac5c48f5da6f6ea837e4ca62abd2deba6e7304",
+        "object_sha256": "24bb851467884d2f4160fcf6d54d9632267cf18bb0be156aaae5229174ef62c8",
+        "log_sha256": "31b8cd067f147c37948b5ea27297e1875f0916b539d37e45e691c3da9d91392c",
+        "evidence": "evidence-round4/build-QICLean.Algebra.Unitary.MatrixIsometryEntries.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Algebra.PartialTrace",
+        "source_sha256": "921adfb3ee04f7e7051f4f21b4bf086de27814a5b3f46a891c24067ab0b12247",
+        "object_sha256": "6c8769ee5d65a428699fd81519f57be40dfd6be394f6d4e84c697f6c74eecfde",
+        "log_sha256": "056cfa5108a851b21141983c072ed95a4314a626b03de347f837357f1e440fcd",
+        "evidence": "evidence-round4/build-QICLean.Algebra.PartialTrace.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.FunctionalCalculus.TraceCFC",
+        "source_sha256": "726c52706d3bb3309ec57357112c1d9c59a6f94f06a5b36e684da275d33634ba",
+        "object_sha256": "9fdfd064fe7c4bc4905b47363b1f4cc53f831ef6c3fa26cbb54a0ec412c28786",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.FunctionalCalculus.TraceCFC.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Algebra.Matrix.MatrixAux",
+        "source_sha256": "7827df31472ac60f98a062005ea413b0e1f699411d5821c12d5e4631d2f283e0",
+        "object_sha256": "686ce86092e19fe1490f45d86097815a006f2b7c0e82a788d12d2a950510aef9",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Algebra.Matrix.MatrixAux.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Algebra.Hermitian.OrthogonalProjection",
+        "source_sha256": "9942ca6609bc4dd5205230674b646696f1d0e69b736193e5a0cb2743cf35d17f",
+        "object_sha256": "474b05ee04bfbfdcac725f6f4dfc5590d9123d6589d46a8a6c19d74ba8cc40ad",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Algebra.Hermitian.OrthogonalProjection.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Projection.PosSemidefSupport",
+        "source_sha256": "2ea8a964f7adae37ccfdd9050e33186c4ae80d9c192b21f7086f97a07f2318a2",
+        "object_sha256": "06efeb0b9173195b52da1dbc1a1308cb54be2345a2e04c58557cc8a6f6099bd6",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Projection.PosSemidefSupport.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Algebra.Matrix.KroneckerEmbed",
+        "source_sha256": "e4c3e9b84d95b9d32d41213d211d69529da8138bbf0c1caff6202defd3550483",
+        "object_sha256": "2286fab983d0f7284c86bb80a52dd683b6c736de3d0616d447acf58cf935cf89",
+        "log_sha256": "2832a17b10265d2793ead4ce24b20406c0b2dd674e622ee4c996045788b223a1",
+        "evidence": "evidence-round4/build-QICLean.Algebra.Matrix.KroneckerEmbed.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.FunctionalCalculus.CfcKronecker",
+        "source_sha256": "b3995cc422794a33fb875ca8db3530ddec5e5cda3cb19b568ec45ed01470b0d6",
+        "object_sha256": "fdbcbf0acaac43a5f2d1edf53defb888568f707145473a2a87e6c3c577546277",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.FunctionalCalculus.CfcKronecker.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.FunctionalCalculus.MatrixSqrt",
+        "source_sha256": "3cce5df630ee69cb32c42672273cf82900b48acc8d837d6e5b472da048057782",
+        "object_sha256": "0090dff9987e2c0d269eb0086049cc19cba328170601a5be624b2172838d9dc3",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.FunctionalCalculus.MatrixSqrt.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Channel.KrausMap.KrausRepresentation",
+        "source_sha256": "18439fc8834137f927cf574e20afb7832d910187c179987359814ece9118c970",
+        "object_sha256": "f33bc9a4a502d9abf09ec010682959537ea6aecad469b024c0e45d56d6ac94f9",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Channel.KrausMap.KrausRepresentation.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Channel.KrausMap.KrausCPTP",
+        "source_sha256": "b943eb2c0159bf6bf8f7e573ff1dfb9643cd4aacd4fae93085f28cf241eaea46",
+        "object_sha256": "14b134342263eafe98e8d476127bc01965bd089e2ddf1d0d663f1f6d991e74e6",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Channel.KrausMap.KrausCPTP.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Entropy.VonNeumann.Entropy",
+        "source_sha256": "36a209fc4dcf48305a1f2d35138de7a4f8dd530e8892a2e7830beac5db3eee31",
+        "object_sha256": "067d5a0eff4aacf4174b4f86f95f44fcd5fda88f39b10006bec3bfc84a020d49",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Entropy.VonNeumann.Entropy.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Entropy.Relative.KleinInequality",
+        "source_sha256": "bc691325c3b1e74ba5233156546d3e225d91c857c3a60255ab241adeae8ded74",
+        "object_sha256": "f13a41c78b4d9cdd7e2e2b70ce300ee61ed97096ed123a3b1cb8dd8ee7f5a469",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Entropy.Relative.KleinInequality.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Order.SuperoperatorResolvent",
+        "source_sha256": "471732eabebcdfe9eebfa693bf260afe259e3164e5031a03eb36e6948d5b600d",
+        "object_sha256": "50273a8cf3a77d611752eb4f9efc68b1c45da38c1db4e52b76045e008b3497c8",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Order.SuperoperatorResolvent.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Entropy.Relative.ResolventIntegral",
+        "source_sha256": "566df0b73c203092b63520176c05bb479b00266518b5fbe24b530a456e625097",
+        "object_sha256": "8f61ff0ef90e3a547cab134b861dffe49bd7719d3955dfbab1d31646597f37f1",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Entropy.Relative.ResolventIntegral.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Entropy.Relative.RelativeEntropyUnitaryInvariance",
+        "source_sha256": "b5ba289abe67b9c973bc877833402f3f18f29da7b63d507509d53e338227c43c",
+        "object_sha256": "0879ab70687afc6275ce8b4a48b7638da3b8ffa35d4f1ba2f0727d70aa5b85f1",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Entropy.Relative.RelativeEntropyUnitaryInvariance.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Support.MarginalSupport",
+        "source_sha256": "f0b99d843743a706078b113d74d643deb14be3eefcde7a68de6f10b8a4db252d",
+        "object_sha256": "b4d7f20cea4edcdd5a0e1e3fe66553288014c84d527a4a6af1680e98e802b01a",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Support.MarginalSupport.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Algebra.Unitary.MatrixUnitaryBetween",
+        "source_sha256": "c4d7644c1da8f286a4a67826c57dbfb03a0fbf8826b303755c704e58ed4497c5",
+        "object_sha256": "43572772a121701850aabf463318fb5a0517ca7c5f8eff28d30f9e9f6d4a6dd7",
+        "log_sha256": "ce10f72db7fb34b4d9a1531f1c6870a605208a9197004bb69ac342c16bbf98a6",
+        "evidence": "evidence-round4/build-QICLean.Algebra.Unitary.MatrixUnitaryBetween.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Real.ComplexSqrt",
+        "source_sha256": "801f6fa19e308cef317e259a51d839ab35516b0e36ec37df1b4a034a52ece111",
+        "object_sha256": "0e5ea99e7a7fc8108d978678561f2af2b1a4503cb2764f7b1a36bebb8718e73b",
+        "log_sha256": "ee0115306a2d69374dc1427fde606b9b1bd25112e8ce8b48f574a37c04a488ef",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Real.ComplexSqrt.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Channel.Twirl.WeylTwirl",
+        "source_sha256": "b626b1a4e9b38a287fc6cbab5fec99fb7c8d2a041aaa4fe1a8bc1e7eaa02664a",
+        "object_sha256": "197a8d2aca3a836a335ff2900163ee585b94ceb9e79d8e61e945bc5b9708264a",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Channel.Twirl.WeylTwirl.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Channel.Twirl.ComplementaryWeylTwirl",
+        "source_sha256": "c3af18ad822305d4f6984728305a6de7b2dba79be469fd0311d9a99a2f3e96ac",
+        "object_sha256": "0290bd13431c558e72fcd15a900e4ccf4bc7ed958b79f58b3f701f151325856a",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Channel.Twirl.ComplementaryWeylTwirl.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Subspace.ViableSubspace",
+        "source_sha256": "d5ec6fd5691fc4286c1da8f1d49d954de3095c4774bbe4ff6f583d2a19a8226c",
+        "object_sha256": "7983fb530733962a662690ce7015438644ed7a6ab2f597fb341f5834e25903fa",
+        "log_sha256": "8e96a84dce14bdeb8e286d26db03994d195863f1aed9ca24af5e84f1e1875a64",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Subspace.ViableSubspace.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Order.LowEnergyPerturbation",
+        "source_sha256": "3531f97322216ffd12dd27b8e76042fb70dd64babbec109cef15eef1b58129a2",
+        "object_sha256": "5b68876960f4a8ea725cdaaed28db27e9466b3a9e6dc4527ee776723893f6260",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Order.LowEnergyPerturbation.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Spectral.Eigenvalue.HermitianExtremalEigenvalues",
+        "source_sha256": "8fdd3285cf7ac880ef5a57431c38a106bfaa4f72d14a6f786cd304c3b34dd215",
+        "object_sha256": "9ad1de7dc52bf6ab0bcb348d0cc7c1e993755364b0bb376003dca8aa0b25eff8",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Spectral.Eigenvalue.HermitianExtremalEigenvalues.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Resolvent.FunctionalCalculus",
+        "source_sha256": "61887c9d67e413e83fe0fe215c5e62f6613150a46d7dea640ad1a0f14ef65bcc",
+        "object_sha256": "1520ae2efaa20294c032a7adb11775e2e19db2aefdbeaf313e3bf68aa4d0b631",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Resolvent.FunctionalCalculus.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Channel.Convexity.OperatorJensenAux",
+        "source_sha256": "528155b596c1bb28070d7fe88d7cc877e256129840c6483b76bf9562e9e7f9da",
+        "object_sha256": "1f46b6d7349b9f52af874c0edf37f22fcb865ee415dd59e64285ace8024235af",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Channel.Convexity.OperatorJensenAux.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Channel.Convexity.IntegralJensen",
+        "source_sha256": "3a1f0cf4be2fe2d549ee64d6b80ab7f7f8219e1f0036102b8f54ee3f8f08c297",
+        "object_sha256": "3ebfd4b817d0c6d8a0fe5371c5bf00f5339aa0f3e05167a2a3d755f26b22f981",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Channel.Convexity.IntegralJensen.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Calculus.LiebScalarIntegral",
+        "source_sha256": "f370b5bc4faec4e1ccf3f0db2e37500d52fe59f67fe888636524a2a43dddea9b",
+        "object_sha256": "3a4363ac5f9603d2d68661feb73d23cdaccf660d3bc4ad3c33959f8de2c4bfc7",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Calculus.LiebScalarIntegral.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Convexity.LiebOperatorIntegral",
+        "source_sha256": "cc1a777f83da76030f767c34c264025a40e79311b5d9d4c5a8ffb5ba7a8042d2",
+        "object_sha256": "356ed2018662d28307af47df05186509c1496da4e9053fa7e12d63095f0809e7",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Convexity.LiebOperatorIntegral.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Convexity.LiebIntegrandConcave",
+        "source_sha256": "b010b882eeddddd368123790b8d784853e3e3a2b2c7027ff885b003a0b61c214",
+        "object_sha256": "0fb0617cc51016827d7fdb0bb5f78d2da389afca402cbbd22cbf500e289210ea",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Convexity.LiebIntegrandConcave.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Convexity.LiebOperatorConcave",
+        "source_sha256": "e82b39065788cebbe1df0c79e951e0793e5ddc947e611886808f17618dd0df5e",
+        "object_sha256": "1817b8ff754da5c2a6186cdc8f60ea03fdf2dac6ace654df82abc23b88d9b9df",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Convexity.LiebOperatorConcave.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Channel.Convexity.LiebConcavity",
+        "source_sha256": "1cc04b4184dafc0f2adbd033f3b37283c071f59088fcf745881514000d84b8d4",
+        "object_sha256": "7c9ce874fab5c0dd2dc3b6dd3e54f6cc2a4f54941b4ccad8dce95a5e5d685682",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Channel.Convexity.LiebConcavity.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.FunctionalCalculus.SpectralQuadraticForm",
+        "source_sha256": "845f39ddd60f48fa300e62218c37d500559ce68cc66cdbb7d3bb9487c08d2b20",
+        "object_sha256": "ec153a14b2203f631b5fd52311be4887680aac49c56f504dd77c9372ee53beed",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.FunctionalCalculus.SpectralQuadraticForm.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Convexity.OperatorConvexity",
+        "source_sha256": "6f8c773930597bfe993e5a2e06a2ba85c55c16a878763882ea3f7242bc940a6d",
+        "object_sha256": "4776e8e6339619997c2f8965da1a79eb91cf1fb6fc5efe3a0cc01cde4212a3a9",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Convexity.OperatorConvexity.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Channel.Schwarz.AndoLieb",
+        "source_sha256": "94ff3fef7c465c2f704d1b33e628de6ac0c66751dc52c65d9dcea76579144ea7",
+        "object_sha256": "d432e997f7b6457ce53e590e5ea55558d9f2b1561b40dff2e68430c58160ac66",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Channel.Schwarz.AndoLieb.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Entropy.Relative.RelativeEntropyConvexity",
+        "source_sha256": "fae33ebf853bea724f3dc63b82590742eb974e01bc618925ceafa8014c67a912",
+        "object_sha256": "aa910b8192861598fb11d7cf799d84e6848f7949d19cf8ae8ef8f43dc9669001",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Entropy.Relative.RelativeEntropyConvexity.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.Order.PosSemidefCommute",
+        "source_sha256": "3dc1c29cd3895c761cfec656a0e8cb89df0cf1d5a40ccc35481082c877d12b14",
+        "object_sha256": "0cb25bfe18d2544dd72f0ee85125713401711f778afd812dfd0198cdc15355da",
+        "log_sha256": "3e5c7a75ca482499e21a7c93329166d69da4456990297ec916481860bf89b595",
+        "evidence": "evidence-round4/build-QICLean.Analysis.Order.PosSemidefCommute.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Analysis.FunctionalCalculus.MatrixPowers",
+        "source_sha256": "1c71a1c76047604bf9e024b3e00b78c34dd6b27f0021216a4c81342fda46e134",
+        "object_sha256": "6487e18179d4c374b8ececa3466975070209c7fd4ef8286f84d78e344dafc689",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Analysis.FunctionalCalculus.MatrixPowers.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Entropy.Relative.RelativeEntropyDataProcessing",
+        "source_sha256": "1002c31e4864d0cbb7990c742828dc209f9a5479c7a28f0c8a771b267c390f5e",
+        "object_sha256": "6ef80c1b1ae0377eb1b2d3f062df9b726de42fb44e7a165205e0a82e3ae1550b",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Entropy.Relative.RelativeEntropyDataProcessing.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Entropy.Relative.LiebTraceExponential",
+        "source_sha256": "1e6312b4e709d34ce5439e383cc18cb82565f092f35937889e7ca7ff0c8acd95",
+        "object_sha256": "af20dd0dde60212a044fae7f5926052de63357206f26a7729f403ccfb8eff154",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Entropy.Relative.LiebTraceExponential.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef",
+        "source_sha256": "aa59729ce0adfc4fbd18be85ecb4d26d2163f1813aa59180051f367d87fde95b",
+        "object_sha256": "5785273506a28cdace6291151ddf9878ebeb950536d8af91b239e464883d883d",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-QICLean.Entropy.StrongSubadditivity.StrongSubadditivityPosDef.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ConditionalTraceMass",
+        "source_sha256": "53e636bcdf8bb2a9a3bf8d0c1ccc2c2f653a9ea226c3cd9628121d1f8b765222",
+        "object_sha256": "372910de573db6cb428fc58bcaf4294cfab287a3ae3180aa892f035510f66bcd",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ConditionalTraceMass.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ConditionalInformation",
+        "source_sha256": "05cb22311d154e8360cff2549534b90027cb142803e9ca3c82e660d9ac4b0622",
+        "object_sha256": "94f3631999326ca102957f5d768f201681329871d22d6a61da597fbcabfbdb75",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ConditionalInformation.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ConditionalVectors",
+        "source_sha256": "c262deb92fcc24ff922a4042bb2ae82e05fb3648878b44357f678740d6761809",
+        "object_sha256": "896ee763775a56ccd4d2030ddac170c4cada140f745794601b8c693b1fb6523c",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ConditionalVectors.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.TripleStability",
+        "source_sha256": "7df7f208a374e9b20875ebf91976f1fe0a3ca45f2372f380108e0fe3f7a5855e",
+        "object_sha256": "1ad2d6b56eeea3654e330b33214fb58ed52ddd116a5a73b21fd662d1065aff05",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.TripleStability.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.CanonicalCutStability",
+        "source_sha256": "8a5b567a50b9c22e591dbcbd75122cf150015e7282d92f04dee8c80fbe82a108",
+        "object_sha256": "306d7ad258106627fe23d3961e6b8322bf950dd635acd1774794cf90b64c7654",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.CanonicalCutStability.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.CanonicalCutField",
+        "source_sha256": "c008b106ea1b87a2e4432f5eab5c6b17f88b6c4d3363198796db8c9195c09347",
+        "object_sha256": "cf5f920f1a026438a28243cab83d01a0fc74eb054979a47c20d5b9dd4c6755c3",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.CanonicalCutField.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.LatticeStability",
+        "source_sha256": "ed41b15bd61a4ce564e13f0db9c8a0126b7e32ee9b78b27d3681f0c9e47f75ae",
+        "object_sha256": "b88466cbbb79808ea1e4338e5ba00de7118771151182533fbeb81e68806fff98",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.LatticeStability.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.CovarianceTail",
+        "source_sha256": "d87e5968f295acfd12630d382c7f0de5def1b1dd8734122e59d762df000f9bd4",
+        "object_sha256": "31a6c3a6d24f5d4e2fa7d423fedeca7aa28081c6b853e079b03e3dfde179667e",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.CovarianceTail.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.ImaginaryCovariance",
+        "source_sha256": "660f969960dd1c52fb7af7c15156cedb3e20a5d83bc5da1de41be03db9cc727b",
+        "object_sha256": "40b9ac8a2016bc7439c6d330e87efb4dc85cab8b9da0ca4a82ed6e7c1e468ee2",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.ImaginaryCovariance.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.CanonicalNetwork",
+        "source_sha256": "ed6a2164dd1b23b5fcb97c7975649b841b9869a084b2332fd7d44978ee0b8f9b",
+        "object_sha256": "5968176d53316162f559c87f4f5468be907a0e1c2af167037eb3633521b357ff",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.CanonicalNetwork.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.FiniteCoupling",
+        "source_sha256": "990a5db7676b6a2272acf75dba2f98361174ead524e5cfbe0def08748fe922c4",
+        "object_sha256": "bf79b71a03939ce2743c4ad9e8a6fd391fd471b71c1ea8da90471cf6753cb1c7",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.FiniteCoupling.log",
+        "reused_prior_compilation": true
+      },
+      {
+        "module": "EntropyFluctuation.GaussianCoupling",
+        "source_sha256": "1bb8083c69e67408aec0a41e4d9b6e38975e355835af6e121f03b3f15e1baa61",
+        "object_sha256": "3b288c7bd5790fa0daab1d35627348bb2705a1b71f57acb65e2fbc47eb44df6d",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evidence": "evidence-round4/build-EntropyFluctuation.GaussianCoupling.log",
+        "reused_prior_compilation": false
+      }
+    ]
+  },
+  "remaining_modules": [
+    "EntropyFluctuation.CanonicalGaussian",
+    "EntropyFluctuation.IdealMinCut",
+    "EntropyFluctuation.ScalarMonotonicity",
+    "EntropyFluctuation.Sharpness",
+    "EntropyFluctuation.SharpnessEntropyGradient",
+    "EntropyFluctuation.SharpnessActiveConstraints",
+    "EntropyFluctuation.SharpnessTraceGradient",
+    "EntropyFluctuation.SharpnessEntropySquare",
+    "EntropyFluctuation.SharpnessEntropyDilation",
+    "EntropyFluctuation.SharpnessAmplitudeConstraints",
+    "EntropyFluctuation.SharpnessAnalytic",
+    "EntropyFluctuation.SharpnessConditionalFamily",
+    "EntropyFluctuation.SharpnessConditionalSingular",
+    "EntropyFluctuation.SharpnessStrictness",
+    "EntropyFluctuation.SharpnessConditionalStrictness",
+    "EntropyFluctuation.SharpnessDiagonal",
+    "EntropyFluctuation.SharpnessLimits",
+    "EntropyFluctuation.SharpnessMatrix",
+    "EntropyFluctuation.SharpnessMoments",
+    "EntropyFluctuation.SharpnessSpectrum",
+    "EntropyFluctuation.SharpnessQuantum",
+    "EntropyFluctuation.WidthCorollaries",
+    "EntropyFluctuation",
+    "QICLean",
+    "ConditionalFluctuationsSolution",
+    "ConditionalFluctuationsPort"
+  ],
+  "failed_attempt": {
+    "module": "EntropyFluctuation.CanonicalGaussian",
+    "returncode": -9,
+    "compiler_log_empty": true,
+    "cause": "Resource/environment termination observed; exact cause not established"
+  },
+  "mandatory_gates_not_passed": [
+    "Complete113-module migrated proof build including Solution",
+    "Independent Challenge elaboration at the published draft commit",
+    "Historical and exported-metadata audits",
+    "New complete-private-environment raw-body audit",
+    "Complete fresh leanchecker replay",
+    "Actual Comparator matching with definition_names empty",
+    "Official protected full Palomar preflight at the exact published draft commit"
+  ],
+  "limitations": [
+    "Partial direct compilation is not an ordinary Lake full-build receipt or a fresh all-source rebuild.",
+    "Predecessor receipts retain source/configuration pins, exact commands, main object and log hashes; historical compiler-binary and companion-object hashes were not recorded. Current compiler and object hashes do not invent those older receipts.",
+    "Raw-walker review is independent AI code review only, not a passing execution or independent human review.",
+    "Old Lean4.33.1 certXiv evidence cannot certify this edition."
+  ],
+  "publication_action": "No external write or submission by this continuation. Parent supervisor to publish a draft and require hosted gates before intake.",
+  "hosted_checkout": "Both source/diagnostic jobs and the official Palomar job explicitly select the pull-request head SHA (or push SHA), not the synthetic merge commit."
+}

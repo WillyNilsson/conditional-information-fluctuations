@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 QICLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,9 +9,11 @@ Authors: QICLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import QICLean.Analysis.FunctionalCalculus.TraceCFC
-import QICLean.Channel.Convexity.OperatorJensenAux
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import QICLean.Analysis.FunctionalCalculus.TraceCFC
+public import QICLean.Channel.Convexity.OperatorJensenAux
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 /-!
 # Integral assembly for operator Jensen inequalities
@@ -108,3 +113,5 @@ theorem cfc_jensen_of_scalar_integral
     (hTA.cfc_integral_of_eigenvalues k hkTA) hk
 
 end Matrix
+
+end -- Palomar public export section

@@ -1,6 +1,10 @@
-import EntropyFluctuation.ConditionalBounds
-import EntropyFluctuation.ConditionalTracePairing
-import EntropyFluctuation.HilbertSchmidt
+module
+
+public import EntropyFluctuation.ConditionalBounds
+public import EntropyFluctuation.ConditionalTracePairing
+public import EntropyFluctuation.HilbertSchmidt
+
+@[expose] public section
 
 /-! Actual centered modular vectors and the entropy-deficit stability bound. -/
 namespace EntropyFluctuation.ConditionalTraceMass
@@ -53,3 +57,5 @@ theorem conditional_vector_defect (ρ : MatABC dA dB dC) :
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

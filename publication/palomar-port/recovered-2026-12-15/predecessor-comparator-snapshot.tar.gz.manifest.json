@@ -1,0 +1,41 @@
+{
+  "archive": "predecessor-comparator-snapshot.tar.gz",
+  "archive_sha256": "25698c3a086420743f91a336486f1f4de1af65e19e7fb8b0f7acca17fea27557",
+  "members": [
+    {
+      "member": "candidate-snapshot.json",
+      "sha256": "ef55dc8ca2da33248034e33d650ab6e4ccd49848429a125e85abd61d09054c4b",
+      "bytes": 1058
+    },
+    {
+      "member": "finding.json",
+      "sha256": "a71f72022167d214651a4a319a253696e23587a4f3754ba1859bee7aa01a3519",
+      "bytes": 8369
+    },
+    {
+      "member": "observed-ConditionalFluctuationsChallenge.lean",
+      "sha256": "c955a6a6fcbd67600f63f9e50e6b0ac248c83c730b262dcb724cb6f5a21f1dfb",
+      "bytes": 4752
+    },
+    {
+      "member": "observed-ConditionalFluctuationsSolution.lean",
+      "sha256": "81eb6da3f44f6f192565dd927bd12f821f450c21603cc2669edc8d39c4d2064b",
+      "bytes": 7247
+    },
+    {
+      "member": "observed-comparator.json",
+      "sha256": "627a08bee5baf0b9b0e22d72acb73c3c932d25f789436cfdc3d441bdf726a303",
+      "bytes": 1136
+    },
+    {
+      "member": "observed-formalization.yaml",
+      "sha256": "30ff2e737235052c05eadb68fd1a174bf0920ccfa5b59a6f73d02f1f68df99f2",
+      "bytes": 4545
+    },
+    {
+      "member": "observed-verify_palomar_port.py",
+      "sha256": "d86184d254f552820a4ab812d8a4ec318cf1a28f381a9ac99c459dee49cdb1b7",
+      "bytes": 14560
+    }
+  ]
+}

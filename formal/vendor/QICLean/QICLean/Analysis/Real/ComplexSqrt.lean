@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -6,10 +9,12 @@ Authors: TNLean contributors
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import QICLean.Init.Irreducible
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Data.Complex.Basic
+public import QICLean.Init.Irreducible
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Data.Complex.Basic
+
+@[expose] public section
 
 /-!
 # Real square roots in the complex numbers
@@ -121,3 +126,5 @@ theorem sqrtTwo_mul_invSqrtTwo : (↑(Real.sqrt 2) : ℂ) * invSqrtTwo = 1 := sq
 @[simp] theorem star_invSqrtTwo : star invSqrtTwo = invSqrtTwo := star_invSqrt 2
 
 end Complex
+
+end -- Palomar public export section

@@ -1,7 +1,11 @@
-import EntropyFluctuation.ConditionalBounds
-import EntropyFluctuation.ConditionalTraceMass
-import EntropyFluctuation.EigenvalueBounds
-import EntropyFluctuation.HilbertSchmidt
+module
+
+public import EntropyFluctuation.ConditionalBounds
+public import EntropyFluctuation.ConditionalTraceMass
+public import EntropyFluctuation.EigenvalueBounds
+public import EntropyFluctuation.HilbertSchmidt
+
+@[expose] public section
 
 /-! Complete faithful-state conditional-information theorem. The hypotheses
 are positivity and normalization of the original matrix. All partial traces,
@@ -115,3 +119,5 @@ theorem conditional_zero_width {ρ : MatABC dA dB dC}
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section

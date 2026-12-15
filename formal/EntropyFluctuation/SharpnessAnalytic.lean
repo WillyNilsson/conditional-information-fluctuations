@@ -1,7 +1,11 @@
-import EntropyFluctuation.SharpScalar
-import Mathlib.Analysis.Calculus.DSlope
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import EntropyFluctuation.SharpScalar
+public import Mathlib.Analysis.Calculus.DSlope
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 namespace EntropyFluctuation.Sharpness.Analytic
 open Filter
@@ -240,3 +244,5 @@ theorem ratio_nat_limit (r : ℝ) (hr : 1 < r) :
 
 end
 end EntropyFluctuation.Sharpness.Analytic
+
+end -- Palomar public export section

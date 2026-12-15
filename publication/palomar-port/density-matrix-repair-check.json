@@ -1,0 +1,27 @@
+{
+  "recorded_at_utc": "2026-12-14T22:38:28.393898+00:00",
+  "status": "single-module compatibility repair compiled",
+  "module_result": {
+    "command": [
+      "/workspace/library-files/runtime-cache-ec5bde2533fa/lean4.35.0/bin/lean",
+      "-j1",
+      "-DrelaxedAutoImplicit=false",
+      "-DmaxSynthPendingDepth=3",
+      "--root",
+      "/workspace/scratch/72283e91a400/current-round/conditional-palomar-port/formal/vendor/QICLean",
+      "-o",
+      "/workspace/scratch/72283e91a400/current-round/conditional-palomar-port/formal/vendor/QICLean/.lake/build/lib/lean/QICLean/Analysis/Order/DensityMatrix.olean",
+      "/workspace/scratch/72283e91a400/current-round/conditional-palomar-port/formal/vendor/QICLean/QICLean/Analysis/Order/DensityMatrix.lean"
+    ],
+    "seconds": 11.823,
+    "exit_code": 0,
+    "log": "build-QICLean.Analysis.Order.DensityMatrix.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "module": "QICLean.Analysis.Order.DensityMatrix",
+    "source_sha256": "9761b4170cac79984c5b0c380daf2b07337c6b19f001a1f9b55e46f805348437",
+    "object_sha256": "d03eb539ae629bf25dd8114c092e18a10c4f0ba1fd1dd3e2aff86472ae3f58a8"
+  },
+  "lean": "Lean4.35.0 eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "current_run_input_digest": "c5ea13d69b7ea5d9577983defdcd1a4dc54d490a857c6b3aa33af3410815867e",
+  "scope": "Actual direct compiler success under preserved QICLean package options, for the unchanged densityMatrices_isCompact statement using canonical Matrix.posSemidef_is_closed. Full source closure, actual audits, fresh replay, ordinary Lake and official Palomar gate remain separate and incomplete."
+}

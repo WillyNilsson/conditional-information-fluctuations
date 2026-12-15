@@ -1,9 +1,13 @@
-import EntropyFluctuation.LatticeStability
-import Mathlib.Analysis.InnerProductSpace.Trace
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Positivity
+module
+
+public import EntropyFluctuation.LatticeStability
+public import Mathlib.Analysis.InnerProductSpace.Trace
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-! A proved variational covariance-tail inequality. The spectral step is
 proved from projection weights and an elementary weighted rearrangement,
@@ -24,7 +28,7 @@ theorem weighted_top_bound {n : ℕ} (a w : Fin n → ℝ) (r : ℕ)
   · apply sum_le_sum
     intro i _
     have hi : i.val < r := lt_of_lt_of_le i.isLt hr
-    simp only [hi, if_pos]
+    simp only [hi, ite_eq_left]
     nlinarith [mul_nonneg (ha i) (sub_nonneg.mpr (hw1 i))]
   · have hrn : r < n := Nat.lt_of_not_ge hr
     let c := a ⟨r, hrn⟩
@@ -34,10 +38,10 @@ theorem weighted_top_bound {n : ℕ} (a w : Fin n → ℝ) (r : ℕ)
           c * (w i - if i.val < r then 1 else 0) := by
       by_cases hi : i.val < r
       · have hai : c ≤ a i := hanti (show i ≤ ⟨r, hrn⟩ from hi.le)
-        simp only [hi, if_pos]
+        simp only [hi, ite_eq_left]
         nlinarith [mul_nonneg (sub_nonneg.mpr hai) (sub_nonneg.mpr (hw1 i))]
       · have hai : a i ≤ c := hanti (show (⟨r, hrn⟩ : Fin n) ≤ i from Nat.le_of_not_gt hi)
-        simp only [if_neg hi, sub_zero, zero_add]
+        simp only [ite_eq_right hi, sub_zero, zero_add]
         exact mul_le_mul_of_nonneg_right hai (hw0 i)
     have hind : (∑ i : Fin n, if i.val < r then (1 : ℝ) else 0) = r := by
       rw [← sum_filter]
@@ -254,9 +258,9 @@ theorem spectralTail_antitone (T : E →ₗ[ℝ] E) (hT : T.IsSymmetric)
   apply sum_le_sum
   intro i _
   by_cases hs : s ≤ i.val
-  · simp only [if_pos hs, if_pos (hrs.trans hs)]
+  · simp only [ite_eq_left hs, ite_eq_left (hrs.trans hs)]
     exact le_rfl
-  · simp only [if_neg hs]
+  · simp only [ite_eq_right hs]
     split_ifs with hr
     · exact hpos i
     · exact le_rfl
@@ -398,3 +402,5 @@ end LatticeCovariance
 
 end
 end EntropyFluctuation.CovarianceTail
+
+end -- Palomar public export section

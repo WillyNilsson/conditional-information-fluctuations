@@ -1,0 +1,185 @@
+{
+  "regular_lean_files": 116,
+  "historical_lean_files": 112,
+  "proof_closure_modules": 113,
+  "body_compatibility_changes": [
+    {
+      "path": "formal/EntropyFluctuation/CovarianceTail.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 4,
+        "if_neg": 2
+      },
+      "normalized_sha256": "0392eb7b189e48f0b55b410af66db507ea0fde126fb697b374a5042b831da18c",
+      "historical_sha256": "20a3ddee0533532d2fd5fdd5beac5a841441d29a085dcf61a00e3c7d0e704a53"
+    },
+    {
+      "path": "formal/EntropyFluctuation/IdealMinCut.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 1,
+        "if_neg": 1
+      },
+      "normalized_sha256": "2877b8b40b55323c6fae3393546e74ce5668e4a20395552a4358014b8288c352",
+      "historical_sha256": "c9206bcd4d7117d1dae3849e95c2268c1f263fc9bdca0f8e53db3e9dd752dea7"
+    },
+    {
+      "path": "formal/EntropyFluctuation/TensorIndex.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "dif_pos": 15,
+        "dif_neg": 15
+      },
+      "normalized_sha256": "995d99a7f93ab4b86cdb7a995b5cedcb63ee5fe808c40d8c401923d5a63f42f4",
+      "historical_sha256": "96f66b83197e0b9d7e5cfada3a37d125e3aa13a889f9b0f25a8326ef79780b8a"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Combinatorics/FinSum.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "dif_pos": 5,
+        "if_neg": 2,
+        "if_pos": 1
+      },
+      "normalized_sha256": "6c4bbc9ae1f548a6ccd105955e7c6c71e43573bd4c77263de98110f0e1573998",
+      "historical_sha256": "ae68d654cb3acf4f7fb5691416721bf56b2fbfcb55e594ca4b77793da105f812"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Hermitian/OrthogonalProjection.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 1
+      },
+      "normalized_sha256": "20c1ca8f11b74b8e659071006e0e2853520c7e8621a13ffc0246c14f384fccc5",
+      "historical_sha256": "e9da62e73794d5abf24339af1b549041a3413ad654b05fad3d831ef45d8c285b"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Matrix/MatrixTracePairing.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 1
+      },
+      "normalized_sha256": "012d1f9781a7c6922a7fa15b1095dbd6158f032e58755641e01eeb767fe5bc66",
+      "historical_sha256": "aefa8ae2956f2626c54d947735fbcea2be3b43eaa6df6df800f4d2f79ce70bf9"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Algebra/Unitary/MatrixUnitaryBetween.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 3
+      },
+      "normalized_sha256": "213168335a83855024df837ef63614ad7901556231e9a1197757edb20ea1650f",
+      "historical_sha256": "d5a399432b9e061c8cc5a056768ff16bb2229abad111cacce78e1e9109461a8d"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/CfcKronecker.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 2
+      },
+      "normalized_sha256": "e3c0b112620fb100b6a35d889fd4cc88e07083061b054fe91ed14bc6a63888e5",
+      "historical_sha256": "3cbd114882f20f7f60dc4ff2bdc83ef43e1646f316c4e189c84126135c8281fb"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/FunctionalCalculus/MatrixSqrt.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 6
+      },
+      "normalized_sha256": "487a71b3e2769d250cb40e78583abd9408287f1a46b1281727b9f27574207a4a",
+      "historical_sha256": "e54d6fa0c984fc3d2b505bea5ac4e00cacfdae517eaff1a04933209d8d85b662"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/DensityMatrix.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 1
+      },
+      "normalized_sha256": "9c5aa61fc58f74bfe3faff69ceffd3a9f0a68f935509235ec6bcf0aaaa4d264c",
+      "historical_sha256": "2f1ac977e2252f043fe0681d48af0d3042ad0874191e31d2ecce68e3aae3c2f5"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Analysis/Order/LowEnergyPerturbation.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 1,
+        "if_neg": 1
+      },
+      "normalized_sha256": "621bcc3607998ad59f6e2660d2144b64a091dfebc4ad6513ca01a7e7f3a13ee4",
+      "historical_sha256": "575de9b6bb5ec4a000542b313cadc394e2797f04b592866f0c17651f96831f10"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/KrausMap/KrausCPTP.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 2,
+        "if_pos": 1
+      },
+      "normalized_sha256": "b2da961c138c6332c291234f41f20f1f8240c6b0fdaa026f1b69cc0a498004eb",
+      "historical_sha256": "e82c155737f7ad1a86365d24bf443434525c78a02343439cf95a3cc3f53730cc"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Twirl/ComplementaryWeylTwirl.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 2
+      },
+      "normalized_sha256": "bbbbabbdbd058e63bda24e1d1c3fe6be1dc6e221a9ad500e2e0ba2ccbf903cff",
+      "historical_sha256": "3b724d2a9ba73f68f3088f6b38c54b0c327095c992cb71ab3a0eaba65d977bea"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Channel/Twirl/WeylTwirl.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 2,
+        "if_neg": 7
+      },
+      "normalized_sha256": "b9719a9b899b593f2573289c0989db2605251a238f2cb4cfbb7d113435985e20",
+      "historical_sha256": "2e395aa3d30f7149bfd06e593d19c4abf73a87e9b4e4ccfab9c0b38c69a20504"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyConvexity.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_pos": 1
+      },
+      "normalized_sha256": "710ac59797fc54bc029e5b7051b68934cf1ee8f92c9ffd3ffa93d0053077e09c",
+      "historical_sha256": "2543a75b94265bb18b299198a7dc6ada419941f9a3096786cc0d99f9c8be952d"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/Relative/RelativeEntropyDataProcessing.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 1
+      },
+      "normalized_sha256": "0fa2cee149f9cf6b9a48d466792d8c0bcba5977ea5529eabb4d92848baa3757d",
+      "historical_sha256": "3fd662414d00691c0a9fe9e4cdc9d8f22d0a55f971ca25d9f183d4f1dac29130"
+    },
+    {
+      "path": "formal/vendor/QICLean/QICLean/Entropy/StrongSubadditivity/StrongSubadditivityPosDef.lean",
+      "reason": "Lean4.35 canonical conditional simplification names replace deprecated aliases; strict warningAsError stays enabled. Exact source Init/Core.lean defines each old name as the corresponding new theorem.",
+      "alias_replacements": {
+        "if_neg": 2,
+        "if_pos": 2
+      },
+      "normalized_sha256": "ceec029f1e4b103335bb4697aeb376e3b3a42f64b95067a43f729a6cf4f69d1c",
+      "historical_sha256": "428e876a70b30c373f04bdc2213c595230b0657b2ec5523ac08c15e0ee3075ed"
+    }
+  ],
+  "challenge_imports": [
+    "Mathlib.Analysis.Matrix.Order",
+    "Mathlib.Analysis.CStarAlgebra.Matrix",
+    "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+    "Mathlib.Data.Finset.Lattice.Fold"
+  ],
+  "selected_theorems": [
+    "ConditionalFluctuations.second_moment_bound",
+    "ConditionalFluctuations.variance_bound",
+    "ConditionalFluctuations.variance_identity",
+    "ConditionalFluctuations.zero_width",
+    "ConditionalFluctuations.second_moment_sharp",
+    "ConditionalFluctuations.variance_sharp"
+  ],
+  "local_structure_only": true,
+  "remaining_official_gate": "recursive authenticated Challenge provenance and full pinned Palomar workflow"
+}

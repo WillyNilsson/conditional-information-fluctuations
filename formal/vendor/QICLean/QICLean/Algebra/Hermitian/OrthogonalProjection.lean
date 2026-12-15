@@ -1,3 +1,6 @@
+module
+
+-- Modified for the Palomar Lean 4.35.0 port; see PALOMAR_PORT_NOTES.md in the QICLean package.
 /-
 Copyright (c) 2026 TNLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -5,12 +8,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Modified for the entropy-fluctuation-rigidity formalization (2026):
 compatibility backport to Lean v4.33.1. See PORT_NOTES.md.
 -/
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.LinearAlgebra.Matrix.PosDef
-import QICLean.Algebra.Matrix.MatrixAux
-import QICLean.Algebra.Unitary.MatrixIsometryEntries
-import Mathlib.LinearAlgebra.Projection
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import QICLean.Algebra.Matrix.MatrixAux
+public import QICLean.Algebra.Unitary.MatrixIsometryEntries
+public import Mathlib.LinearAlgebra.Projection
+
+@[expose] public section
 
 /-!
 # Orthogonal projections in finite matrix algebras
@@ -306,7 +311,7 @@ theorem orthogonalProjection_mul_eq_zero_of_sum_eq_one {m : ℕ}
           (Finset.sum_erase Finset.univ (by simp)).symm
       _ = ∑ j ∈ Finset.univ.erase k, P k * P j * P k :=
           Finset.sum_congr rfl fun j hj => by
-            rw [if_neg (Finset.mem_erase.mp hj).1]
+            rw [ite_eq_right (Finset.mem_erase.mp hj).1]
       _ = 0 := hzero
   have hBl := hBzero l
   rw [hB] at hBl
@@ -392,3 +397,5 @@ theorem apply_apply {P : E →ₗ[R] E} (hP : IsIdempotentElem P) (x : E) :
 end LinearMap.IsIdempotentElem
 
 end IdempotentEndomorphism
+
+end -- Palomar public export section

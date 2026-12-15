@@ -1,8 +1,12 @@
-import EntropyFluctuation.SharpnessTraceGradient
-import EntropyFluctuation.SharpnessEntropySquare
-import EntropyFluctuation.ConditionalVectorDefinitions
-import QICLean.Analysis.FunctionalCalculus.CfcConjugation
-import Mathlib.Analysis.Calculus.FDeriv.Linear
+module
+
+public import EntropyFluctuation.SharpnessTraceGradient
+public import EntropyFluctuation.SharpnessEntropySquare
+public import EntropyFluctuation.ConditionalVectorDefinitions
+public import QICLean.Analysis.FunctionalCalculus.CfcConjugation
+public import Mathlib.Analysis.Calculus.FDeriv.Linear
+
+@[expose] public section
 
 /-!
 # Actual entropy differentiation through Hermitian dilation
@@ -197,3 +201,5 @@ theorem entropy_gram_hasDerivAt_curve (M : ℝ → Matrix a b ℂ) (N : Matrix a
 end Dilation
 end
 end EntropyFluctuation.EntropyDilation
+
+end -- Palomar public export section

@@ -1,5 +1,9 @@
-import EntropyFluctuation.ConditionalInformation
-import EntropyFluctuation.ConditionalVectorDefinitions
+module
+
+public import EntropyFluctuation.ConditionalInformation
+public import EntropyFluctuation.ConditionalVectorDefinitions
+
+@[expose] public section
 
 namespace EntropyFluctuation.ConditionalTraceMass
 open Matrix Finset
@@ -42,3 +46,5 @@ theorem conditional_vector_exact {ρ : MatABC dA dB dC}
 
 end
 end EntropyFluctuation.ConditionalTraceMass
+
+end -- Palomar public export section
