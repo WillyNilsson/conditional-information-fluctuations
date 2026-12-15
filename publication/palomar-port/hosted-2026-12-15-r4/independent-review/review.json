@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "reviewed_at_utc": "2026-12-15T03:40:34.737965+00:00",
+  "reviewer": "metadata_release independent bounded review under parent supervisor direction",
+  "status": "bounded_review_passed_full_project_verification_pending",
+  "base_public_commit": "5f56070eacf8cdd66d24882be364c25daadf5129",
+  "candidate_path": "formal/ConditionalFluctuationsAudit.lean",
+  "candidate_sha256": "200a5a9ee44e33dae70b61dbe98558c2d0f960b905826ab35890fe502cf91c97",
+  "candidate_production_copy_matches": true,
+  "initial_candidate_sha256": "61625cf19dc480a86914aa95f56ad51b3957db9972007f8c31c08461d85ba474",
+  "resolved_finding": {
+    "initial_gap": "Initial candidate rejected missing full-private entries but did not explicitly bind its signature to the enumerated ordinary entry.",
+    "resolution": "Final candidate requires both entries, both exact names, and structurally identical type and levelParams before deciding actual declaration kind. Kind equality is intentionally not required."
+  },
+  "static_review_checks": {
+    "actual_underlying_lookup": "Separate importModules of ConditionalFluctuationsPort at explicit OLeanLevel.private; lookup fullEnv.checked.get.find? name.",
+    "exported_root_inventory": "Unchanged ordinary env.header module and constNames enumeration with the original project/QICLean filters.",
+    "missing_entries": "Both ordinary and full-private missing entries throw an error.",
+    "mismatched_entries": "Both names must equal the enumerated name; type and universe-parameter lists must match; mismatch throws an error.",
+    "actual_project_axiom": "Original explicit .axiomInfo rejection remains and uses the actual full-private ConstantInfo.",
+    "collectAxioms": "Original call remains in the original command environment; imported cached axiom metadata contract is unchanged.",
+    "axiom_whitelist": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "challenge_and_empty_guards": "Unchanged original guards. The separate raw audit retains its complete-private Challenge exclusion.",
+    "raw_audit": "Byte-identical to public base; no traversal, root, or axiom-policy changes."
+  },
+  "dynamic_fixture_evidence": {
+    "owner_commands_reviewed": 13,
+    "initial_command_log_bindings_checked": 11,
+    "final_command_log_bindings_checked": 2,
+    "baseline_file_bindings_checked": 41,
+    "positive_probe": {
+      "checked_kind": "axiomInfo",
+      "frontend_kind": "axiomInfo",
+      "full_private_kind": "thmInfo",
+      "name": "EntropyFluctuation.AuditFixture.public_theorem"
+    },
+    "negative_probe": {
+      "checked_kind": "axiomInfo",
+      "frontend_kind": "axiomInfo",
+      "full_private_kind": "axiomInfo",
+      "name": "EntropyFluctuation.AuditFixture.forbidden_axiom"
+    },
+    "original_positive_result": "exit1: Project axiom EntropyFluctuation.AuditFixture.public_theorem",
+    "final_positive_result": "exit0; exactly2 exported roots; public_theorem remains theorem/True and public_value declaration/Nat; no axioms",
+    "final_negative_result": "exit1: Project axiom EntropyFluctuation.AuditFixture.forbidden_axiom",
+    "raw_positive": {
+      "modules": [
+        "ConditionalFluctuationsPort",
+        "EntropyFluctuation.AuditFixture"
+      ],
+      "partial_declarations_included": 0,
+      "quotient_primitives": [],
+      "reachable_axioms": [],
+      "reachable_declarations": 12,
+      "root_declarations": 3,
+      "unsafe_declarations_included": 0
+    },
+    "raw_positive_private_helper_included": true,
+    "raw_negative": {
+      "modules": [
+        "ConditionalFluctuationsPort",
+        "EntropyFluctuation.AuditFixture"
+      ],
+      "partial_declarations_included": 0,
+      "quotient_primitives": [],
+      "reachable_axioms": [
+        "EntropyFluctuation.AuditFixture.forbidden_axiom"
+      ],
+      "reachable_declarations": 3,
+      "root_declarations": 1,
+      "unsafe_declarations_included": 0
+    },
+    "missing_and_signature_mismatch_branches": "Inspected statically and compiled in final candidate; no separate injected missing/mismatch fixture was run."
+  },
+  "evidence_sha256": {
+    "baseline_fixture_report": "c485766bfda393d38dab536eb63f96a9faf459f3ed61029a6ea525d774055129",
+    "final_fixture_report": "26d30ffbe70cbd6ee8fb4badeaf41e1bed7cfb8916766447f6a420401739b9ad",
+    "initial_fixture_driver": "ee6d581273e229473c098dc9276b9a72511a39295db04c7ce30c97e194983cd1",
+    "final_fixture_driver": "01addab70a27429ef66fd4efc8de5af910086d51cb35203d9775e904b328dc95",
+    "raw_audit": "b5f55cd4e271e518837e73323a7a5c1c5f2c79a5058bcd85e2513fd5ad227a43",
+    "reported_project_theorem_source": "31dba6909ee106a972a62c971789fb6a3086e0971e9953fc8e0c1af87b6f65c4"
+  },
+  "primary_source_basis": [
+    {
+      "path": "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/src/lean/Lean/Environment.lean",
+      "sha256": "6c90105aecc4d28efe94cc9aef1704c284e7a748b28270b5f8513d2562331e43",
+      "reviewed_sections": [
+        "OLeanLevel",
+        "importModulesCore private-level transitive import rule",
+        "ImportedModule.mainModule?",
+        "subsumesInfo signature equivalence",
+        "finalizeImport",
+        "importModules documentation and defaults",
+        "AddConstAsyncResult.commitConst exported/private signature check"
+      ]
+    },
+    {
+      "path": "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/src/lean/Lean/Util/CollectAxioms.lean",
+      "sha256": "64f340d42f18c51ee83527f03fa69cc26415dd71dcf7fe71031b7760be90007d",
+      "reviewed_sections": [
+        "cached imported axiom metadata lookup",
+        "checked environment fallback",
+        "collectAxioms original environment contract"
+      ]
+    }
+  ],
+  "scope_limitations": [
+    "No Lean commands or project builds run by reviewer.",
+    "The owner ran tiny fresh Lean4.35 fixtures only; this review does not authenticate a new complete-project source audit, raw traversal or fresh kernel replay.",
+    "The current actual public5f56070 official selected-target preflight passed, while its complete-source workflow failed the exported declaration-kind guard. Those observations remain unchanged.",
+    "The selected-target official preflight does not substitute for the complete-source gate.",
+    "An exact hosted successor still needs complete source audit/raw scan/fresh replay and its own official preflight before intake.",
+    "No scientific declarations, permitted axioms, raw helper, central release files or remote records edited by reviewer."
+  ],
+  "remaining_blockers_for_exact_helper_patch": []
+}

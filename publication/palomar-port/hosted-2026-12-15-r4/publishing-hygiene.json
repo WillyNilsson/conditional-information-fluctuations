@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-12-15T03:45:28.880301+00:00",
+  "scope": "Focused exclusion in successor text, complete original ZIPs, and every decompressed fixture member; no broad security audit",
+  "items_checked": 185,
+  "patterns": [
+    "github_token",
+    "authorization_value",
+    "private_palomar_status",
+    "signed_locator"
+  ],
+  "hits": [],
+  "archive_member_paths_relative": true
+}

@@ -13,6 +13,8 @@ open Lean Elab Command
 
 run_cmd do
   let env ← getEnv
+  let fullEnv ← liftIO <| importModules #[{ module := `ConditionalFluctuationsPort }] {}
+    (level := OLeanLevel.private)
   let allowed : Array Name := #[`propext, `Quot.sound, `Classical.choice]
   let mut count := 0
   let mut modules := 0
@@ -24,7 +26,14 @@ run_cmd do
       continue
     modules := modules + 1
     for name in data.constNames do
-      let some info := env.find? name | throwError "Cannot inspect declaration {name}"
+      let some exportedInfo := env.checked.get.find? name
+        | throwError "Cannot inspect exported declaration {name}"
+      let some info := fullEnv.checked.get.find? name
+        | throwError "Cannot inspect full declaration {name}"
+      unless exportedInfo.name == name && info.name == name do
+        throwError "Declaration name mismatch for {name}"
+      unless info.type == exportedInfo.type && info.levelParams == exportedInfo.levelParams do
+        throwError "Declaration signature mismatch for {name}"
       if let .axiomInfo _ := info then throwError "Project axiom {name}"
       let axioms ← collectAxioms name
       for axiomName in axioms do

@@ -1,0 +1,52 @@
+{
+  "recorded_at_utc": "2026-12-15T03:45:28.880301+00:00",
+  "observed_parent_commit": "5f56070eacf8cdd66d24882be364c25daadf5129",
+  "parent_source": {
+    "status": "failed",
+    "successful_module_builds": 113,
+    "all_build_log_hashes_verified": true,
+    "independent_challenge_build_succeeded": true,
+    "historical_audit_rows": 950,
+    "historical_claims_present": 61,
+    "historical_axiom_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "failure": "Exported audit interpreted an imported theorem interface as a genuine project axiom.",
+    "raw_body_scan_reached": false,
+    "fresh_replay_reached": false,
+    "current_pass_receipt_absent": true
+  },
+  "parent_official": {
+    "status": "pass",
+    "stage": "complete",
+    "selected_theorem_count": 6,
+    "definition_names": [],
+    "comparator_lean_kernel_accepted": true,
+    "con_ron_exported_declarations_accepted": 60952,
+    "nanoda_accepted": true,
+    "challenge_untrusted_sources": [],
+    "warnings": [],
+    "errors": []
+  },
+  "repair": {
+    "path": "formal/ConditionalFluctuationsAudit.lean",
+    "sha256": "200a5a9ee44e33dae70b61dbe98558c2d0f960b905826ab35890fe502cf91c97",
+    "actual_declaration_source": "Separate importModules at OLeanLevel.private; checked kernel lookup.",
+    "binding": "Ordinary and full-private entries must exist and match exact name, structural type, and universe parameters.",
+    "preserved": [
+      "exported-root selection",
+      "collectAxioms in original command environment",
+      "permitted axiom list",
+      "actual project-axiom rejection",
+      "raw helper",
+      "all scientific declarations",
+      "workflow and dependency pins"
+    ],
+    "bounded_fixture_scope": "Tiny real compiled transitive modules. Original false rejection reproduced; final positive audit passes; genuine project axiom rejected; unchanged raw helper covers private witness and rejects the axiom.",
+    "independent_review": "independent-review/review.json"
+  },
+  "full_project_validation_for_repair": "pending",
+  "intake_allowed": false
+}

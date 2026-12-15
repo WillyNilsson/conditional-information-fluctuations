@@ -1,0 +1,18 @@
+{
+  "observed_at_utc": "2026-12-15T03:37:14.595053+00:00",
+  "status": "passed",
+  "scope": "Read-only independent source/log/hash authentication of owner-run bounded fixtures; no Lean or project build run by reviewer. Candidate before requested signature guard.",
+  "fixture_report_sha256": "c485766bfda393d38dab536eb63f96a9faf459f3ed61029a6ea525d774055129",
+  "manifest_entries_checked": 41,
+  "command_log_bindings_checked": 11,
+  "errors": [],
+  "reviewed_candidate_sha256": "61625cf19dc480a86914aa95f56ad51b3957db9972007f8c31c08461d85ba474",
+  "public_base": "5f56070eacf8cdd66d24882be364c25daadf5129",
+  "production_audit_unchanged": true,
+  "raw_helper_sha256": "b5f55cd4e271e518837e73323a7a5c1c5f2c79a5058bcd85e2513fd5ad227a43",
+  "pinned_primary_sources": {
+    "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/src/lean/Lean/Environment.lean": "6c90105aecc4d28efe94cc9aef1704c284e7a748b28270b5f8513d2562331e43",
+    "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/src/lean/Lean/Util/CollectAxioms.lean": "64f340d42f18c51ee83527f03fa69cc26415dd71dcf7fe71031b7760be90007d"
+  },
+  "fixture_driver_sha256": "ee6d581273e229473c098dc9276b9a72511a39295db04c7ce30c97e194983cd1"
+}

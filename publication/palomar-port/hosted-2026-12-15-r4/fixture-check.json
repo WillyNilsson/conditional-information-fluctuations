@@ -1,0 +1,381 @@
+{
+  "checked_at_utc": "2026-12-15T03:34:58.059718+00:00",
+  "status": "passed",
+  "scope": "Tiny fresh Lean 4.35 transitive module fixtures only. The exact exported audit retains its exported root selection and collectAxioms contract while loading a separate full-private environment for declaration-kind inspection. The unchanged raw audit is executed against these fixture modules, not the proof project.",
+  "original_audit_sha256": "3b8e87ee7b7f380787970575064cfeee96a77a42114e78cc0d92b616e49fb6f8",
+  "corrected_audit_sha256": "61625cf19dc480a86914aa95f56ad51b3957db9972007f8c31c08461d85ba474",
+  "raw_audit_sha256": "b5f55cd4e271e518837e73323a7a5c1c5f2c79a5058bcd85e2513fd5ad227a43",
+  "records": [
+    {
+      "case": "positive",
+      "stage": "compile-fixture",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        "EntropyFluctuation/AuditFixture.olean",
+        "EntropyFluctuation/AuditFixture.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 0.714,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "positive",
+      "stage": "compile-facade",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        "ConditionalFluctuationsPort.olean",
+        "ConditionalFluctuationsPort.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 1.033,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "positive",
+      "stage": "view-probe",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "ViewProbe.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 13.49,
+      "log_sha256": "2e89eb986437a40903a8dd467bfe8d1d1ccc8cf2e74258ec68da8b280ebf8d3a"
+    },
+    {
+      "case": "positive",
+      "stage": "original-audit",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "AuditOriginal.lean"
+      ],
+      "exit_code": 1,
+      "seconds": 2.156,
+      "log_sha256": "a7431029752c222f6ed4ddb7198b2a986d790f637436ebeec827369e8fe16e1f"
+    },
+    {
+      "case": "positive",
+      "stage": "corrected-audit",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "AuditCorrected.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 6.86,
+      "log_sha256": "eb97706c1c94b037ad785171b11bd0d1b61449ae8acf92e9b5cf07b4b8f5b56f"
+    },
+    {
+      "case": "positive",
+      "stage": "unchanged-raw-audit",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "--run",
+        "/workspace/scratch/f1a1d7838d14/conditional-port-review/formal/ConditionalFluctuationsRawAudit.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 11.291,
+      "log_sha256": "f0dba1c7db0619dceb582ba769da62897e7f3467b01169f61566283a7183bb12"
+    },
+    {
+      "case": "negative",
+      "stage": "compile-fixture",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        "EntropyFluctuation/AuditFixture.olean",
+        "EntropyFluctuation/AuditFixture.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 2.936,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "negative",
+      "stage": "compile-facade",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        "ConditionalFluctuationsPort.olean",
+        "ConditionalFluctuationsPort.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 3.408,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "negative",
+      "stage": "view-probe",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "ViewProbe.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 9.426,
+      "log_sha256": "27a5564cf3f39ae3953792d7afdb8d526639cc7daa6200bb7e699a3edda055ce"
+    },
+    {
+      "case": "negative",
+      "stage": "corrected-audit",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "AuditCorrected.lean"
+      ],
+      "exit_code": 1,
+      "seconds": 11.808,
+      "log_sha256": "5fb40aaafec961759c5d0b629f1a75628b2a0bb856212aff55ead6cc876d5b2f"
+    },
+    {
+      "case": "negative",
+      "stage": "unchanged-raw-audit",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "--run",
+        "/workspace/scratch/f1a1d7838d14/conditional-port-review/formal/ConditionalFluctuationsRawAudit.lean"
+      ],
+      "exit_code": 1,
+      "seconds": 7.916,
+      "log_sha256": "e643396eccb37e77596a52d52415776e592dea081c68d08818ee92a9d198dd6c"
+    }
+  ],
+  "files": [
+    {
+      "path": "negative/AuditCorrected.lean",
+      "bytes": 2208,
+      "sha256": "61625cf19dc480a86914aa95f56ad51b3957db9972007f8c31c08461d85ba474"
+    },
+    {
+      "path": "negative/AuditOriginal.lean",
+      "bytes": 2067,
+      "sha256": "3b8e87ee7b7f380787970575064cfeee96a77a42114e78cc0d92b616e49fb6f8"
+    },
+    {
+      "path": "negative/ConditionalFluctuationsPort.ir",
+      "bytes": 1416,
+      "sha256": "f5d300153d56f3f27a8370111436f83bfe60e7a64a52beb03b84900b663ea514"
+    },
+    {
+      "path": "negative/ConditionalFluctuationsPort.ir.sig",
+      "bytes": 176,
+      "sha256": "bc3989644ac70195d5e2a3d1d1cad0d959a440dd3db0fddcfd3aaf516900950b"
+    },
+    {
+      "path": "negative/ConditionalFluctuationsPort.lean",
+      "bytes": 73,
+      "sha256": "c0e9802f36ddfdb7f730cb39ccd6fe359e31851f1f67ff40cf899caa47dd9ebf"
+    },
+    {
+      "path": "negative/ConditionalFluctuationsPort.olean",
+      "bytes": 1264,
+      "sha256": "e2733556cb1d421e7026b825fef10c228df8c15541811a89f2247954e06b186e"
+    },
+    {
+      "path": "negative/ConditionalFluctuationsPort.olean.private",
+      "bytes": 96,
+      "sha256": "0bdb9782e9ae83059a3b319f0b5c3d87f5dc275ca7e7b117f9055f088140de3a"
+    },
+    {
+      "path": "negative/ConditionalFluctuationsPort.olean.server",
+      "bytes": 96,
+      "sha256": "91b0d737ee0d7d97fc8ea20a90a8b5aa8dcc375bc82935ea51b6c8f3f3a7d2d3"
+    },
+    {
+      "path": "negative/EntropyFluctuation/AuditFixture.ir",
+      "bytes": 1184,
+      "sha256": "67e5d6b331a1116b86f0e71b222e0ea6739febe15e2cc8305681d2e33eeb78fd"
+    },
+    {
+      "path": "negative/EntropyFluctuation/AuditFixture.ir.sig",
+      "bytes": 176,
+      "sha256": "e899709696b3ddabb7e1dce49a9bbe1c08efd799b5c02ccff380f6448fdbd15e"
+    },
+    {
+      "path": "negative/EntropyFluctuation/AuditFixture.lean",
+      "bytes": 146,
+      "sha256": "83228f2b034a4959168ee938094f04b65a93c70c89463bbd2ba053168e2a5d88"
+    },
+    {
+      "path": "negative/EntropyFluctuation/AuditFixture.olean",
+      "bytes": 2208,
+      "sha256": "3af49e74ad1cab44c6c122fd8cdd6431c65e52a95a424355d349a9f926435040"
+    },
+    {
+      "path": "negative/EntropyFluctuation/AuditFixture.olean.private",
+      "bytes": 96,
+      "sha256": "357ad833c01088a3376639a6cacc5320d3c04065fa9a3f28fc60858b35567b6f"
+    },
+    {
+      "path": "negative/EntropyFluctuation/AuditFixture.olean.server",
+      "bytes": 576,
+      "sha256": "7639ac3f5c228101ca9e54b17010571ea0ed86d32e9b92d29711f6edebfd7bdb"
+    },
+    {
+      "path": "negative/ViewProbe.lean",
+      "bytes": 1056,
+      "sha256": "af80e83569af3dd3f860bef621038606df83e722c32f5279ca1d3ae3e2ebb0bb"
+    },
+    {
+      "path": "negative/compile-facade.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "negative/compile-fixture.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "negative/corrected-audit.log",
+      "bytes": 95,
+      "sha256": "5fb40aaafec961759c5d0b629f1a75628b2a0bb856212aff55ead6cc876d5b2f"
+    },
+    {
+      "path": "negative/unchanged-raw-audit.log",
+      "bytes": 584,
+      "sha256": "e643396eccb37e77596a52d52415776e592dea081c68d08818ee92a9d198dd6c"
+    },
+    {
+      "path": "negative/view-probe.log",
+      "bytes": 179,
+      "sha256": "27a5564cf3f39ae3953792d7afdb8d526639cc7daa6200bb7e699a3edda055ce"
+    },
+    {
+      "path": "positive/AuditCorrected.lean",
+      "bytes": 2208,
+      "sha256": "61625cf19dc480a86914aa95f56ad51b3957db9972007f8c31c08461d85ba474"
+    },
+    {
+      "path": "positive/AuditOriginal.lean",
+      "bytes": 2067,
+      "sha256": "3b8e87ee7b7f380787970575064cfeee96a77a42114e78cc0d92b616e49fb6f8"
+    },
+    {
+      "path": "positive/ConditionalFluctuationsPort.ir",
+      "bytes": 1416,
+      "sha256": "f5d300153d56f3f27a8370111436f83bfe60e7a64a52beb03b84900b663ea514"
+    },
+    {
+      "path": "positive/ConditionalFluctuationsPort.ir.sig",
+      "bytes": 176,
+      "sha256": "bc3989644ac70195d5e2a3d1d1cad0d959a440dd3db0fddcfd3aaf516900950b"
+    },
+    {
+      "path": "positive/ConditionalFluctuationsPort.lean",
+      "bytes": 73,
+      "sha256": "c0e9802f36ddfdb7f730cb39ccd6fe359e31851f1f67ff40cf899caa47dd9ebf"
+    },
+    {
+      "path": "positive/ConditionalFluctuationsPort.olean",
+      "bytes": 1264,
+      "sha256": "e2733556cb1d421e7026b825fef10c228df8c15541811a89f2247954e06b186e"
+    },
+    {
+      "path": "positive/ConditionalFluctuationsPort.olean.private",
+      "bytes": 96,
+      "sha256": "0bdb9782e9ae83059a3b319f0b5c3d87f5dc275ca7e7b117f9055f088140de3a"
+    },
+    {
+      "path": "positive/ConditionalFluctuationsPort.olean.server",
+      "bytes": 96,
+      "sha256": "91b0d737ee0d7d97fc8ea20a90a8b5aa8dcc375bc82935ea51b6c8f3f3a7d2d3"
+    },
+    {
+      "path": "positive/EntropyFluctuation/AuditFixture.ir",
+      "bytes": 1648,
+      "sha256": "83b24567ad4fdbba40a9ed60a0e396b3b975f7683b31c69a6dc9e25d02a632b8"
+    },
+    {
+      "path": "positive/EntropyFluctuation/AuditFixture.ir.sig",
+      "bytes": 176,
+      "sha256": "e899709696b3ddabb7e1dce49a9bbe1c08efd799b5c02ccff380f6448fdbd15e"
+    },
+    {
+      "path": "positive/EntropyFluctuation/AuditFixture.lean",
+      "bytes": 245,
+      "sha256": "59a077df4bd7453de8d7e5c324d3f14724ed1b9533c771f92ed43dd97edb893b"
+    },
+    {
+      "path": "positive/EntropyFluctuation/AuditFixture.olean",
+      "bytes": 4712,
+      "sha256": "e6f323ea0fdd07db7e4e4372374b81b432eff0b69e918ff41ec3475d31650983"
+    },
+    {
+      "path": "positive/EntropyFluctuation/AuditFixture.olean.private",
+      "bytes": 1056,
+      "sha256": "b7edbb9b30cce452681e80d69a47f77dc95acfa65ac1e4dc8d70597f0e5a3b13"
+    },
+    {
+      "path": "positive/EntropyFluctuation/AuditFixture.olean.server",
+      "bytes": 1320,
+      "sha256": "6345b89949f47a32d531a045b625765b3a1405f1f1f5e7652ce195ec86a38f04"
+    },
+    {
+      "path": "positive/ViewProbe.lean",
+      "bytes": 1056,
+      "sha256": "af80e83569af3dd3f860bef621038606df83e722c32f5279ca1d3ae3e2ebb0bb"
+    },
+    {
+      "path": "positive/compile-facade.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "positive/compile-fixture.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "positive/corrected-audit.log",
+      "bytes": 368,
+      "sha256": "eb97706c1c94b037ad785171b11bd0d1b61449ae8acf92e9b5cf07b4b8f5b56f"
+    },
+    {
+      "path": "positive/original-audit.log",
+      "bytes": 93,
+      "sha256": "a7431029752c222f6ed4ddb7198b2a986d790f637436ebeec827369e8fe16e1f"
+    },
+    {
+      "path": "positive/unchanged-raw-audit.log",
+      "bytes": 592,
+      "sha256": "f0dba1c7db0619dceb582ba769da62897e7f3467b01169f61566283a7183bb12"
+    },
+    {
+      "path": "positive/view-probe.log",
+      "bytes": 333,
+      "sha256": "2e89eb986437a40903a8dd467bfe8d1d1ccc8cf2e74258ec68da8b280ebf8d3a"
+    }
+  ]
+}

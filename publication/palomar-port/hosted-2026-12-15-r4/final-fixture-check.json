@@ -1,0 +1,53 @@
+{
+  "checked_at_utc": "2026-12-15T03:39:28.687114+00:00",
+  "status": "passed",
+  "scope": "Final exported-audit candidate with fail-closed name/type/levelParams binding, checked on the same byte-identical positive and genuine-axiom negative fixture modules. No project build or complete source audit.",
+  "baseline_fixture_report_sha256": "c485766bfda393d38dab536eb63f96a9faf459f3ed61029a6ea525d774055129",
+  "baseline_41_file_bindings_reverified": true,
+  "final_candidate_sha256": "200a5a9ee44e33dae70b61dbe98558c2d0f960b905826ab35890fe502cf91c97",
+  "records": [
+    {
+      "case": "positive",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "AuditCorrectedFinal.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 12.756,
+      "candidate_sha256": "200a5a9ee44e33dae70b61dbe98558c2d0f960b905826ab35890fe502cf91c97",
+      "log_sha256": "eb97706c1c94b037ad785171b11bd0d1b61449ae8acf92e9b5cf07b4b8f5b56f"
+    },
+    {
+      "case": "negative",
+      "command": [
+        "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "AuditCorrectedFinal.lean"
+      ],
+      "exit_code": 1,
+      "seconds": 9.295,
+      "candidate_sha256": "200a5a9ee44e33dae70b61dbe98558c2d0f960b905826ab35890fe502cf91c97",
+      "log_sha256": "63c279ecb7e0f30c6aa6f4b6eeb750393f47b89afe215bf09b57faad6b0f9c1c"
+    }
+  ],
+  "unchanged_evidence_reused": [
+    "frontend/checked/full-private constructor probes",
+    "original exported-audit positive-case failure",
+    "unchanged raw audit positive private-helper coverage",
+    "unchanged raw audit genuine-axiom rejection"
+  ],
+  "guard_contract": [
+    "same exported roots",
+    "same collectAxioms calls",
+    "same allowed axiom list",
+    "missing ordinary or private declaration rejects",
+    "name, type or universe-parameter mismatch rejects",
+    "actual project axiom rejects",
+    "interface kind may differ from actual declaration kind"
+  ]
+}

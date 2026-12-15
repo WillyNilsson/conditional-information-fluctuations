@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-15T03:16:32.397832+00:00",
+  "source_commit": "5f56070eacf8cdd66d24882be364c25daadf5129",
+  "source_tree": "d0cbd7990f71c41cc6352daa1fd123042d7dafdb",
+  "source_sha256": "b5f55cd4e271e518837e73323a7a5c1c5f2c79a5058bcd85e2513fd5ad227a43",
+  "command": [
+    "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "/workspace/scratch/f1a1d7838d14/conditional-port-review/formal/ConditionalFluctuationsRawAudit.lean"
+  ],
+  "exit_code": 0,
+  "seconds": 8.543,
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "Compile unchanged raw-audit helper against Lean 4.35 API only. Its only static import is Lean. No --run, no project import, no raw-body traversal, no source build, no fresh replay."
+}

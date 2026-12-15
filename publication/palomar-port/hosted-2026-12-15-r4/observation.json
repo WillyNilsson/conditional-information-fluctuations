@@ -1,0 +1,97 @@
+{
+  "observed_at_utc": "2026-12-15 03:24:38 UTC",
+  "repository": "WillyNilsson/conditional-information-fluctuations",
+  "pull_request": 4,
+  "draft": true,
+  "head_commit": "5f56070eacf8cdd66d24882be364c25daadf5129",
+  "tree": "d0cbd7990f71c41cc6352daa1fd123042d7dafdb",
+  "source": {
+    "run_id": 49453547832,
+    "job_id": 152232731361,
+    "status": "failure",
+    "artifact_id": 16838928511,
+    "artifact_sha256": "2d084a5b4c1f2e6a56e61bb9ce9c0bf1e842d1cc56affb38f29b5d2d90851609",
+    "artifact_url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49453547832/artifacts/16838928511",
+    "artifact_sha256_verified": true,
+    "successful_module_builds": 113,
+    "all_113_build_log_hashes_verified": true,
+    "input_hashes_match_frozen_142": true,
+    "historical_audit_rows": 950,
+    "all_61_historical_claims_present": true,
+    "historical_audit_axiom_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "failed_stage": "all-source-axioms.log",
+    "actual_diagnostic": "ConditionalFluctuationsAudit.lean:14:0: error: Project axiom EntropyFluctuation.ConditionalTraceMass.marginalAB_posSemidef",
+    "raw_body_audit_reached": false,
+    "fresh_replay_reached": false,
+    "full_source_gate_passed": false
+  },
+  "official": {
+    "run_id": 49453548233,
+    "job_id": 152232779969,
+    "status": "pass",
+    "stage": "complete",
+    "artifact_id": 16839992270,
+    "artifact_sha256": "d177342c62c7e03ac10057e2d1e6fdbceeff8d81c3c37de730351522af15b916",
+    "artifact_url": "https://github.com/WillyNilsson/conditional-information-fluctuations/actions/runs/49453548233/artifacts/16839992270",
+    "artifact_sha256_verified": true,
+    "pipeline_commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+    "definition_names": [],
+    "selected_theorems": [
+      "ConditionalFluctuations.second_moment_bound",
+      "ConditionalFluctuations.variance_bound",
+      "ConditionalFluctuations.variance_identity",
+      "ConditionalFluctuations.zero_width",
+      "ConditionalFluctuations.second_moment_sharp",
+      "ConditionalFluctuations.variance_sharp"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "challenge_untrusted_sources": [],
+    "comparator_log_tail": "Running Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!",
+    "kernel_attempts": [
+      {
+        "argv": [
+          "/home/runner/work/_temp/palomar/trusted-checker-update/con-ron",
+          "--jobs=2",
+          "--verified"
+        ],
+        "budget_seconds": 3600,
+        "detail": "con-ron: accepted 60952 declarations (--verified)",
+        "exit_code": 0,
+        "name": "con-ron",
+        "reason": "complete",
+        "status": "accepted"
+      },
+      {
+        "argv": [
+          "/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin"
+        ],
+        "budget_seconds": 1800,
+        "detail": "",
+        "exit_code": 0,
+        "name": "nanoda",
+        "reason": "complete",
+        "status": "accepted"
+      }
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "raw_helper_api_check": {
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 8.543,
+    "scope": "Compilation only against existing Lean 4.35 APIs; no project import, raw traversal, or fresh replay"
+  },
+  "numerical_status": "passed separately",
+  "venue_intake": "blocked; no intake performed",
+  "proposed_audit_repair": "Investigate frontend versus checked kernel declaration views; no axiom-guard weakening and no repair pass claimed yet.",
+  "prior_history": "Earlier failed attempts remain versioned under hosted-2026-12-15-r1, r2, and r3."
+}
